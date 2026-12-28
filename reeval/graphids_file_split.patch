@@ -1,0 +1,320 @@
+diff --git a/main.py b/main.py
+index df456de..8450549 100644
+--- a/main.py
++++ b/main.py
+@@ -54,6 +54,8 @@ RUNTIME_CONFIG_KEYS = (
+     "save_curve",
+     "seed",
+     "wandb",
++    "split_file",
++    "dump_scores",
+ )
+ BACKWARD_COMPATIBLE_DEFAULT_KEYS = (
+     "split_mode",
+@@ -95,7 +97,10 @@ def ensure_config_keys(config):
+ def default_checkpoint_path(config, run_name):
+     checkpoint_id = run_name if config.wandb else config.seed
+     checkpoint_dataset = config.dataset
+-    if config.split_mode != "stratified":
++    if config.split_mode == "file":  # re-evaluation: one checkpoint per split file
++        stem = os.path.splitext(os.path.basename(config.split_file))[0]
++        checkpoint_dataset = f"{checkpoint_dataset}_file_{stem}"
++    elif config.split_mode != "stratified":
+         checkpoint_dataset = f"{checkpoint_dataset}_{config.split_mode}"
+         if config.split_mode == "temporal_shift_aware":
+             checkpoint_dataset = f"{checkpoint_dataset}_{config.distribution_segment}"
+@@ -124,6 +129,7 @@ def main(run):
+         seed=config.seed,
+         split_mode=split_mode,
+         distribution_segment=distribution_segment,
++        split_file=config.split_file,
+     )
+ 
+     ndim_in = dataset.num_node_features
+@@ -247,14 +253,17 @@ def main(run):
+         )
+ 
+     print("Evaluating on test set...")
+-    test_f1, test_pr_auc, errors, test_labels, prediction_time = test(
++    test_out = test(
+         model,
+         test_loader,
+         config.ae_batch_size,
+         config.window_size,
+         device,
+         threshold=threshold,
++        return_ids=bool(config.dump_scores),
+     )
++    test_f1, test_pr_auc, errors, test_labels, prediction_time = test_out[:5]
++    test_ids = test_out[5] if config.dump_scores else None
+     if config.save_curve:
+         precision, recall, _ = precision_recall_curve(test_labels.cpu(), errors.cpu())
+         run.log(
+@@ -273,6 +282,22 @@ def main(run):
+             recall=recall,
+         )
+     test_pred = (errors > threshold).int()
++    if config.dump_scores:  # re-evaluation: per-edge scores with their CSV rows
++        if test_ids is None:
++            raise RuntimeError("the loader did not return input_id; cannot map scores to rows")
++        rows = dataset.test_rows[test_ids.numpy()]
++        os.makedirs(os.path.dirname(os.path.abspath(config.dump_scores)), exist_ok=True)
++        np.savez_compressed(
++            config.dump_scores,
++            rows=rows,
++            errors=errors.cpu().numpy(),
++            labels=test_labels.cpu().numpy(),
++            threshold=np.float64(threshold if threshold is not None else errors.mean().item()),
++            test_f1=np.float64(test_f1),
++            test_pr_auc=np.float64(test_pr_auc),
++            seed=np.int64(config.seed),
++        )
++        print(f"Scores written to {config.dump_scores} ({len(rows)} edges)")
+     print(f"Test macro F1-score: {test_f1:.4f}")
+     print(f"Test PR-AUC/AP: {test_pr_auc:.4f}")
+     print(f"Test prediction time: {prediction_time:.4f} seconds")
+diff --git a/utils/dataloaders.py b/utils/dataloaders.py
+index 93fca39..2ede192 100644
+--- a/utils/dataloaders.py
++++ b/utils/dataloaders.py
+@@ -13,6 +13,7 @@ from torch_geometric.data import Data
+ from torch_geometric.data.data import DataEdgeAttr, DataTensorAttr
+ from torch_geometric.data.storage import GlobalStorage
+ 
++from utils.rowread import dtypes_path, read_rows
+ from utils.shift_segments import (
+     MS_PER_DAY,
+     filter_df_by_segment,
+@@ -58,7 +59,7 @@ class SequentialDataset(TorchDataset):
+ 
+ 
+ class NetFlowDataset:
+-    VALID_SPLIT_MODES = {"stratified", "temporal", "temporal_shift_aware"}
++    VALID_SPLIT_MODES = {"stratified", "temporal", "temporal_shift_aware", "file"}
+     VALID_DISTRIBUTION_SEGMENTS = {"pre_shift", "post_shift"}
+     TIMESTAMP_COL = "FLOW_START_MILLISECONDS"
+ 
+@@ -72,6 +73,7 @@ class NetFlowDataset:
+         seed=42,
+         split_mode="stratified",
+         distribution_segment="pre_shift",
++        split_file=None,
+     ):
+         self.name = name
+         self.data_dir = data_dir
+@@ -80,6 +82,13 @@ class NetFlowDataset:
+         self.seed = seed
+         self.split_mode = split_mode
+         self.distribution_segment = distribution_segment
++        self.split_file = split_file
++        if self.split_mode == "file":
++            if not split_file:
++                raise ValueError("split_mode='file' needs --split_file")
++            if self.fraction is not None:
++                print("split_mode='file': fraction ignored (the split file already holds the sampled rows)")
++                self.fraction = None
+ 
+         if self.split_mode not in self.VALID_SPLIT_MODES:
+             allowed = ", ".join(sorted(self.VALID_SPLIT_MODES))
+@@ -141,8 +150,13 @@ class NetFlowDataset:
+         self.train_graph = torch.load(os.path.join(self.processed_dir, "train.pt"))[0]
+         self.val_graph = torch.load(os.path.join(self.processed_dir, "val.pt"))[0]
+         self.test_graph = torch.load(os.path.join(self.processed_dir, "test.pt"))[0]
++        rows_path = os.path.join(self.processed_dir, "test_rows.npy")
++        self.test_rows = np.load(rows_path) if os.path.exists(rows_path) else None
+ 
+     def _cache_name(self):
++        if self.split_mode == "file":
++            stem = os.path.splitext(os.path.basename(self.split_file))[0]
++            return f"{self.name}_file_{stem}"
+         if self.fraction is not None:
+             assert 0 < self.fraction < 1
+             fraction_str = str(self.fraction).replace(".", "_")
+@@ -161,7 +175,7 @@ class NetFlowDataset:
+         if not os.path.exists(self.processed_dir):
+             return True
+ 
+-        required_files = ["train.pt", "val.pt", "test.pt"]
++        required_files = ["train.pt", "val.pt", "test.pt", "test_rows.npy"]
+         for filename in required_files:
+             if not os.path.exists(os.path.join(self.processed_dir, filename)):
+                 return True
+@@ -252,7 +266,17 @@ class NetFlowDataset:
+             return self._split_by_day_ids(df, day_split)
+         return self._split_by_fraction(df)
+ 
++    def _split_from_file(self, df):
++        """Re-evaluation: rows from a split file of CSV row indices (df keeps the CSV row index)."""
++        z = np.load(self.split_file)
++        parts = {k: df.loc[z[k]] for k in ("train", "val", "test")}
++        if self.TIMESTAMP_COL in df.columns:  # same ordering as the stratified mode
++            parts = {k: v.sort_values(by=self.TIMESTAMP_COL) for k, v in parts.items()}
++        return parts["train"].copy(), parts["val"].copy(), parts["test"].copy()
++
+     def _split_dataframe(self, df):
++        if self.split_mode == "file":
++            return self._split_from_file(df)
+         if self.split_mode == "stratified":
+             return self._split_stratified(df)
+         if self.split_mode == "temporal":
+@@ -267,7 +291,13 @@ class NetFlowDataset:
+ 
+         os.makedirs(self.processed_dir, exist_ok=True)
+ 
+-        df = pd.read_csv(os.path.join(self.raw_dir, f"{self.name}.csv"))
++        csv_path = os.path.join(self.raw_dir, f"{self.name}.csv")
++        if self.split_mode == "file" and os.path.exists(dtypes_path(csv_path)):
++            # re-evaluation: read only the split's rows (same frame as the full read; see utils/rowread.py)
++            z = np.load(self.split_file)
++            df = read_rows(csv_path, np.concatenate([z["train"], z["val"], z["test"]]))
++        else:
++            df = pd.read_csv(csv_path)
+ 
+         if self.fraction is not None:
+             df = df.groupby(by="Attack").sample(
+@@ -365,6 +395,9 @@ class NetFlowDataset:
+             # Save as list for compatibility
+             torch.save([data], os.path.join(self.processed_dir, f"{split_name}.pt"))
+ 
++        # Re-evaluation: CSV row index of every test edge, in edge order
++        np.save(os.path.join(self.processed_dir, "test_rows.npy"), datasets["test"].index.to_numpy())
++
+         # Save seed information for cache validation
+         seed_file = os.path.join(self.processed_dir, ".seed")
+         with open(seed_file, "w") as f:
+diff --git a/utils/parser.py b/utils/parser.py
+index 4e1adcd..6941621 100644
+--- a/utils/parser.py
++++ b/utils/parser.py
+@@ -108,9 +108,21 @@ class Parser(argparse.ArgumentParser):
+             "--split_mode",
+             type=str,
+             default="stratified",
+-            choices=["stratified", "temporal", "temporal_shift_aware"],
++            choices=["stratified", "temporal", "temporal_shift_aware", "file"],
+             help="Dataset split protocol to use",
+         )
++        self.add_argument(
++            "--split_file",
++            type=str,
++            default=None,
++            help="(re-evaluation) .npz with CSV row indices train/val/test; used with --split_mode file",
++        )
++        self.add_argument(
++            "--dump_scores",
++            type=str,
++            default=None,
++            help="(re-evaluation) write per-edge test scores with their CSV row indices to this .npz",
++        )
+         self.add_argument(
+             "--distribution_segment",
+             type=str,
+diff --git a/utils/rowread.py b/utils/rowread.py
+new file mode 100644
+index 0000000..2b8f673
+--- /dev/null
++++ b/utils/rowread.py
+@@ -0,0 +1,37 @@
++"""Re-evaluation: read only the CSV rows a split file needs, with the dtypes a full read would give.
++
++GraphIDS reads the whole CSV before selecting rows. For the NF-CSE-CIC-IDS2018 files that needs more memory than
++the GPU host has (about 25 GB for v2). In file mode only the split's rows are used, and every step before the split
++(inf -> NaN, fillna(0), column lists) works row by row, so reading only those rows gives the same frame as
++`pd.read_csv(path).loc[rows]`, provided the column dtypes are those of the full read. They are taken from
++`<csv>.dtypes.json`, written once from a full read with the same pandas version (reeval/graphids_dtypes.py).
++Equality with the full read is checked by reeval/graphids_rowread_check.py.
++"""
++import json
++import os
++
++import numpy as np
++import pandas as pd
++
++
++def dtypes_path(csv_path):
++    return os.path.splitext(csv_path)[0] + ".dtypes.json"
++
++
++def read_rows(csv_path, rows):
++    """Rows `rows` (0-based data rows, header excluded) of the CSV, indexed by those row numbers."""
++    with open(dtypes_path(csv_path)) as f:
++        dtypes = json.load(f)
++    rows = np.unique(np.asarray(rows, dtype=np.int64))
++    keep = np.zeros(int(rows[-1]) + 1, dtype=bool)
++    keep[rows] = True
++    last = len(keep)  # file line i (1-based after the header) is data row i - 1
++
++    def skip(i):
++        return i > 0 and (i - 1 >= last or not keep[i - 1])
++
++    df = pd.read_csv(csv_path, dtype=dtypes, skiprows=skip)
++    if len(df) != len(rows):
++        raise ValueError(f"read {len(df)} rows, expected {len(rows)}: the split file does not match {csv_path}")
++    df.index = rows
++    return df
+diff --git a/utils/trainers.py b/utils/trainers.py
+index f95fc67..afd7afa 100644
+--- a/utils/trainers.py
++++ b/utils/trainers.py
+@@ -162,11 +162,13 @@ def _collect_errors_and_labels(
+     device,
+     *,
+     compute_loss=False,
++    return_ids=False,
+ ):
+     criterion = nn.MSELoss(reduction="none")
+     model.eval()
+     errors = []
+     labels = []
++    ids = []  # re-evaluation: position of each scored edge in edge_label_index
+     total_loss = 0
+     with torch.inference_mode():
+         for batch in loader:
+@@ -180,6 +182,7 @@ def _collect_errors_and_labels(
+                 batch.num_nodes,
+             )
+             labels.append(batch.edge_label.cpu())
++            ids.append(batch.input_id.cpu() if hasattr(batch, "input_id") else None)
+             ae_loader = DataLoader(
+                 SequentialDataset(
+                     embeddings, window=window_size, step=window_size, device=device
+@@ -204,6 +207,9 @@ def _collect_errors_and_labels(
+         total_loss /= len(loader)
+     labels = torch.cat(labels)
+     errors = torch.cat(errors)
++    if return_ids:  # re-evaluation only
++        ids = None if any(i is None for i in ids) else torch.cat(ids)
++        return total_loss, errors, labels, ids
+     return total_loss, errors, labels
+ 
+ 
+@@ -219,17 +225,20 @@ def validate(model, val_loader, ae_batch_size, window_size, device):
+     return total_val_loss, errors, labels
+ 
+ 
+-def test(model, test_loader, ae_batch_size, window_size, device, threshold):
++def test(model, test_loader, ae_batch_size, window_size, device, threshold, return_ids=False):
+     if device == "cuda":
+         torch.cuda.synchronize()
+     start_time = time.perf_counter()
+-    _, errors, labels = _collect_errors_and_labels(
++    out = _collect_errors_and_labels(
+         model,
+         test_loader,
+         ae_batch_size,
+         window_size,
+         device,
++        return_ids=return_ids,
+     )
++    _, errors, labels = out[:3]
++    ids = out[3] if return_ids else None
+     if threshold is not None:
+         test_pred = (errors > threshold).int()
+     else:
+@@ -240,4 +249,6 @@ def test(model, test_loader, ae_batch_size, window_size, device, threshold):
+     prediction_time = time.perf_counter() - start_time
+     f1 = f1_score(labels, test_pred, average="macro", zero_division=0)
+     pr_auc = average_precision_score(labels, errors)
++    if return_ids:
++        return f1, pr_auc, errors, labels, prediction_time, ids
+     return f1, pr_auc, errors, labels, prediction_time

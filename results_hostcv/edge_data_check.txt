@@ -1,0 +1,4 @@
+0 here -0.087552 recorded -0.087552
+1 here -0.024881 recorded -0.024881
+2 here 0.392488 recorded 0.392488
+3 here 0.118787 recorded 0.118787

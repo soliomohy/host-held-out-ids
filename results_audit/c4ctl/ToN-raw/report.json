@@ -1,0 +1,66 @@
+{
+ "tool": "idsaudit",
+ "file": "../third_party/cmp_data/ToN-raw.csv",
+ "rows": 211043,
+ "columns": 42,
+ "label": "label",
+ "attack_share": 0.7631,
+ "group_col": "src_ip",
+ "time_col": null,
+ "seed": 0,
+ "overall": "WARN",
+ "results": [
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "WARN",
+   "summary": "[host] Whole hosts ('src_ip', 51 groups) held out. MCC 0.969 (random split) -> 0.964 (random split with the same training size and class mix as the host-grouped split) -> 0.808 (host-grouped split). Raw gap +0.161; controlled gap (matched random minus host-grouped) +0.156 \u00b1 0.130 over 9 paired seeds; 3% of the raw gap is explained by training size and class mix alone. 1 seed(s) skipped (invalid split). [time] No time column given (use --time-col).",
+   "evidence": [
+    {
+     "measure": "host: host-grouped: MCC random split",
+     "value": 0.9691
+    },
+    {
+     "measure": "host: host-grouped: MCC random split, size and class mix matched",
+     "value": 0.9644
+    },
+    {
+     "measure": "host: host-grouped: MCC host-grouped split",
+     "value": 0.8084
+    },
+    {
+     "measure": "host: host-grouped: raw gap",
+     "value": 0.1606
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (mean)",
+     "value": 0.156
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (95% half-width)",
+     "value": 0.1305
+    },
+    {
+     "measure": "host: host-grouped: seeds used",
+     "value": 9
+    },
+    {
+     "measure": "host: groups",
+     "value": 51
+    },
+    {
+     "measure": "host: features used",
+     "value": 12
+    },
+    {
+     "measure": "host: columns excluded (identifiers/flagged)",
+     "value": "dst_ip, dst_ip_bytes, dst_port, src_ip, src_ip_bytes, src_port"
+    }
+   ],
+   "advice": "Report a host-grouped (or time-aware) result next to the random one, over many splits; random-split scores overstate performance on new hosts."
+  }
+ ],
+ "notes": [],
+ "seconds": 21.4,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

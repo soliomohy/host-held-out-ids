@@ -1,0 +1,66 @@
+{
+ "tool": "idsaudit",
+ "file": "third_party/cmp_data/ToN-raw.csv",
+ "rows": 211043,
+ "columns": 42,
+ "label": "label",
+ "attack_share": 0.7631,
+ "group_col": null,
+ "time_col": null,
+ "seed": 0,
+ "overall": "FAIL",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "WARN",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 1 more reach >= 0.95; 1 of the strong ones look like identifiers by name.",
+   "evidence": [
+    {
+     "column": "src_ip",
+     "identifier_like": true,
+     "bacc_canon": 0.9801,
+     "bacc_tree": null,
+     "best": 0.9801
+    }
+   ],
+   "advice": "Remove or justify each flagged column, rerun without them, and report both results. Identifier columns (addresses, ports, timestamps) describe the capture setup rather than the traffic."
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "PASS",
+   "summary": "No column predicts the label from spelling alone.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "FAIL",
+   "summary": "File position alone gives balanced accuracy 0.921 (sorted by label; label runs 3 vs ~76309 expected if shuffled). 13.1% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.9215
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "3 / 76309"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 13.14
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": "Never use contiguous or head/tail splits on this file; shuffle (or use grouped/time splits) before any split."
+  }
+ ],
+ "notes": [],
+ "seconds": 10.6,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

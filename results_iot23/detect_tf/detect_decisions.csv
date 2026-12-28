@@ -1,0 +1,13 @@
+file,problem,params,tool,detected,evidence,new_flags
+P0_base,P0,{},idsaudit,,base flags (false alarms if not genuine signal): C4,
+P0_base,P0,{},leakdepth,,"base flags (false alarms if not genuine signal): capture-confined-class, overlap-5tuple, overlap-hostpair, overlap-session",
+P0_base,P0,{},dbs,,"base flags (false alarms if not genuine signal): IN_BYTES, IN_PKTS, IPV4_DST_ADDR, IPV4_SRC_ADDR, L4_DST_PORT, L7_PROTO, OUT_BYTES, OUT_PKTS, PROTOCOL",
+P4_t10,P4,"{""copies_share_of_base"": 0.1, ""copies"": 1632}",idsaudit,False,exact-duplicate rows 0.0% (base 0.0%),
+P4_t10,P4,"{""copies_share_of_base"": 0.1, ""copies"": 1632}",leakdepth,True,dup overlap 13.0% (base 0.0%),overlap-dup:dup
+P4_t10,P4,"{""copies_share_of_base"": 0.1, ""copies"": 1632}",dbs,,no check for this problem,
+P4_t30,P4,"{""copies_share_of_base"": 0.3, ""copies"": 4895}",idsaudit,False,exact-duplicate rows 0.0% (base 0.0%),
+P4_t30,P4,"{""copies_share_of_base"": 0.3, ""copies"": 4895}",leakdepth,True,dup overlap 31.8% (base 0.0%),overlap-dup:dup
+P4_t30,P4,"{""copies_share_of_base"": 0.3, ""copies"": 4895}",dbs,,no check for this problem,L4_SRC_PORT
+P4_t60,P4,"{""copies_share_of_base"": 0.6, ""copies"": 9791}",idsaudit,False,exact-duplicate rows 0.0% (base 0.0%),
+P4_t60,P4,"{""copies_share_of_base"": 0.6, ""copies"": 9791}",leakdepth,True,dup overlap 52.6% (base 0.0%),overlap-dup:dup
+P4_t60,P4,"{""copies_share_of_base"": 0.6, ""copies"": 9791}",dbs,,no check for this problem,FLOW_DURATION_MILLISECONDS

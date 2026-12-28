@@ -1,0 +1,48 @@
+
+== mcc: means
+ fs    full         reduced        
+arm   host matched    host matched
+clf                               
+lgbm  15.4    92.3    16.1    74.9
+rf     9.7    89.5    13.6    75.4
+xgb   30.3    92.4    14.6    74.9
+pooled means {('full', 'host'): 18.5, ('full', 'matched'): 91.4, ('reduced', 'host'): 14.8, ('reduced', 'matched'): 75.1}
+pooled gap full +72.9 ± 9.9 | reduced +60.3 ± 14.0 | change -12.6 ± 11.8 | reduced>0 in 10 seeds
+{'lgbm': ('+76.9 ± 12.4', '+58.8 ± 15.0'), 'rf': ('+79.7 ± 12.7', '+61.8 ± 13.5'), 'xgb': ('+62.1 ± 12.2', '+60.2 ± 14.5')}
+per seed
+ seed        0     1     2     3     4     5     6     7     8     9
+full     91.2  90.6  59.8  84.7  50.4  80.0  70.5  70.9  58.7  72.1
+reduced  78.8  83.2  53.4  33.4  36.2  78.1  81.1  44.7  45.9  67.7
+
+== bal_acc: means
+ fs    full         reduced        
+arm   host matched    host matched
+clf                               
+lgbm  59.4    94.6    60.4    83.4
+rf    54.7    94.6    59.3    83.5
+xgb   66.3    94.6    59.8    83.3
+pooled means {('full', 'host'): 60.1, ('full', 'matched'): 94.6, ('reduced', 'host'): 59.8, ('reduced', 'matched'): 83.4}
+pooled gap full +34.5 ± 5.7 | reduced +23.6 ± 10.1 | change -10.9 ± 9.7 | reduced>0 in 9 seeds
+
+== auc: means
+ fs    full         reduced        
+arm   host matched    host matched
+clf                               
+lgbm  67.2    99.3    69.3    92.0
+rf    65.4    98.4    64.7    92.1
+xgb   80.8    99.3    71.0    91.9
+pooled means {('full', 'host'): 71.1, ('full', 'matched'): 99.0, ('reduced', 'host'): 68.3, ('reduced', 'matched'): 92.0}
+pooled gap full +27.9 ± 10.0 | reduced +23.7 ± 9.2 | change -4.2 ± 6.0 | reduced>0 in 9 seeds
+
+max |here - recorded| full host: {'lgbm': 0.0, 'rf': 0.081385, 'xgb': 0.333123}
+ seed top_benign_hosts_on_test  test_attack
+    0                [1, 0, 0]     0.330603
+    1                [1, 0, 0]     0.313808
+    2                [0, 1, 1]     0.182408
+    3                [0, 1, 0]     0.047651
+    4                [0, 1, 0]     0.242882
+    5                [1, 0, 0]     0.334020
+    6                [1, 0, 0]     0.321698
+    7                [1, 0, 1]     0.368153
+    8                [0, 1, 1]     0.219438
+    9                [1, 0, 0]     0.425464

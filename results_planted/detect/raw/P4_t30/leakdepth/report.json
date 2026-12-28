@@ -1,0 +1,237 @@
+{
+ "schema_version": "1.0",
+ "tool": "leakdepth",
+ "tool_version": "0.1.3",
+ "command": "audit",
+ "created_utc": "2026-11-25T20:36:41Z",
+ "inputs": [
+  {
+   "name": "P4_t30.csv",
+   "rows": 1731083,
+   "columns": 17,
+   "sha256": "05fd48b30fc0d8c34a9e25af7212104fdf1bbea46b0e20ffb389d6a616341c86"
+  }
+ ],
+ "config": {
+  "audit": {
+   "units": [
+    "row",
+    "dup",
+    "5tuple",
+    "hostpair",
+    "session:300",
+    "capture"
+   ],
+   "cross_capture": false,
+   "thresholds": {
+    "dup": [
+     0.0,
+     "ERROR"
+    ],
+    "5tuple": [
+     0.005,
+     "WARN"
+    ],
+    "hostpair": [
+     0.005,
+     "WARN"
+    ],
+    "session": [
+     0.005,
+     "WARN"
+    ],
+    "capture": [
+     0.0,
+     "INFO"
+    ]
+   },
+   "test_frac": 0.2,
+   "seed": 0
+  }
+ },
+ "summary": {
+  "INFO": 1,
+  "WARN": 3,
+  "ERROR": 1
+ },
+ "findings": [
+  {
+   "id": "overlap-dup",
+   "check": "split-overlap",
+   "severity": "ERROR",
+   "message": "96.80% of test rows share a dup group with train",
+   "unit": "dup",
+   "evidence": {
+    "unit": "dup",
+    "n_groups": 89988,
+    "test_rows_overlapping": 502729,
+    "overlap_share": 0.9680431329129158,
+    "test_groups_shared": 0.7087422618148875
+   }
+  },
+  {
+   "id": "overlap-5tuple",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "41.42% of test rows share a 5tuple group with train",
+   "unit": "5tuple",
+   "evidence": {
+    "unit": "5tuple",
+    "n_groups": 1207498,
+    "test_rows_overlapping": 215102,
+    "overlap_share": 0.4141953497328263,
+    "test_groups_shared": 0.4067765377177693
+   }
+  },
+  {
+   "id": "overlap-hostpair",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "99.98% of test rows share a hostpair group with train",
+   "unit": "hostpair",
+   "evidence": {
+    "unit": "hostpair",
+    "n_groups": 881,
+    "test_rows_overlapping": 519235,
+    "overlap_share": 0.999826698117749,
+    "test_groups_shared": 0.8876923076923077
+   }
+  },
+  {
+   "id": "overlap-session",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "99.64% of test rows share a session:300 group with train",
+   "unit": "session:300",
+   "evidence": {
+    "unit": "session:300",
+    "n_groups": 7017,
+    "test_rows_overlapping": 517463,
+    "overlap_share": 0.9964145766138738,
+    "test_groups_shared": 0.3268939393939394
+   }
+  },
+  {
+   "id": "overlap-capture",
+   "check": "split-overlap",
+   "severity": "INFO",
+   "message": "100.00% of test rows share a capture group with train",
+   "unit": "capture",
+   "evidence": {
+    "unit": "capture",
+    "n_groups": 3,
+    "test_rows_overlapping": 519325,
+    "overlap_share": 1.0,
+    "test_groups_shared": 1.0
+   }
+  }
+ ],
+ "results": {
+  "split_overlap": [
+   {
+    "unit": "dup",
+    "n_groups": 89988,
+    "test_rows_overlapping": 502729,
+    "overlap_share": 0.9680431329129158,
+    "test_groups_shared": 0.7087422618148875
+   },
+   {
+    "unit": "5tuple",
+    "n_groups": 1207498,
+    "test_rows_overlapping": 215102,
+    "overlap_share": 0.4141953497328263,
+    "test_groups_shared": 0.4067765377177693
+   },
+   {
+    "unit": "hostpair",
+    "n_groups": 881,
+    "test_rows_overlapping": 519235,
+    "overlap_share": 0.999826698117749,
+    "test_groups_shared": 0.8876923076923077
+   },
+   {
+    "unit": "session:300",
+    "n_groups": 7017,
+    "test_rows_overlapping": 517463,
+    "overlap_share": 0.9964145766138738,
+    "test_groups_shared": 0.3268939393939394
+   },
+   {
+    "unit": "capture",
+    "n_groups": 3,
+    "test_rows_overlapping": 519325,
+    "overlap_share": 1.0,
+    "test_groups_shared": 1.0
+   }
+  ],
+  "unit_validity": [
+   {
+    "unit": "dup",
+    "n_groups": 89988,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.21552346132450032,
+    "test_attack_share": 0.02458126613220974
+   },
+   {
+    "unit": "5tuple",
+    "n_groups": 1207498,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.2000008087422729,
+    "test_attack_share": 0.021619326551479127
+   },
+   {
+    "unit": "hostpair",
+    "n_groups": 881,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.1995502237616567,
+    "test_attack_share": 0.024345902882717013
+   },
+   {
+    "unit": "session:300",
+    "n_groups": 7017,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.20004471189423037,
+    "test_attack_share": 0.024779522602181962
+   },
+   {
+    "unit": "capture",
+    "n_groups": 3,
+    "confined_classes": [],
+    "scheme": "leave-one-group-out",
+    "valid": true,
+    "folds": 3,
+    "folds_valid": 3,
+    "reasons": []
+   }
+  ],
+  "capture_encoding": []
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.17.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+ }
+}

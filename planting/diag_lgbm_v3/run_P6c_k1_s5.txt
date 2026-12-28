@@ -1,0 +1,6 @@
+data/testbed_v3/planted_nfstream/P6c_k1.csv rows 1895764 attack share train 0.0041 seed 5
+default    mcc 0.123 auc 0.595 | train logloss it1 0.0057 min 0.0019@54 last 0.2221 | max |leaf| first5 [18.7, 26.4, 265.9, 3.4, 405.4] overall 12507864.0 | fit 5s
+lr05       mcc 0.977 auc 1.000 | train logloss it1 0.0050 min 0.0006@100 last 0.0006 | max |leaf| first5 [6.6, 12.6, 1.4, 1.6, 1.0] overall 12.6 | fit 4s
+hess1      mcc 0.977 auc 1.000 | train logloss it1 0.0079 min 0.0006@100 last 0.0006 | max |leaf| first5 [18.7, 11.9, 5.7, 2.9, 2.8] overall 18.7 | fit 4s
+nofromavg  mcc 0.977 auc 1.000 | train logloss it1 0.5982 min 0.0006@100 last 0.0006 | max |leaf| first5 [0.2, 0.2, 0.2, 0.2, 0.2] overall 0.7 | fit 4s
+maxdelta   mcc 0.978 auc 1.000 | train logloss it1 0.0261 min 0.0006@100 last 0.0006 | max |leaf| first5 [5.6, 0.1, 0.1, 0.1, 0.1] overall 5.6 | fit 4s

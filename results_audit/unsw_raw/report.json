@@ -1,0 +1,147 @@
+{
+ "tool": "idsaudit",
+ "file": "data/audit_new/unsw/UNSW-NB15_1.csv, data/audit_new/unsw/UNSW-NB15_2.csv, data/audit_new/unsw/UNSW-NB15_3.csv, data/audit_new/unsw/UNSW-NB15_4.csv",
+ "rows": 399664,
+ "columns": 47,
+ "label": "Label",
+ "attack_share": 0.1259,
+ "group_col": "srcip",
+ "time_col": "Stime",
+ "seed": 0,
+ "overall": "WARN",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "WARN",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 5 more reach >= 0.95; 2 of the strong ones look like identifiers by name.",
+   "evidence": [
+    {
+     "column": "dstip",
+     "identifier_like": true,
+     "bacc_canon": 0.9905,
+     "bacc_tree": null,
+     "best": 0.9905
+    },
+    {
+     "column": "srcip",
+     "identifier_like": true,
+     "bacc_canon": 0.9905,
+     "bacc_tree": null,
+     "best": 0.9905
+    },
+    {
+     "column": "sttl",
+     "identifier_like": false,
+     "bacc_canon": 0.9901,
+     "bacc_tree": 0.9901,
+     "best": 0.9901
+    },
+    {
+     "column": "ct_state_ttl",
+     "identifier_like": false,
+     "bacc_canon": 0.9875,
+     "bacc_tree": 0.9875,
+     "best": 0.9875
+    },
+    {
+     "column": "sbytes",
+     "identifier_like": false,
+     "bacc_canon": 0.9519,
+     "bacc_tree": 0.8567,
+     "best": 0.9519
+    }
+   ],
+   "advice": "Remove or justify each flagged column, rerun without them, and report both results. Identifier columns (addresses, ports, timestamps) describe the capture setup rather than the traffic."
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "PASS",
+   "summary": "No column predicts the label from spelling alone.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "PASS",
+   "summary": "File position alone gives balanced accuracy 0.500 (not sorted by label; label runs 33049 vs ~87979 expected if shuffled). 16.6% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.5
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "33049 / 87979"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 16.6
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": ""
+  },
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "PASS",
+   "summary": "[host] MCC 0.962 under a random flow-level split vs 0.954 when whole hosts ('srcip', 42 groups) are held out: gap +0.008 (mean of 1 valid seed(s), 2 skipped). [time] MCC 0.964 under a random split vs 0.958 when training on earlier traffic and testing on later traffic ('Stime', 3 of 3 expanding windows valid): gap +0.006.",
+   "evidence": [
+    {
+     "measure": "host: MCC, random split",
+     "value": 0.962
+    },
+    {
+     "measure": "host: MCC, host-grouped split",
+     "value": 0.9535
+    },
+    {
+     "measure": "host: gap",
+     "value": 0.0085
+    },
+    {
+     "measure": "host: groups",
+     "value": 42
+    },
+    {
+     "measure": "host: features used",
+     "value": 32
+    },
+    {
+     "measure": "host: columns excluded (identifiers/flagged)",
+     "value": "Ltime, Stime, ct_state_ttl, dsport, dstip, sbytes, sport, srcip, sttl"
+    },
+    {
+     "measure": "time: MCC, random split",
+     "value": 0.9641
+    },
+    {
+     "measure": "time: MCC, chronological split",
+     "value": 0.9576
+    },
+    {
+     "measure": "time: gap",
+     "value": 0.0065
+    },
+    {
+     "measure": "time: windows used",
+     "value": 3
+    },
+    {
+     "measure": "time: attack share in test windows",
+     "value": "0.22, 0.20, 0.21"
+    }
+   ],
+   "advice": ""
+  }
+ ],
+ "notes": [],
+ "seconds": 46.0,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

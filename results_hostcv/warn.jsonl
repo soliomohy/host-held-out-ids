@@ -1,0 +1,15 @@
+{"case": "NF-ToN-IoT", "hosts": 174, "random": 86.64072467236338, "host": 38.352345156695264, "host_sd": 12.321754558744612, "invalid": 0, "gap": 48.28837951566811, "warn": true}
+{"case": "NF-UNSW-NB15", "hosts": 40, "random": 81.91086064160224, "host": 80.25998546326525, "host_sd": 1.4060735844276364, "invalid": 0, "gap": 1.6508751783369888, "warn": false}
+{"case": "NF-CSE-CIC-IDS2018", "hosts": 67716, "random": 96.5134313583294, "host": 80.31546689173209, "host_sd": 16.709720194653457, "invalid": 0, "gap": 16.197964466597313, "warn": true}
+{"case": "ToN-raw", "hosts": 51, "random": 95.39650638190864, "host": 62.03413638369547, "host_sd": 19.076907884044747, "invalid": 0, "gap": 33.36236999821317, "warn": true}
+{"case": "Edge-IIoTset", "hosts": 137167, "random": 91.76729062735541, "host": 30.053069552952287, "host_sd": 9.530824751052611, "invalid": 0, "gap": 61.71422107440312, "warn": true}
+{"case": "first:P0s1_base", "hosts": 42, "random": 81.44867134714131, "host": 77.5622417917415, "host_sd": 10.104224073236708, "invalid": 0, "gap": 3.8864295553998147, "warn": false}
+{"case": "first:P5_h1", "hosts": 42, "random": 80.88071881725318, "host": 16.604529644070904, "host_sd": 24.71488004148596, "invalid": 0, "gap": 64.27618917318227, "warn": true}
+{"case": "first:P5_h4", "hosts": 42, "random": 86.46348166903108, "host": 84.45725558146691, "host_sd": 7.403697395973352, "invalid": 0, "gap": 2.0062260875641726, "warn": false}
+{"case": "nfstream:P5_h1", "hosts": 64, "random": 96.26745508283938, "host": 27.538722938248544, "host_sd": 31.022960711701085, "invalid": 0, "gap": 68.72873214459084, "warn": true}
+{"case": "nfstream:P5_h4", "hosts": 63, "random": 93.38167982521999, "host": 90.87788232459066, "host_sd": 6.226411201736121, "invalid": 0, "gap": 2.5037975006293323, "warn": false}
+{"case": "UNSW-raw", "hosts": 43, "random": 71.87305575287748, "host": 66.01040649381198, "host_sd": 4.328401173331836, "invalid": 0, "gap": 5.862649259065492, "warn": false}
+{"case": "zeek:P5_h1", "hosts": 63, "random": 86.5650389183427, "host": -0.07924133379528317, "host_sd": 0.07085044816339993, "invalid": 0, "gap": 86.64428025213797, "warn": true}
+{"case": "zeek:P5_h4", "hosts": 63, "random": 90.02910901643334, "host": 87.26402190806614, "host_sd": 7.78011397511346, "invalid": 0, "gap": 2.7650871083671973, "warn": false}
+{"case": "nfstream:P0s1_base", "hosts": 63, "random": 92.64790882136353, "host": 90.57740831735573, "host_sd": 6.320524786043992, "invalid": 0, "gap": 2.0705005040077964, "warn": false}
+{"case": "zeek:P0s1_base", "hosts": 63, "random": 92.57020384996501, "host": 87.7930325887671, "host_sd": 7.986159983394563, "invalid": 0, "gap": 4.777171261197907, "warn": false}

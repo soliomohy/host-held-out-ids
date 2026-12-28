@@ -1,0 +1,84 @@
+{
+ "tool": "idsaudit",
+ "file": "third_party/cmp_data/Edge-raw.csv",
+ "rows": 300120,
+ "columns": 61,
+ "label": "Attack_label",
+ "attack_share": 0.2706,
+ "group_col": null,
+ "time_col": null,
+ "seed": 0,
+ "overall": "FAIL",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "PASS",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 0 more reach >= 0.95; 0 of the strong ones look like identifiers by name.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "FAIL",
+   "summary": "5 column(s) predict the label from how values are written (raw spelling) but not from what they mean (canonical value): e.g. '0' vs '0.0', '' vs 'NaN'.",
+   "evidence": [
+    {
+     "column": "dns.qry.name.len",
+     "bacc_raw": 1.0,
+     "bacc_canon": 0.5002
+    },
+    {
+     "column": "mqtt.conack.flags",
+     "bacc_raw": 1.0,
+     "bacc_canon": 0.5
+    },
+    {
+     "column": "mqtt.msg",
+     "bacc_raw": 1.0,
+     "bacc_canon": 0.5
+    },
+    {
+     "column": "mqtt.protoname",
+     "bacc_raw": 1.0,
+     "bacc_canon": 0.5
+    },
+    {
+     "column": "mqtt.topic",
+     "bacc_raw": 1.0,
+     "bacc_canon": 0.5
+    }
+   ],
+   "advice": "The label can be read off a formatting convention of the export, not off the traffic. Normalise value formats before training; report results after normalisation."
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "FAIL",
+   "summary": "File position alone gives balanced accuracy 0.962 (sorted by label; label runs 2 vs ~118474 expected if shuffled). 0.0% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.9618
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "2 / 118474"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 0.03
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": "Never use contiguous or head/tail splits on this file; shuffle (or use grouped/time splits) before any split."
+  }
+ ],
+ "notes": [],
+ "seconds": 17.3,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

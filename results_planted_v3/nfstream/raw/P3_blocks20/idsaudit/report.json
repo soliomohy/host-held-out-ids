@@ -1,0 +1,66 @@
+{
+ "tool": "idsaudit",
+ "file": "data/testbed_v3/planted_nfstream/P3_blocks20.csv",
+ "rows": 1911866,
+ "columns": 13,
+ "label": "Label",
+ "attack_share": 0.0125,
+ "group_col": "IPV4_SRC_ADDR",
+ "time_col": "FLOW_START_MILLISECONDS",
+ "seed": 0,
+ "overall": "FAIL",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "PASS",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 0 more reach >= 0.95; 0 of the strong ones look like identifiers by name.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "PASS",
+   "summary": "No column predicts the label from spelling alone.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "FAIL",
+   "summary": "File position alone gives balanced accuracy 0.500 (sorted by label; label runs 20 vs ~47287 expected if shuffled). 0.0% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.5
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "20 / 47287"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 0.0
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": "Never use contiguous or head/tail splits on this file; shuffle (or use grouped/time splits) before any split."
+  },
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "SKIP",
+   "summary": "[host] No valid grouped split in 3 seeds (a test side lacked a class or had < 5% minority). [time] No chronological window had both classes (>= min minority share) on both sides; attacks are probably confined to a few time windows.",
+   "evidence": [],
+   "advice": "Without a host or time column, generalisation beyond random flow-level splits cannot be assessed; state this as a limitation."
+  }
+ ],
+ "notes": [],
+ "seconds": 44.4,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

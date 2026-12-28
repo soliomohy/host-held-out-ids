@@ -1,0 +1,393 @@
+{
+ "schema_version": "1.0",
+ "tool": "leakdepth",
+ "tool_version": "0.1.3",
+ "command": "audit",
+ "created_utc": "2026-12-02T15:25:46Z",
+ "inputs": [
+  {
+   "name": "P0s1_base.csv",
+   "rows": 634698,
+   "columns": 17,
+   "sha256": "d962da21ccc5d73b7db0a8d5ebde73bd3f1eba79b6a06a441f65a232df8e407d"
+  }
+ ],
+ "config": {
+  "audit": {
+   "units": [
+    "row",
+    "dup",
+    "5tuple",
+    "hostpair",
+    "session:300",
+    "capture"
+   ],
+   "cross_capture": false,
+   "thresholds": {
+    "dup": [
+     0.0,
+     "ERROR"
+    ],
+    "5tuple": [
+     0.005,
+     "WARN"
+    ],
+    "hostpair": [
+     0.005,
+     "WARN"
+    ],
+    "session": [
+     0.005,
+     "WARN"
+    ],
+    "capture": [
+     0.0,
+     "INFO"
+    ]
+   },
+   "test_frac": 0.2,
+   "seed": 0
+  }
+ },
+ "summary": {
+  "INFO": 1,
+  "WARN": 15,
+  "ERROR": 1
+ },
+ "findings": [
+  {
+   "id": "overlap-dup",
+   "check": "split-overlap",
+   "severity": "ERROR",
+   "message": "90.69% of test rows share a dup group with train",
+   "unit": "dup",
+   "evidence": {
+    "unit": "dup",
+    "n_groups": 65900,
+    "test_rows_overlapping": 172691,
+    "overlap_share": 0.9069429126621501,
+    "test_groups_shared": 0.28736707783921733
+   }
+  },
+  {
+   "id": "overlap-5tuple",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "13.47% of test rows share a 5tuple group with train",
+   "unit": "5tuple",
+   "evidence": {
+    "unit": "5tuple",
+    "n_groups": 573460,
+    "test_rows_overlapping": 25643,
+    "overlap_share": 0.13467254871067696,
+    "test_groups_shared": 0.13404127429372872
+   }
+  },
+  {
+   "id": "overlap-hostpair",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "99.99% of test rows share a hostpair group with train",
+   "unit": "hostpair",
+   "evidence": {
+    "unit": "hostpair",
+    "n_groups": 633,
+    "test_rows_overlapping": 190389,
+    "overlap_share": 0.999889711674807,
+    "test_groups_shared": 0.980072463768116
+   }
+  },
+  {
+   "id": "overlap-session",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "99.67% of test rows share a session:300 group with train",
+   "unit": "session:300",
+   "evidence": {
+    "unit": "session:300",
+    "n_groups": 5025,
+    "test_rows_overlapping": 189787,
+    "overlap_share": 0.9967281130192742,
+    "test_groups_shared": 0.8294640298079679
+   }
+  },
+  {
+   "id": "overlap-capture",
+   "check": "split-overlap",
+   "severity": "INFO",
+   "message": "100.00% of test rows share a capture group with train",
+   "unit": "capture",
+   "evidence": {
+    "unit": "capture",
+    "n_groups": 1,
+    "test_rows_overlapping": 190410,
+    "overlap_share": 1.0,
+    "test_groups_shared": 1.0
+   }
+  },
+  {
+   "id": "invalid-capture",
+   "check": "unit-validity",
+   "severity": "WARN",
+   "message": "no valid split at unit capture: fewer than two groups",
+   "unit": "capture",
+   "evidence": {
+    "unit": "capture",
+    "n_groups": 1,
+    "confined_classes": [
+     "dns_tunnel",
+     "http_probe",
+     "mqtt_bruteforce",
+     "mqtt_exfil",
+     "mqtt_flood",
+     "scan",
+     "slow_conn",
+     "slow_scan",
+     "ssh_bruteforce",
+     "synflood",
+     "udpflood"
+    ],
+    "scheme": "none",
+    "valid": false,
+    "reasons": [
+     "fewer than two groups"
+    ],
+    "folds_valid": 0
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'dns_tunnel' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "dns_tunnel"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'http_probe' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "http_probe"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'mqtt_bruteforce' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "mqtt_bruteforce"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'mqtt_exfil' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "mqtt_exfil"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'mqtt_flood' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "mqtt_flood"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'scan' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "scan"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'slow_conn' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "slow_conn"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'slow_scan' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "slow_scan"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'ssh_bruteforce' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "ssh_bruteforce"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'synflood' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "synflood"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'udpflood' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "udpflood"
+   }
+  }
+ ],
+ "results": {
+  "split_overlap": [
+   {
+    "unit": "dup",
+    "n_groups": 65900,
+    "test_rows_overlapping": 172691,
+    "overlap_share": 0.9069429126621501,
+    "test_groups_shared": 0.28736707783921733
+   },
+   {
+    "unit": "5tuple",
+    "n_groups": 573460,
+    "test_rows_overlapping": 25643,
+    "overlap_share": 0.13467254871067696,
+    "test_groups_shared": 0.13404127429372872
+   },
+   {
+    "unit": "hostpair",
+    "n_groups": 633,
+    "test_rows_overlapping": 190389,
+    "overlap_share": 0.999889711674807,
+    "test_groups_shared": 0.980072463768116
+   },
+   {
+    "unit": "session:300",
+    "n_groups": 5025,
+    "test_rows_overlapping": 189787,
+    "overlap_share": 0.9967281130192742,
+    "test_groups_shared": 0.8294640298079679
+   },
+   {
+    "unit": "capture",
+    "n_groups": 1,
+    "test_rows_overlapping": 190410,
+    "overlap_share": 1.0,
+    "test_groups_shared": 1.0
+   }
+  ],
+  "unit_validity": [
+   {
+    "unit": "dup",
+    "n_groups": 65900,
+    "confined_classes": [
+     "scan",
+     "synflood"
+    ],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.2967915449552386,
+    "test_attack_share": 0.010569455282869625
+   },
+   {
+    "unit": "5tuple",
+    "n_groups": 573460,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.200000630220987,
+    "test_attack_share": 0.01211596029620293
+   },
+   {
+    "unit": "hostpair",
+    "n_groups": 633,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.20343848570501247,
+    "test_attack_share": 0.010083486934836822
+   },
+   {
+    "unit": "session:300",
+    "n_groups": 5025,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.19994391033215797,
+    "test_attack_share": 0.014901027548383029
+   },
+   {
+    "unit": "capture",
+    "n_groups": 1,
+    "confined_classes": [
+     "dns_tunnel",
+     "http_probe",
+     "mqtt_bruteforce",
+     "mqtt_exfil",
+     "mqtt_flood",
+     "scan",
+     "slow_conn",
+     "slow_scan",
+     "ssh_bruteforce",
+     "synflood",
+     "udpflood"
+    ],
+    "scheme": "none",
+    "valid": false,
+    "reasons": [
+     "fewer than two groups"
+    ],
+    "folds_valid": 0
+   }
+  ],
+  "capture_encoding": []
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.17.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+ }
+}

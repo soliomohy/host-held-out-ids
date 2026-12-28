@@ -1,0 +1,4257 @@
+file,tool,signal,value
+P0_base,idsaudit,status C1,PASS
+P0_base,idsaudit,status C2,PASS
+P0_base,idsaudit,status C3,PASS
+P0_base,idsaudit,status C4,SKIP
+P0_base,idsaudit,C2 columns,
+P0_base,idsaudit,C3: file-order balanced accuracy,0.5
+P0_base,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P0_base,idsaudit,C3: rows with an exact duplicate (%),0.0
+P0_base,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P0_base,leakdepth,overlap dup,0.95651
+P0_base,leakdepth,overlap 5tuple,0.34688
+P0_base,leakdepth,overlap hostpair,1.0
+P0_base,leakdepth,overlap session:300,0.99653
+P0_base,leakdepth,overlap capture,1.0
+P0_base,leakdepth,valid dup,True
+P0_base,leakdepth,valid 5tuple,True
+P0_base,leakdepth,valid hostpair,True
+P0_base,leakdepth,valid session:300,True
+P0_base,leakdepth,valid capture,True
+P0_base,leakdepth,confined dup,scan
+P0_base,leakdepth,confined 5tuple,
+P0_base,leakdepth,confined hostpair,
+P0_base,leakdepth,confined session:300,
+P0_base,leakdepth,confined capture,
+P0_base,leakdepth,capture-encoding columns,
+P0_base,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P0_base,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P0_base,dbs,F1 dns_tunnel IN_BYTES,0.5
+P0_base,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P0_base,dbs,F1 dns_tunnel IN_PKTS,0.5
+P0_base,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P0_base,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P0_base,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P0_base,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P0_base,dbs,F1 dns_tunnel L7_PROTO,0.5
+P0_base,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P0_base,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P0_base,dbs,F1 dns_tunnel PROTOCOL,0.5
+P0_base,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P0_base,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P0_base,dbs,F1 http_probe TCP_FLAGS,0.4998
+P0_base,dbs,F1 http_probe L4_DST_PORT,0.4998
+P0_base,dbs,F1 http_probe OUT_PKTS,0.4998
+P0_base,dbs,F1 http_probe L7_PROTO,0.4998
+P0_base,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P0_base,dbs,F1 http_probe PROTOCOL,0.4998
+P0_base,dbs,F1 http_probe IN_PKTS,0.4998
+P0_base,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P0_base,dbs,F1 http_probe IN_BYTES,1.0
+P0_base,dbs,F1 http_probe OUT_BYTES,1.0
+P0_base,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P0_base,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P0_base,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P0_base,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P0_base,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P0_base,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P0_base,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P0_base,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P0_base,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P0_base,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P0_base,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P0_base,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P0_base,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P0_base,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P0_base,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P0_base,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P0_base,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P0_base,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P0_base,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P0_base,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P0_base,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P0_base,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P0_base,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P0_base,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P0_base,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P0_base,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P0_base,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P0_base,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P0_base,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P0_base,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P0_base,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P0_base,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P0_base,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P0_base,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P0_base,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P0_base,dbs,F1 mqtt_flood IN_BYTES,1.0
+P0_base,dbs,F1 scan L4_SRC_PORT,0.4993
+P0_base,dbs,F1 scan OUT_PKTS,0.4995
+P0_base,dbs,F1 scan IN_PKTS,0.4995
+P0_base,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P0_base,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P0_base,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P0_base,dbs,F1 scan PROTOCOL,0.4995
+P0_base,dbs,F1 scan OUT_BYTES,0.4995
+P0_base,dbs,F1 scan L7_PROTO,0.4995
+P0_base,dbs,F1 scan TCP_FLAGS,0.4995
+P0_base,dbs,F1 scan L4_DST_PORT,0.9794
+P0_base,dbs,F1 scan IN_BYTES,1.0
+P0_base,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P0_base,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P0_base,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P0_base,dbs,F1 slow_conn PROTOCOL,0.4989
+P0_base,dbs,F1 slow_conn IN_PKTS,0.4989
+P0_base,dbs,F1 slow_conn OUT_PKTS,0.4989
+P0_base,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P0_base,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P0_base,dbs,F1 slow_conn L7_PROTO,0.4989
+P0_base,dbs,F1 slow_conn IN_BYTES,0.7817
+P0_base,dbs,F1 slow_conn OUT_BYTES,0.9746
+P0_base,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P0_base,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P0_base,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P0_base,dbs,F1 slow_scan IN_BYTES,0.5
+P0_base,dbs,F1 slow_scan OUT_BYTES,0.5
+P0_base,dbs,F1 slow_scan OUT_PKTS,0.5
+P0_base,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P0_base,dbs,F1 slow_scan IN_PKTS,0.5
+P0_base,dbs,F1 slow_scan L4_DST_PORT,1.0
+P0_base,dbs,F1 slow_scan L7_PROTO,0.5
+P0_base,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P0_base,dbs,F1 slow_scan TCP_FLAGS,0.5
+P0_base,dbs,F1 slow_scan PROTOCOL,0.5
+P0_base,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P0_base,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P0_base,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P0_base,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P0_base,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P0_base,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P0_base,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P0_base,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P0_base,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P0_base,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P0_base,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P0_base,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P0_base,dbs,F1 synflood L4_SRC_PORT,0.4997
+P0_base,dbs,F1 synflood OUT_PKTS,0.4998
+P0_base,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P0_base,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P0_base,dbs,F1 synflood IN_PKTS,0.6872
+P0_base,dbs,F1 synflood L4_DST_PORT,0.4998
+P0_base,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P0_base,dbs,F1 synflood PROTOCOL,0.4998
+P0_base,dbs,F1 synflood L7_PROTO,0.4998
+P0_base,dbs,F1 synflood OUT_BYTES,0.7498
+P0_base,dbs,F1 synflood TCP_FLAGS,0.4998
+P0_base,dbs,F1 synflood IN_BYTES,0.939
+P0_base,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P0_base,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P0_base,dbs,F1 udpflood IN_PKTS,0.4996
+P0_base,dbs,F1 udpflood TCP_FLAGS,0.4996
+P0_base,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P0_base,dbs,F1 udpflood PROTOCOL,0.4996
+P0_base,dbs,F1 udpflood L4_DST_PORT,0.4996
+P0_base,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P0_base,dbs,F1 udpflood L7_PROTO,0.4996
+P0_base,dbs,F1 udpflood OUT_PKTS,0.4996
+P0_base,dbs,F1 udpflood OUT_BYTES,0.4996
+P0_base,dbs,F1 udpflood IN_BYTES,1.0
+P0s1_base,idsaudit,status C1,PASS
+P0s1_base,idsaudit,status C2,PASS
+P0s1_base,idsaudit,status C3,PASS
+P0s1_base,idsaudit,status C4,SKIP
+P0s1_base,idsaudit,C2 columns,
+P0s1_base,idsaudit,C3: file-order balanced accuracy,0.5
+P0s1_base,idsaudit,C3: label runs (observed / expected if shuffled),12455 / 15197
+P0s1_base,idsaudit,C3: rows with an exact duplicate (%),0.0
+P0s1_base,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P0s1_base,leakdepth,overlap dup,0.90694
+P0s1_base,leakdepth,overlap 5tuple,0.13467
+P0s1_base,leakdepth,overlap hostpair,0.99989
+P0s1_base,leakdepth,overlap session:300,0.99673
+P0s1_base,leakdepth,overlap capture,1.0
+P0s1_base,leakdepth,valid dup,True
+P0s1_base,leakdepth,valid 5tuple,True
+P0s1_base,leakdepth,valid hostpair,True
+P0s1_base,leakdepth,valid session:300,True
+P0s1_base,leakdepth,valid capture,False
+P0s1_base,leakdepth,confined dup,scan;synflood
+P0s1_base,leakdepth,confined 5tuple,
+P0s1_base,leakdepth,confined hostpair,
+P0s1_base,leakdepth,confined session:300,
+P0s1_base,leakdepth,confined capture,dns_tunnel;http_probe;mqtt_bruteforce;mqtt_exfil;mqtt_flood;scan;slow_conn;slow_scan;ssh_bruteforce;synflood;udpflood
+P0s1_base,leakdepth,capture-encoding columns,
+P0s1_base,leakdepth,findings,capture-confined-class:capture;invalid-capture:capture;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P0s1_base,dbs,F1 dns_tunnel L4_SRC_PORT,1.0
+P0s1_base,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P0s1_base,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P0s1_base,dbs,F1 dns_tunnel IPV4_SRC_ADDR,1.0
+P0s1_base,dbs,F1 dns_tunnel IN_BYTES,1.0
+P0s1_base,dbs,F1 dns_tunnel IPV4_DST_ADDR,1.0
+P0s1_base,dbs,F1 dns_tunnel IN_PKTS,0.5
+P0s1_base,dbs,F1 dns_tunnel L4_DST_PORT,1.0
+P0s1_base,dbs,F1 dns_tunnel OUT_PKTS,0.5
+P0s1_base,dbs,F1 dns_tunnel L7_PROTO,1.0
+P0s1_base,dbs,F1 dns_tunnel PROTOCOL,1.0
+P0s1_base,dbs,F1 dns_tunnel TCP_FLAGS,1.0
+P0s1_base,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P0s1_base,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P0s1_base,dbs,F1 http_probe OUT_PKTS,0.4998
+P0s1_base,dbs,F1 http_probe L4_DST_PORT,0.4998
+P0s1_base,dbs,F1 http_probe TCP_FLAGS,0.4998
+P0s1_base,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P0s1_base,dbs,F1 http_probe L7_PROTO,0.4998
+P0s1_base,dbs,F1 http_probe IN_PKTS,0.4998
+P0s1_base,dbs,F1 http_probe PROTOCOL,0.4998
+P0s1_base,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.9285
+P0s1_base,dbs,F1 http_probe IN_BYTES,0.9285
+P0s1_base,dbs,F1 http_probe OUT_BYTES,0.9285
+P0s1_base,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4991
+P0s1_base,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce L7_PROTO,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce PROTOCOL,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4994
+P0s1_base,dbs,F1 mqtt_bruteforce IN_PKTS,0.9623
+P0s1_base,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P0s1_base,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P0s1_base,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P0s1_base,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P0s1_base,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P0s1_base,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P0s1_base,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P0s1_base,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P0s1_base,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P0s1_base,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P0s1_base,dbs,F1 mqtt_exfil IN_BYTES,0.4998
+P0s1_base,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P0s1_base,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P0s1_base,dbs,F1 mqtt_flood L4_SRC_PORT,0.4996
+P0s1_base,dbs,F1 mqtt_flood OUT_PKTS,0.4997
+P0s1_base,dbs,F1 mqtt_flood TCP_FLAGS,0.4997
+P0s1_base,dbs,F1 mqtt_flood L7_PROTO,0.4997
+P0s1_base,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4997
+P0s1_base,dbs,F1 mqtt_flood L4_DST_PORT,0.4997
+P0s1_base,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4997
+P0s1_base,dbs,F1 mqtt_flood OUT_BYTES,0.4997
+P0s1_base,dbs,F1 mqtt_flood PROTOCOL,0.4997
+P0s1_base,dbs,F1 mqtt_flood IN_PKTS,0.8999
+P0s1_base,dbs,F1 mqtt_flood IN_BYTES,1.0
+P0s1_base,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9821
+P0s1_base,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4997
+P0s1_base,dbs,F1 scan L4_SRC_PORT,0.4995
+P0s1_base,dbs,F1 scan IN_PKTS,0.4997
+P0s1_base,dbs,F1 scan OUT_PKTS,0.4997
+P0s1_base,dbs,F1 scan IPV4_SRC_ADDR,0.4997
+P0s1_base,dbs,F1 scan IPV4_DST_ADDR,0.4997
+P0s1_base,dbs,F1 scan PROTOCOL,0.4997
+P0s1_base,dbs,F1 scan OUT_BYTES,0.4997
+P0s1_base,dbs,F1 scan L7_PROTO,0.4997
+P0s1_base,dbs,F1 scan TCP_FLAGS,0.4997
+P0s1_base,dbs,F1 scan L4_DST_PORT,1.0
+P0s1_base,dbs,F1 scan IN_BYTES,1.0
+P0s1_base,dbs,F1 slow_conn L4_SRC_PORT,0.499
+P0s1_base,dbs,F1 slow_conn TCP_FLAGS,0.4992
+P0s1_base,dbs,F1 slow_conn PROTOCOL,0.4992
+P0s1_base,dbs,F1 slow_conn OUT_PKTS,0.4992
+P0s1_base,dbs,F1 slow_conn IN_PKTS,0.4992
+P0s1_base,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4992
+P0s1_base,dbs,F1 slow_conn IPV4_DST_ADDR,0.4992
+P0s1_base,dbs,F1 slow_conn L7_PROTO,0.4992
+P0s1_base,dbs,F1 slow_conn L4_DST_PORT,0.4992
+P0s1_base,dbs,F1 slow_conn IN_BYTES,0.7397
+P0s1_base,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.988
+P0s1_base,dbs,F1 slow_conn OUT_BYTES,0.988
+P0s1_base,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P0s1_base,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P0s1_base,dbs,F1 slow_scan IN_PKTS,0.5
+P0s1_base,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P0s1_base,dbs,F1 slow_scan OUT_PKTS,0.5
+P0s1_base,dbs,F1 slow_scan OUT_BYTES,0.5
+P0s1_base,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P0s1_base,dbs,F1 slow_scan L4_DST_PORT,0.5
+P0s1_base,dbs,F1 slow_scan IN_BYTES,0.5
+P0s1_base,dbs,F1 slow_scan L7_PROTO,0.5
+P0s1_base,dbs,F1 slow_scan TCP_FLAGS,0.5
+P0s1_base,dbs,F1 slow_scan PROTOCOL,0.5
+P0s1_base,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P0s1_base,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P0s1_base,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7666
+P0s1_base,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P0s1_base,dbs,F1 ssh_bruteforce IN_BYTES,0.9
+P0s1_base,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P0s1_base,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,0.9444
+P0s1_base,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P0s1_base,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P0s1_base,dbs,F1 ssh_bruteforce L7_PROTO,0.7499
+P0s1_base,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P0s1_base,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P0s1_base,dbs,F1 synflood L4_SRC_PORT,0.4998
+P0s1_base,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P0s1_base,dbs,F1 synflood OUT_PKTS,0.4998
+P0s1_base,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P0s1_base,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P0s1_base,dbs,F1 synflood L4_DST_PORT,0.4998
+P0s1_base,dbs,F1 synflood PROTOCOL,0.4998
+P0s1_base,dbs,F1 synflood L7_PROTO,0.4998
+P0s1_base,dbs,F1 synflood IN_BYTES,0.9358
+P0s1_base,dbs,F1 synflood IN_PKTS,0.9145
+P0s1_base,dbs,F1 synflood OUT_BYTES,1.0
+P0s1_base,dbs,F1 synflood TCP_FLAGS,0.4998
+P0s1_base,dbs,F1 udpflood L4_SRC_PORT,0.4995
+P0s1_base,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4995
+P0s1_base,dbs,F1 udpflood IN_PKTS,0.4995
+P0s1_base,dbs,F1 udpflood TCP_FLAGS,0.4995
+P0s1_base,dbs,F1 udpflood L4_DST_PORT,0.4995
+P0s1_base,dbs,F1 udpflood PROTOCOL,0.4995
+P0s1_base,dbs,F1 udpflood IPV4_DST_ADDR,0.4995
+P0s1_base,dbs,F1 udpflood IPV4_SRC_ADDR,0.4995
+P0s1_base,dbs,F1 udpflood L7_PROTO,0.4995
+P0s1_base,dbs,F1 udpflood OUT_BYTES,0.4995
+P0s1_base,dbs,F1 udpflood OUT_PKTS,0.4995
+P0s1_base,dbs,F1 udpflood IN_BYTES,1.0
+P1_k1_s10,idsaudit,status C1,PASS
+P1_k1_s10,idsaudit,status C2,PASS
+P1_k1_s10,idsaudit,status C3,PASS
+P1_k1_s10,idsaudit,status C4,SKIP
+P1_k1_s10,idsaudit,C2 columns,
+P1_k1_s10,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k1_s10,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k1_s10,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k1_s10,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k1_s10,leakdepth,overlap dup,0.95651
+P1_k1_s10,leakdepth,overlap 5tuple,0.34688
+P1_k1_s10,leakdepth,overlap hostpair,1.0
+P1_k1_s10,leakdepth,overlap session:300,0.99653
+P1_k1_s10,leakdepth,overlap capture,1.0
+P1_k1_s10,leakdepth,valid dup,True
+P1_k1_s10,leakdepth,valid 5tuple,True
+P1_k1_s10,leakdepth,valid hostpair,True
+P1_k1_s10,leakdepth,valid session:300,True
+P1_k1_s10,leakdepth,valid capture,True
+P1_k1_s10,leakdepth,confined dup,scan
+P1_k1_s10,leakdepth,confined 5tuple,
+P1_k1_s10,leakdepth,confined hostpair,
+P1_k1_s10,leakdepth,confined session:300,
+P1_k1_s10,leakdepth,confined capture,
+P1_k1_s10,leakdepth,capture-encoding columns,
+P1_k1_s10,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k1_s10,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k1_s10,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k1_s10,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k1_s10,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k1_s10,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k1_s10,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s10,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k1_s10,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k1_s10,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k1_s10,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k1_s10,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k1_s10,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k1_s10,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k1_s10,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k1_s10,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k1_s10,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k1_s10,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k1_s10,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k1_s10,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k1_s10,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k1_s10,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k1_s10,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s10,dbs,F1 http_probe IN_BYTES,1.0
+P1_k1_s10,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k1_s10,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k1_s10,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k1_s10,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k1_s10,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k1_s10,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k1_s10,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k1_s10,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k1_s10,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k1_s10,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k1_s10,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k1_s10,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k1_s10,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k1_s10,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k1_s10,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k1_s10,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k1_s10,dbs,F1 scan IN_PKTS,0.4995
+P1_k1_s10,dbs,F1 scan OUT_PKTS,0.4995
+P1_k1_s10,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k1_s10,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k1_s10,dbs,F1 scan PROTOCOL,0.4995
+P1_k1_s10,dbs,F1 scan OUT_BYTES,0.4995
+P1_k1_s10,dbs,F1 scan L7_PROTO,0.4995
+P1_k1_s10,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k1_s10,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k1_s10,dbs,F1 scan IN_BYTES,1.0
+P1_k1_s10,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k1_s10,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k1_s10,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k1_s10,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k1_s10,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k1_s10,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k1_s10,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k1_s10,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k1_s10,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k1_s10,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k1_s10,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k1_s10,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k1_s10,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k1_s10,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k1_s10,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k1_s10,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k1_s10,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k1_s10,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k1_s10,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k1_s10,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k1_s10,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k1_s10,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k1_s10,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k1_s10,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k1_s10,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k1_s10,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k1_s10,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k1_s10,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s10,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k1_s10,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k1_s10,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k1_s10,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k1_s10,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k1_s10,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k1_s10,dbs,F1 synflood IN_PKTS,0.6872
+P1_k1_s10,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k1_s10,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k1_s10,dbs,F1 synflood PROTOCOL,0.4998
+P1_k1_s10,dbs,F1 synflood L7_PROTO,0.4998
+P1_k1_s10,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k1_s10,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k1_s10,dbs,F1 synflood IN_BYTES,0.939
+P1_k1_s10,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k1_s10,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k1_s10,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k1_s10,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k1_s10,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k1_s10,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k1_s10,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k1_s10,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k1_s10,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k1_s10,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k1_s10,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k1_s10,dbs,F1 udpflood IN_BYTES,1.0
+P1_k1_s100,idsaudit,status C1,PASS
+P1_k1_s100,idsaudit,status C2,FAIL
+P1_k1_s100,idsaudit,status C3,PASS
+P1_k1_s100,idsaudit,status C4,SKIP
+P1_k1_s100,idsaudit,C2 columns,OUT_BYTES
+P1_k1_s100,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k1_s100,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k1_s100,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k1_s100,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k1_s100,leakdepth,overlap dup,0.95651
+P1_k1_s100,leakdepth,overlap 5tuple,0.34688
+P1_k1_s100,leakdepth,overlap hostpair,1.0
+P1_k1_s100,leakdepth,overlap session:300,0.99653
+P1_k1_s100,leakdepth,overlap capture,1.0
+P1_k1_s100,leakdepth,valid dup,True
+P1_k1_s100,leakdepth,valid 5tuple,True
+P1_k1_s100,leakdepth,valid hostpair,True
+P1_k1_s100,leakdepth,valid session:300,True
+P1_k1_s100,leakdepth,valid capture,True
+P1_k1_s100,leakdepth,confined dup,scan
+P1_k1_s100,leakdepth,confined 5tuple,
+P1_k1_s100,leakdepth,confined hostpair,
+P1_k1_s100,leakdepth,confined session:300,
+P1_k1_s100,leakdepth,confined capture,
+P1_k1_s100,leakdepth,capture-encoding columns,
+P1_k1_s100,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k1_s100,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k1_s100,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k1_s100,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k1_s100,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k1_s100,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k1_s100,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s100,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k1_s100,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k1_s100,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k1_s100,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k1_s100,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k1_s100,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k1_s100,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k1_s100,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k1_s100,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k1_s100,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k1_s100,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k1_s100,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k1_s100,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k1_s100,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k1_s100,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k1_s100,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s100,dbs,F1 http_probe IN_BYTES,1.0
+P1_k1_s100,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k1_s100,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k1_s100,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k1_s100,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k1_s100,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k1_s100,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k1_s100,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k1_s100,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k1_s100,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k1_s100,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k1_s100,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k1_s100,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k1_s100,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k1_s100,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k1_s100,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k1_s100,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k1_s100,dbs,F1 scan OUT_PKTS,0.4995
+P1_k1_s100,dbs,F1 scan IN_PKTS,0.4995
+P1_k1_s100,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k1_s100,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k1_s100,dbs,F1 scan PROTOCOL,0.4995
+P1_k1_s100,dbs,F1 scan OUT_BYTES,0.4995
+P1_k1_s100,dbs,F1 scan L7_PROTO,0.4995
+P1_k1_s100,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k1_s100,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k1_s100,dbs,F1 scan IN_BYTES,1.0
+P1_k1_s100,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k1_s100,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k1_s100,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k1_s100,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k1_s100,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k1_s100,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k1_s100,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k1_s100,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k1_s100,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k1_s100,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k1_s100,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k1_s100,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k1_s100,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k1_s100,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k1_s100,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k1_s100,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k1_s100,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k1_s100,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k1_s100,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k1_s100,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k1_s100,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k1_s100,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k1_s100,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k1_s100,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k1_s100,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k1_s100,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k1_s100,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s100,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k1_s100,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k1_s100,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k1_s100,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k1_s100,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k1_s100,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k1_s100,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k1_s100,dbs,F1 synflood IN_PKTS,0.6872
+P1_k1_s100,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k1_s100,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k1_s100,dbs,F1 synflood PROTOCOL,0.4998
+P1_k1_s100,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k1_s100,dbs,F1 synflood L7_PROTO,0.4998
+P1_k1_s100,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k1_s100,dbs,F1 synflood IN_BYTES,0.939
+P1_k1_s100,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k1_s100,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k1_s100,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k1_s100,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k1_s100,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k1_s100,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k1_s100,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k1_s100,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k1_s100,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k1_s100,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k1_s100,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k1_s100,dbs,F1 udpflood IN_BYTES,1.0
+P1_k1_s50,idsaudit,status C1,PASS
+P1_k1_s50,idsaudit,status C2,PASS
+P1_k1_s50,idsaudit,status C3,PASS
+P1_k1_s50,idsaudit,status C4,SKIP
+P1_k1_s50,idsaudit,C2 columns,
+P1_k1_s50,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k1_s50,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k1_s50,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k1_s50,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k1_s50,leakdepth,overlap dup,0.95651
+P1_k1_s50,leakdepth,overlap 5tuple,0.34688
+P1_k1_s50,leakdepth,overlap hostpair,1.0
+P1_k1_s50,leakdepth,overlap session:300,0.99653
+P1_k1_s50,leakdepth,overlap capture,1.0
+P1_k1_s50,leakdepth,valid dup,True
+P1_k1_s50,leakdepth,valid 5tuple,True
+P1_k1_s50,leakdepth,valid hostpair,True
+P1_k1_s50,leakdepth,valid session:300,True
+P1_k1_s50,leakdepth,valid capture,True
+P1_k1_s50,leakdepth,confined dup,scan
+P1_k1_s50,leakdepth,confined 5tuple,
+P1_k1_s50,leakdepth,confined hostpair,
+P1_k1_s50,leakdepth,confined session:300,
+P1_k1_s50,leakdepth,confined capture,
+P1_k1_s50,leakdepth,capture-encoding columns,
+P1_k1_s50,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k1_s50,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k1_s50,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k1_s50,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k1_s50,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k1_s50,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k1_s50,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s50,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k1_s50,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k1_s50,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k1_s50,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k1_s50,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k1_s50,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k1_s50,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k1_s50,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k1_s50,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k1_s50,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k1_s50,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k1_s50,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k1_s50,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k1_s50,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k1_s50,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k1_s50,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s50,dbs,F1 http_probe IN_BYTES,1.0
+P1_k1_s50,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k1_s50,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k1_s50,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k1_s50,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k1_s50,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k1_s50,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k1_s50,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k1_s50,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k1_s50,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k1_s50,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k1_s50,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k1_s50,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k1_s50,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k1_s50,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k1_s50,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k1_s50,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k1_s50,dbs,F1 scan OUT_PKTS,0.4995
+P1_k1_s50,dbs,F1 scan IN_PKTS,0.4995
+P1_k1_s50,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k1_s50,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k1_s50,dbs,F1 scan PROTOCOL,0.4995
+P1_k1_s50,dbs,F1 scan OUT_BYTES,0.4995
+P1_k1_s50,dbs,F1 scan L7_PROTO,0.4995
+P1_k1_s50,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k1_s50,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k1_s50,dbs,F1 scan IN_BYTES,1.0
+P1_k1_s50,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k1_s50,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k1_s50,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k1_s50,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k1_s50,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k1_s50,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k1_s50,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k1_s50,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k1_s50,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k1_s50,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k1_s50,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k1_s50,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k1_s50,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k1_s50,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k1_s50,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k1_s50,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k1_s50,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k1_s50,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k1_s50,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k1_s50,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k1_s50,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k1_s50,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k1_s50,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k1_s50,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k1_s50,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k1_s50,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k1_s50,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k1_s50,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k1_s50,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k1_s50,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k1_s50,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k1_s50,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k1_s50,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k1_s50,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k1_s50,dbs,F1 synflood IN_PKTS,0.6872
+P1_k1_s50,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k1_s50,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k1_s50,dbs,F1 synflood PROTOCOL,0.4998
+P1_k1_s50,dbs,F1 synflood L7_PROTO,0.4998
+P1_k1_s50,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k1_s50,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k1_s50,dbs,F1 synflood IN_BYTES,0.939
+P1_k1_s50,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k1_s50,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k1_s50,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k1_s50,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k1_s50,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k1_s50,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k1_s50,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k1_s50,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k1_s50,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k1_s50,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k1_s50,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k1_s50,dbs,F1 udpflood IN_BYTES,1.0
+P1_k3_s10,idsaudit,status C1,PASS
+P1_k3_s10,idsaudit,status C2,PASS
+P1_k3_s10,idsaudit,status C3,PASS
+P1_k3_s10,idsaudit,status C4,SKIP
+P1_k3_s10,idsaudit,C2 columns,
+P1_k3_s10,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k3_s10,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k3_s10,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k3_s10,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k3_s10,leakdepth,overlap dup,0.95651
+P1_k3_s10,leakdepth,overlap 5tuple,0.34688
+P1_k3_s10,leakdepth,overlap hostpair,1.0
+P1_k3_s10,leakdepth,overlap session:300,0.99653
+P1_k3_s10,leakdepth,overlap capture,1.0
+P1_k3_s10,leakdepth,valid dup,True
+P1_k3_s10,leakdepth,valid 5tuple,True
+P1_k3_s10,leakdepth,valid hostpair,True
+P1_k3_s10,leakdepth,valid session:300,True
+P1_k3_s10,leakdepth,valid capture,True
+P1_k3_s10,leakdepth,confined dup,scan
+P1_k3_s10,leakdepth,confined 5tuple,
+P1_k3_s10,leakdepth,confined hostpair,
+P1_k3_s10,leakdepth,confined session:300,
+P1_k3_s10,leakdepth,confined capture,
+P1_k3_s10,leakdepth,capture-encoding columns,
+P1_k3_s10,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k3_s10,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k3_s10,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k3_s10,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k3_s10,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k3_s10,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s10,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k3_s10,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k3_s10,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k3_s10,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k3_s10,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k3_s10,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k3_s10,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k3_s10,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k3_s10,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k3_s10,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k3_s10,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k3_s10,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k3_s10,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k3_s10,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k3_s10,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k3_s10,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k3_s10,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s10,dbs,F1 http_probe IN_BYTES,1.0
+P1_k3_s10,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k3_s10,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k3_s10,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k3_s10,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k3_s10,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k3_s10,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k3_s10,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k3_s10,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k3_s10,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k3_s10,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k3_s10,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k3_s10,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k3_s10,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k3_s10,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k3_s10,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k3_s10,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k3_s10,dbs,F1 scan IN_PKTS,0.4995
+P1_k3_s10,dbs,F1 scan OUT_PKTS,0.4995
+P1_k3_s10,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k3_s10,dbs,F1 scan PROTOCOL,0.4995
+P1_k3_s10,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k3_s10,dbs,F1 scan OUT_BYTES,0.4995
+P1_k3_s10,dbs,F1 scan L7_PROTO,0.4995
+P1_k3_s10,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k3_s10,dbs,F1 scan IN_BYTES,1.0
+P1_k3_s10,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k3_s10,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k3_s10,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k3_s10,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k3_s10,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k3_s10,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k3_s10,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k3_s10,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k3_s10,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k3_s10,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k3_s10,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k3_s10,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k3_s10,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k3_s10,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k3_s10,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k3_s10,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k3_s10,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k3_s10,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k3_s10,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k3_s10,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k3_s10,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k3_s10,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k3_s10,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k3_s10,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k3_s10,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k3_s10,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k3_s10,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k3_s10,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k3_s10,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k3_s10,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s10,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k3_s10,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k3_s10,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k3_s10,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k3_s10,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k3_s10,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k3_s10,dbs,F1 synflood IN_PKTS,0.6872
+P1_k3_s10,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k3_s10,dbs,F1 synflood PROTOCOL,0.4998
+P1_k3_s10,dbs,F1 synflood L7_PROTO,0.4998
+P1_k3_s10,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k3_s10,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k3_s10,dbs,F1 synflood IN_BYTES,0.939
+P1_k3_s10,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k3_s10,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k3_s10,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k3_s10,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k3_s10,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k3_s10,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k3_s10,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k3_s10,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k3_s10,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k3_s10,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k3_s10,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k3_s10,dbs,F1 udpflood IN_BYTES,1.0
+P1_k3_s100,idsaudit,status C1,PASS
+P1_k3_s100,idsaudit,status C2,FAIL
+P1_k3_s100,idsaudit,status C3,PASS
+P1_k3_s100,idsaudit,status C4,SKIP
+P1_k3_s100,idsaudit,C2 columns,OUT_BYTES;OUT_PKTS;TCP_FLAGS
+P1_k3_s100,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k3_s100,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k3_s100,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k3_s100,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k3_s100,leakdepth,overlap dup,0.95651
+P1_k3_s100,leakdepth,overlap 5tuple,0.34688
+P1_k3_s100,leakdepth,overlap hostpair,1.0
+P1_k3_s100,leakdepth,overlap session:300,0.99653
+P1_k3_s100,leakdepth,overlap capture,1.0
+P1_k3_s100,leakdepth,valid dup,True
+P1_k3_s100,leakdepth,valid 5tuple,True
+P1_k3_s100,leakdepth,valid hostpair,True
+P1_k3_s100,leakdepth,valid session:300,True
+P1_k3_s100,leakdepth,valid capture,True
+P1_k3_s100,leakdepth,confined dup,scan
+P1_k3_s100,leakdepth,confined 5tuple,
+P1_k3_s100,leakdepth,confined hostpair,
+P1_k3_s100,leakdepth,confined session:300,
+P1_k3_s100,leakdepth,confined capture,
+P1_k3_s100,leakdepth,capture-encoding columns,
+P1_k3_s100,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k3_s100,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k3_s100,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k3_s100,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k3_s100,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k3_s100,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k3_s100,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s100,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k3_s100,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k3_s100,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k3_s100,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k3_s100,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k3_s100,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k3_s100,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k3_s100,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k3_s100,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k3_s100,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k3_s100,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k3_s100,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k3_s100,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k3_s100,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k3_s100,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k3_s100,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s100,dbs,F1 http_probe IN_BYTES,1.0
+P1_k3_s100,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k3_s100,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k3_s100,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k3_s100,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k3_s100,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k3_s100,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k3_s100,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k3_s100,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k3_s100,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k3_s100,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k3_s100,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k3_s100,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k3_s100,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k3_s100,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k3_s100,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k3_s100,dbs,F1 scan OUT_PKTS,0.4995
+P1_k3_s100,dbs,F1 scan IN_PKTS,0.4995
+P1_k3_s100,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k3_s100,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k3_s100,dbs,F1 scan PROTOCOL,0.4995
+P1_k3_s100,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k3_s100,dbs,F1 scan OUT_BYTES,0.4995
+P1_k3_s100,dbs,F1 scan L7_PROTO,0.4995
+P1_k3_s100,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k3_s100,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k3_s100,dbs,F1 scan IN_BYTES,1.0
+P1_k3_s100,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k3_s100,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k3_s100,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k3_s100,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k3_s100,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k3_s100,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k3_s100,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k3_s100,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k3_s100,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k3_s100,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k3_s100,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k3_s100,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k3_s100,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k3_s100,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k3_s100,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k3_s100,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k3_s100,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k3_s100,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k3_s100,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k3_s100,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k3_s100,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k3_s100,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k3_s100,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k3_s100,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k3_s100,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k3_s100,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k3_s100,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k3_s100,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k3_s100,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s100,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k3_s100,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k3_s100,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k3_s100,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k3_s100,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k3_s100,dbs,F1 synflood IN_PKTS,0.6872
+P1_k3_s100,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k3_s100,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k3_s100,dbs,F1 synflood PROTOCOL,0.4998
+P1_k3_s100,dbs,F1 synflood L7_PROTO,0.4998
+P1_k3_s100,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k3_s100,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k3_s100,dbs,F1 synflood IN_BYTES,0.939
+P1_k3_s100,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k3_s100,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k3_s100,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k3_s100,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k3_s100,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k3_s100,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k3_s100,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k3_s100,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k3_s100,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k3_s100,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k3_s100,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k3_s100,dbs,F1 udpflood IN_BYTES,1.0
+P1_k3_s50,idsaudit,status C1,PASS
+P1_k3_s50,idsaudit,status C2,PASS
+P1_k3_s50,idsaudit,status C3,PASS
+P1_k3_s50,idsaudit,status C4,SKIP
+P1_k3_s50,idsaudit,C2 columns,
+P1_k3_s50,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k3_s50,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k3_s50,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k3_s50,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k3_s50,leakdepth,overlap dup,0.95651
+P1_k3_s50,leakdepth,overlap 5tuple,0.34688
+P1_k3_s50,leakdepth,overlap hostpair,1.0
+P1_k3_s50,leakdepth,overlap session:300,0.99653
+P1_k3_s50,leakdepth,overlap capture,1.0
+P1_k3_s50,leakdepth,valid dup,True
+P1_k3_s50,leakdepth,valid 5tuple,True
+P1_k3_s50,leakdepth,valid hostpair,True
+P1_k3_s50,leakdepth,valid session:300,True
+P1_k3_s50,leakdepth,valid capture,True
+P1_k3_s50,leakdepth,confined dup,scan
+P1_k3_s50,leakdepth,confined 5tuple,
+P1_k3_s50,leakdepth,confined hostpair,
+P1_k3_s50,leakdepth,confined session:300,
+P1_k3_s50,leakdepth,confined capture,
+P1_k3_s50,leakdepth,capture-encoding columns,
+P1_k3_s50,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k3_s50,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k3_s50,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k3_s50,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k3_s50,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k3_s50,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k3_s50,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s50,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k3_s50,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k3_s50,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k3_s50,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k3_s50,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k3_s50,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k3_s50,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k3_s50,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k3_s50,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k3_s50,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k3_s50,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k3_s50,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k3_s50,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k3_s50,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k3_s50,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k3_s50,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s50,dbs,F1 http_probe IN_BYTES,1.0
+P1_k3_s50,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k3_s50,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k3_s50,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k3_s50,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k3_s50,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k3_s50,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k3_s50,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k3_s50,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k3_s50,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k3_s50,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k3_s50,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k3_s50,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k3_s50,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k3_s50,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k3_s50,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k3_s50,dbs,F1 scan OUT_PKTS,0.4995
+P1_k3_s50,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k3_s50,dbs,F1 scan IN_PKTS,0.4995
+P1_k3_s50,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k3_s50,dbs,F1 scan PROTOCOL,0.4995
+P1_k3_s50,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k3_s50,dbs,F1 scan OUT_BYTES,0.4995
+P1_k3_s50,dbs,F1 scan L7_PROTO,0.4995
+P1_k3_s50,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k3_s50,dbs,F1 scan IN_BYTES,1.0
+P1_k3_s50,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k3_s50,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k3_s50,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k3_s50,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k3_s50,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k3_s50,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k3_s50,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k3_s50,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k3_s50,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k3_s50,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k3_s50,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k3_s50,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k3_s50,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k3_s50,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k3_s50,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k3_s50,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k3_s50,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k3_s50,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k3_s50,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k3_s50,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k3_s50,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k3_s50,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k3_s50,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k3_s50,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k3_s50,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k3_s50,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k3_s50,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k3_s50,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k3_s50,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k3_s50,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k3_s50,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k3_s50,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k3_s50,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k3_s50,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k3_s50,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k3_s50,dbs,F1 synflood IN_PKTS,0.6872
+P1_k3_s50,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k3_s50,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k3_s50,dbs,F1 synflood PROTOCOL,0.4998
+P1_k3_s50,dbs,F1 synflood L7_PROTO,0.4998
+P1_k3_s50,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k3_s50,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k3_s50,dbs,F1 synflood IN_BYTES,0.939
+P1_k3_s50,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k3_s50,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k3_s50,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k3_s50,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k3_s50,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k3_s50,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k3_s50,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k3_s50,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k3_s50,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k3_s50,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k3_s50,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k3_s50,dbs,F1 udpflood IN_BYTES,1.0
+P1_k5_s10,idsaudit,status C1,PASS
+P1_k5_s10,idsaudit,status C2,PASS
+P1_k5_s10,idsaudit,status C3,PASS
+P1_k5_s10,idsaudit,status C4,SKIP
+P1_k5_s10,idsaudit,C2 columns,
+P1_k5_s10,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k5_s10,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k5_s10,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k5_s10,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k5_s10,leakdepth,overlap dup,0.95651
+P1_k5_s10,leakdepth,overlap 5tuple,0.34688
+P1_k5_s10,leakdepth,overlap hostpair,1.0
+P1_k5_s10,leakdepth,overlap session:300,0.99653
+P1_k5_s10,leakdepth,overlap capture,1.0
+P1_k5_s10,leakdepth,valid dup,True
+P1_k5_s10,leakdepth,valid 5tuple,True
+P1_k5_s10,leakdepth,valid hostpair,True
+P1_k5_s10,leakdepth,valid session:300,True
+P1_k5_s10,leakdepth,valid capture,True
+P1_k5_s10,leakdepth,confined dup,scan
+P1_k5_s10,leakdepth,confined 5tuple,
+P1_k5_s10,leakdepth,confined hostpair,
+P1_k5_s10,leakdepth,confined session:300,
+P1_k5_s10,leakdepth,confined capture,
+P1_k5_s10,leakdepth,capture-encoding columns,
+P1_k5_s10,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k5_s10,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k5_s10,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k5_s10,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k5_s10,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k5_s10,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k5_s10,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s10,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k5_s10,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k5_s10,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k5_s10,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k5_s10,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k5_s10,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k5_s10,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k5_s10,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k5_s10,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k5_s10,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k5_s10,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k5_s10,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k5_s10,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k5_s10,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k5_s10,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k5_s10,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s10,dbs,F1 http_probe IN_BYTES,1.0
+P1_k5_s10,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k5_s10,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k5_s10,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k5_s10,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k5_s10,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k5_s10,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k5_s10,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k5_s10,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k5_s10,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k5_s10,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k5_s10,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k5_s10,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k5_s10,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k5_s10,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k5_s10,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k5_s10,dbs,F1 scan IN_PKTS,0.4995
+P1_k5_s10,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k5_s10,dbs,F1 scan OUT_PKTS,0.4995
+P1_k5_s10,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k5_s10,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k5_s10,dbs,F1 scan PROTOCOL,0.4995
+P1_k5_s10,dbs,F1 scan OUT_BYTES,0.4995
+P1_k5_s10,dbs,F1 scan L7_PROTO,0.4995
+P1_k5_s10,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k5_s10,dbs,F1 scan IN_BYTES,1.0
+P1_k5_s10,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k5_s10,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k5_s10,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k5_s10,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k5_s10,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k5_s10,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k5_s10,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k5_s10,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k5_s10,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k5_s10,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k5_s10,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k5_s10,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k5_s10,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k5_s10,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k5_s10,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k5_s10,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k5_s10,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k5_s10,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k5_s10,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k5_s10,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k5_s10,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k5_s10,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k5_s10,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k5_s10,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k5_s10,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k5_s10,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k5_s10,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k5_s10,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k5_s10,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k5_s10,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s10,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k5_s10,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k5_s10,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k5_s10,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k5_s10,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k5_s10,dbs,F1 synflood IN_PKTS,0.6872
+P1_k5_s10,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k5_s10,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k5_s10,dbs,F1 synflood PROTOCOL,0.4998
+P1_k5_s10,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k5_s10,dbs,F1 synflood L7_PROTO,0.4998
+P1_k5_s10,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k5_s10,dbs,F1 synflood IN_BYTES,0.939
+P1_k5_s10,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k5_s10,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k5_s10,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k5_s10,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k5_s10,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k5_s10,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k5_s10,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k5_s10,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k5_s10,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k5_s10,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k5_s10,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k5_s10,dbs,F1 udpflood IN_BYTES,1.0
+P1_k5_s100,idsaudit,status C1,PASS
+P1_k5_s100,idsaudit,status C2,FAIL
+P1_k5_s100,idsaudit,status C3,PASS
+P1_k5_s100,idsaudit,status C4,SKIP
+P1_k5_s100,idsaudit,C2 columns,L7_PROTO;OUT_BYTES;OUT_PKTS;TCP_FLAGS
+P1_k5_s100,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k5_s100,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k5_s100,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k5_s100,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k5_s100,leakdepth,overlap dup,0.95651
+P1_k5_s100,leakdepth,overlap 5tuple,0.34688
+P1_k5_s100,leakdepth,overlap hostpair,1.0
+P1_k5_s100,leakdepth,overlap session:300,0.99653
+P1_k5_s100,leakdepth,overlap capture,1.0
+P1_k5_s100,leakdepth,valid dup,True
+P1_k5_s100,leakdepth,valid 5tuple,True
+P1_k5_s100,leakdepth,valid hostpair,True
+P1_k5_s100,leakdepth,valid session:300,True
+P1_k5_s100,leakdepth,valid capture,True
+P1_k5_s100,leakdepth,confined dup,scan
+P1_k5_s100,leakdepth,confined 5tuple,
+P1_k5_s100,leakdepth,confined hostpair,
+P1_k5_s100,leakdepth,confined session:300,
+P1_k5_s100,leakdepth,confined capture,
+P1_k5_s100,leakdepth,capture-encoding columns,
+P1_k5_s100,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k5_s100,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k5_s100,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k5_s100,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k5_s100,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k5_s100,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k5_s100,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s100,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k5_s100,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k5_s100,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k5_s100,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k5_s100,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k5_s100,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k5_s100,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k5_s100,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k5_s100,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k5_s100,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k5_s100,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k5_s100,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k5_s100,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k5_s100,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k5_s100,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k5_s100,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s100,dbs,F1 http_probe IN_BYTES,1.0
+P1_k5_s100,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k5_s100,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k5_s100,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k5_s100,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k5_s100,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k5_s100,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k5_s100,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k5_s100,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k5_s100,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k5_s100,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k5_s100,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k5_s100,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k5_s100,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k5_s100,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k5_s100,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k5_s100,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k5_s100,dbs,F1 scan OUT_PKTS,0.4995
+P1_k5_s100,dbs,F1 scan IN_PKTS,0.4995
+P1_k5_s100,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k5_s100,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k5_s100,dbs,F1 scan PROTOCOL,0.4995
+P1_k5_s100,dbs,F1 scan OUT_BYTES,0.4995
+P1_k5_s100,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k5_s100,dbs,F1 scan L7_PROTO,0.4995
+P1_k5_s100,dbs,F1 scan IN_BYTES,1.0
+P1_k5_s100,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k5_s100,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k5_s100,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k5_s100,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k5_s100,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k5_s100,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k5_s100,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k5_s100,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k5_s100,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k5_s100,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k5_s100,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k5_s100,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k5_s100,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k5_s100,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k5_s100,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k5_s100,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k5_s100,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k5_s100,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k5_s100,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k5_s100,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k5_s100,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k5_s100,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k5_s100,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k5_s100,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k5_s100,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k5_s100,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k5_s100,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k5_s100,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k5_s100,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k5_s100,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s100,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k5_s100,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k5_s100,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k5_s100,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k5_s100,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k5_s100,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k5_s100,dbs,F1 synflood IN_PKTS,0.6872
+P1_k5_s100,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k5_s100,dbs,F1 synflood PROTOCOL,0.4998
+P1_k5_s100,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k5_s100,dbs,F1 synflood L7_PROTO,0.4998
+P1_k5_s100,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k5_s100,dbs,F1 synflood IN_BYTES,0.939
+P1_k5_s100,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k5_s100,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k5_s100,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k5_s100,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k5_s100,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k5_s100,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k5_s100,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k5_s100,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k5_s100,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k5_s100,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k5_s100,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k5_s100,dbs,F1 udpflood IN_BYTES,1.0
+P1_k5_s50,idsaudit,status C1,PASS
+P1_k5_s50,idsaudit,status C2,PASS
+P1_k5_s50,idsaudit,status C3,PASS
+P1_k5_s50,idsaudit,status C4,SKIP
+P1_k5_s50,idsaudit,C2 columns,
+P1_k5_s50,idsaudit,C3: file-order balanced accuracy,0.5
+P1_k5_s50,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P1_k5_s50,idsaudit,C3: rows with an exact duplicate (%),0.0
+P1_k5_s50,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P1_k5_s50,leakdepth,overlap dup,0.95651
+P1_k5_s50,leakdepth,overlap 5tuple,0.34688
+P1_k5_s50,leakdepth,overlap hostpair,1.0
+P1_k5_s50,leakdepth,overlap session:300,0.99653
+P1_k5_s50,leakdepth,overlap capture,1.0
+P1_k5_s50,leakdepth,valid dup,True
+P1_k5_s50,leakdepth,valid 5tuple,True
+P1_k5_s50,leakdepth,valid hostpair,True
+P1_k5_s50,leakdepth,valid session:300,True
+P1_k5_s50,leakdepth,valid capture,True
+P1_k5_s50,leakdepth,confined dup,scan
+P1_k5_s50,leakdepth,confined 5tuple,
+P1_k5_s50,leakdepth,confined hostpair,
+P1_k5_s50,leakdepth,confined session:300,
+P1_k5_s50,leakdepth,confined capture,
+P1_k5_s50,leakdepth,capture-encoding columns,
+P1_k5_s50,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P1_k5_s50,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P1_k5_s50,dbs,F1 dns_tunnel IN_BYTES,0.5
+P1_k5_s50,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P1_k5_s50,dbs,F1 dns_tunnel IN_PKTS,0.5
+P1_k5_s50,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P1_k5_s50,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s50,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P1_k5_s50,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P1_k5_s50,dbs,F1 dns_tunnel L7_PROTO,0.5
+P1_k5_s50,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P1_k5_s50,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P1_k5_s50,dbs,F1 dns_tunnel PROTOCOL,0.5
+P1_k5_s50,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P1_k5_s50,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P1_k5_s50,dbs,F1 http_probe L4_DST_PORT,0.4998
+P1_k5_s50,dbs,F1 http_probe TCP_FLAGS,0.4998
+P1_k5_s50,dbs,F1 http_probe OUT_PKTS,0.4998
+P1_k5_s50,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P1_k5_s50,dbs,F1 http_probe PROTOCOL,0.4998
+P1_k5_s50,dbs,F1 http_probe L7_PROTO,0.4998
+P1_k5_s50,dbs,F1 http_probe IN_PKTS,0.4998
+P1_k5_s50,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s50,dbs,F1 http_probe OUT_BYTES,1.0
+P1_k5_s50,dbs,F1 http_probe IN_BYTES,1.0
+P1_k5_s50,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P1_k5_s50,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P1_k5_s50,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P1_k5_s50,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P1_k5_s50,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P1_k5_s50,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P1_k5_s50,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P1_k5_s50,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P1_k5_s50,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P1_k5_s50,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P1_k5_s50,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P1_k5_s50,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P1_k5_s50,dbs,F1 mqtt_flood IN_BYTES,1.0
+P1_k5_s50,dbs,F1 scan L4_SRC_PORT,0.4993
+P1_k5_s50,dbs,F1 scan IN_PKTS,0.4995
+P1_k5_s50,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P1_k5_s50,dbs,F1 scan OUT_PKTS,0.4995
+P1_k5_s50,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P1_k5_s50,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P1_k5_s50,dbs,F1 scan PROTOCOL,0.4995
+P1_k5_s50,dbs,F1 scan OUT_BYTES,0.4995
+P1_k5_s50,dbs,F1 scan L7_PROTO,0.4995
+P1_k5_s50,dbs,F1 scan TCP_FLAGS,0.4995
+P1_k5_s50,dbs,F1 scan L4_DST_PORT,0.9794
+P1_k5_s50,dbs,F1 scan IN_BYTES,1.0
+P1_k5_s50,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P1_k5_s50,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P1_k5_s50,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P1_k5_s50,dbs,F1 slow_conn PROTOCOL,0.4989
+P1_k5_s50,dbs,F1 slow_conn IN_PKTS,0.4989
+P1_k5_s50,dbs,F1 slow_conn OUT_PKTS,0.4989
+P1_k5_s50,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P1_k5_s50,dbs,F1 slow_conn L7_PROTO,0.4989
+P1_k5_s50,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P1_k5_s50,dbs,F1 slow_conn IN_BYTES,0.7817
+P1_k5_s50,dbs,F1 slow_conn OUT_BYTES,0.9746
+P1_k5_s50,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P1_k5_s50,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P1_k5_s50,dbs,F1 slow_scan IN_BYTES,0.5
+P1_k5_s50,dbs,F1 slow_scan OUT_BYTES,0.5
+P1_k5_s50,dbs,F1 slow_scan IN_PKTS,0.5
+P1_k5_s50,dbs,F1 slow_scan OUT_PKTS,0.5
+P1_k5_s50,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P1_k5_s50,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P1_k5_s50,dbs,F1 slow_scan L4_DST_PORT,1.0
+P1_k5_s50,dbs,F1 slow_scan L7_PROTO,0.5
+P1_k5_s50,dbs,F1 slow_scan TCP_FLAGS,0.5
+P1_k5_s50,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P1_k5_s50,dbs,F1 slow_scan PROTOCOL,0.5
+P1_k5_s50,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P1_k5_s50,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P1_k5_s50,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P1_k5_s50,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P1_k5_s50,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P1_k5_s50,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P1_k5_s50,dbs,F1 synflood L4_SRC_PORT,0.4997
+P1_k5_s50,dbs,F1 synflood OUT_PKTS,0.4998
+P1_k5_s50,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P1_k5_s50,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P1_k5_s50,dbs,F1 synflood IN_PKTS,0.6872
+P1_k5_s50,dbs,F1 synflood L4_DST_PORT,0.4998
+P1_k5_s50,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P1_k5_s50,dbs,F1 synflood PROTOCOL,0.4998
+P1_k5_s50,dbs,F1 synflood L7_PROTO,0.4998
+P1_k5_s50,dbs,F1 synflood OUT_BYTES,0.7498
+P1_k5_s50,dbs,F1 synflood TCP_FLAGS,0.4998
+P1_k5_s50,dbs,F1 synflood IN_BYTES,0.939
+P1_k5_s50,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P1_k5_s50,dbs,F1 udpflood IN_PKTS,0.4996
+P1_k5_s50,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P1_k5_s50,dbs,F1 udpflood TCP_FLAGS,0.4996
+P1_k5_s50,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P1_k5_s50,dbs,F1 udpflood PROTOCOL,0.4996
+P1_k5_s50,dbs,F1 udpflood L4_DST_PORT,0.4996
+P1_k5_s50,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P1_k5_s50,dbs,F1 udpflood L7_PROTO,0.4996
+P1_k5_s50,dbs,F1 udpflood OUT_BYTES,0.4996
+P1_k5_s50,dbs,F1 udpflood OUT_PKTS,0.4996
+P1_k5_s50,dbs,F1 udpflood IN_BYTES,1.0
+P2_s10,idsaudit,status C1,PASS
+P2_s10,idsaudit,status C2,PASS
+P2_s10,idsaudit,status C3,PASS
+P2_s10,idsaudit,status C4,SKIP
+P2_s10,idsaudit,C2 columns,
+P2_s10,idsaudit,C3: file-order balanced accuracy,0.5
+P2_s10,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P2_s10,idsaudit,C3: rows with an exact duplicate (%),0.0
+P2_s10,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P2_s10,leakdepth,overlap dup,0.95651
+P2_s10,leakdepth,overlap 5tuple,0.3467
+P2_s10,leakdepth,overlap hostpair,1.0
+P2_s10,leakdepth,overlap session:300,0.99653
+P2_s10,leakdepth,overlap capture,1.0
+P2_s10,leakdepth,valid dup,True
+P2_s10,leakdepth,valid 5tuple,True
+P2_s10,leakdepth,valid hostpair,True
+P2_s10,leakdepth,valid session:300,True
+P2_s10,leakdepth,valid capture,True
+P2_s10,leakdepth,confined dup,scan
+P2_s10,leakdepth,confined 5tuple,
+P2_s10,leakdepth,confined hostpair,
+P2_s10,leakdepth,confined session:300,
+P2_s10,leakdepth,confined capture,
+P2_s10,leakdepth,capture-encoding columns,
+P2_s10,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P2_s10,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P2_s10,dbs,F1 dns_tunnel IN_BYTES,0.5
+P2_s10,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P2_s10,dbs,F1 dns_tunnel IN_PKTS,0.5
+P2_s10,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P2_s10,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P2_s10,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P2_s10,dbs,F1 dns_tunnel L7_PROTO,0.5
+P2_s10,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P2_s10,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P2_s10,dbs,F1 dns_tunnel PROTOCOL,0.5
+P2_s10,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P2_s10,dbs,F1 http_probe IPV4_SRC_ADDR,0.6248
+P2_s10,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P2_s10,dbs,F1 http_probe L4_DST_PORT,0.4998
+P2_s10,dbs,F1 http_probe TCP_FLAGS,0.4998
+P2_s10,dbs,F1 http_probe OUT_PKTS,0.4998
+P2_s10,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P2_s10,dbs,F1 http_probe L7_PROTO,0.4998
+P2_s10,dbs,F1 http_probe PROTOCOL,0.4998
+P2_s10,dbs,F1 http_probe IN_PKTS,0.4998
+P2_s10,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P2_s10,dbs,F1 http_probe IN_BYTES,1.0
+P2_s10,dbs,F1 http_probe OUT_BYTES,1.0
+P2_s10,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P2_s10,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.5846
+P2_s10,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P2_s10,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P2_s10,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P2_s10,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P2_s10,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.6051
+P2_s10,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P2_s10,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P2_s10,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P2_s10,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P2_s10,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P2_s10,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P2_s10,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P2_s10,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P2_s10,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P2_s10,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P2_s10,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P2_s10,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.6817
+P2_s10,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P2_s10,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P2_s10,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P2_s10,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P2_s10,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P2_s10,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P2_s10,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P2_s10,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P2_s10,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P2_s10,dbs,F1 mqtt_flood IN_BYTES,1.0
+P2_s10,dbs,F1 scan L4_SRC_PORT,0.4993
+P2_s10,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P2_s10,dbs,F1 scan OUT_PKTS,0.4995
+P2_s10,dbs,F1 scan IN_PKTS,0.4995
+P2_s10,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P2_s10,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P2_s10,dbs,F1 scan PROTOCOL,0.4995
+P2_s10,dbs,F1 scan OUT_BYTES,0.4995
+P2_s10,dbs,F1 scan L7_PROTO,0.4995
+P2_s10,dbs,F1 scan TCP_FLAGS,0.4995
+P2_s10,dbs,F1 scan L4_DST_PORT,0.9794
+P2_s10,dbs,F1 scan IN_BYTES,1.0
+P2_s10,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P2_s10,dbs,F1 slow_conn IPV4_SRC_ADDR,0.5664
+P2_s10,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P2_s10,dbs,F1 slow_conn PROTOCOL,0.4989
+P2_s10,dbs,F1 slow_conn IN_PKTS,0.4989
+P2_s10,dbs,F1 slow_conn OUT_PKTS,0.4989
+P2_s10,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P2_s10,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P2_s10,dbs,F1 slow_conn L7_PROTO,0.4989
+P2_s10,dbs,F1 slow_conn IN_BYTES,0.7817
+P2_s10,dbs,F1 slow_conn OUT_BYTES,0.9746
+P2_s10,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P2_s10,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P2_s10,dbs,F1 slow_scan IN_BYTES,0.5
+P2_s10,dbs,F1 slow_scan OUT_BYTES,0.5
+P2_s10,dbs,F1 slow_scan IN_PKTS,0.5
+P2_s10,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P2_s10,dbs,F1 slow_scan OUT_PKTS,0.5
+P2_s10,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P2_s10,dbs,F1 slow_scan L7_PROTO,0.5
+P2_s10,dbs,F1 slow_scan L4_DST_PORT,1.0
+P2_s10,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P2_s10,dbs,F1 slow_scan TCP_FLAGS,0.5
+P2_s10,dbs,F1 slow_scan PROTOCOL,0.5
+P2_s10,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.6817
+P2_s10,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P2_s10,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P2_s10,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P2_s10,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P2_s10,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P2_s10,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P2_s10,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P2_s10,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P2_s10,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P2_s10,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P2_s10,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P2_s10,dbs,F1 synflood OUT_PKTS,0.4998
+P2_s10,dbs,F1 synflood L4_SRC_PORT,0.4997
+P2_s10,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P2_s10,dbs,F1 synflood IN_PKTS,0.6872
+P2_s10,dbs,F1 synflood L4_DST_PORT,0.4998
+P2_s10,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P2_s10,dbs,F1 synflood IPV4_SRC_ADDR,0.7172
+P2_s10,dbs,F1 synflood PROTOCOL,0.4998
+P2_s10,dbs,F1 synflood OUT_BYTES,0.7498
+P2_s10,dbs,F1 synflood L7_PROTO,0.4998
+P2_s10,dbs,F1 synflood TCP_FLAGS,0.4998
+P2_s10,dbs,F1 synflood IN_BYTES,0.939
+P2_s10,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P2_s10,dbs,F1 udpflood IN_PKTS,0.4996
+P2_s10,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P2_s10,dbs,F1 udpflood TCP_FLAGS,0.4996
+P2_s10,dbs,F1 udpflood PROTOCOL,0.4996
+P2_s10,dbs,F1 udpflood IPV4_SRC_ADDR,0.5536
+P2_s10,dbs,F1 udpflood L4_DST_PORT,0.4996
+P2_s10,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P2_s10,dbs,F1 udpflood L7_PROTO,0.4996
+P2_s10,dbs,F1 udpflood OUT_BYTES,0.4996
+P2_s10,dbs,F1 udpflood OUT_PKTS,0.4996
+P2_s10,dbs,F1 udpflood IN_BYTES,1.0
+P2_s100,idsaudit,status C1,FAIL
+P2_s100,idsaudit,status C2,PASS
+P2_s100,idsaudit,status C3,PASS
+P2_s100,idsaudit,status C4,SKIP
+P2_s100,idsaudit,C1 IPV4_SRC_ADDR,1.0
+P2_s100,idsaudit,C2 columns,
+P2_s100,idsaudit,C3: file-order balanced accuracy,0.5
+P2_s100,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P2_s100,idsaudit,C3: rows with an exact duplicate (%),0.0
+P2_s100,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P2_s100,leakdepth,overlap dup,0.95651
+P2_s100,leakdepth,overlap 5tuple,0.34655
+P2_s100,leakdepth,overlap hostpair,0.99999
+P2_s100,leakdepth,overlap session:300,0.99652
+P2_s100,leakdepth,overlap capture,1.0
+P2_s100,leakdepth,valid dup,True
+P2_s100,leakdepth,valid 5tuple,True
+P2_s100,leakdepth,valid hostpair,False
+P2_s100,leakdepth,valid session:300,True
+P2_s100,leakdepth,valid capture,True
+P2_s100,leakdepth,confined dup,scan
+P2_s100,leakdepth,confined 5tuple,
+P2_s100,leakdepth,confined hostpair,dns_tunnel;http_probe;mqtt_bruteforce;mqtt_exfil;mqtt_flood;slow_conn
+P2_s100,leakdepth,confined session:300,
+P2_s100,leakdepth,confined capture,
+P2_s100,leakdepth,capture-encoding columns,
+P2_s100,leakdepth,findings,invalid-hostpair:hostpair;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P2_s100,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P2_s100,dbs,F1 dns_tunnel IN_BYTES,0.5
+P2_s100,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P2_s100,dbs,F1 dns_tunnel IN_PKTS,0.5
+P2_s100,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P2_s100,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P2_s100,dbs,F1 dns_tunnel IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P2_s100,dbs,F1 dns_tunnel L7_PROTO,0.5
+P2_s100,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P2_s100,dbs,F1 dns_tunnel PROTOCOL,0.5
+P2_s100,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P2_s100,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P2_s100,dbs,F1 http_probe TCP_FLAGS,0.4998
+P2_s100,dbs,F1 http_probe L4_DST_PORT,0.4998
+P2_s100,dbs,F1 http_probe OUT_PKTS,0.4998
+P2_s100,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P2_s100,dbs,F1 http_probe PROTOCOL,0.4998
+P2_s100,dbs,F1 http_probe L7_PROTO,0.4998
+P2_s100,dbs,F1 http_probe IN_PKTS,0.4998
+P2_s100,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P2_s100,dbs,F1 http_probe IN_BYTES,1.0
+P2_s100,dbs,F1 http_probe OUT_BYTES,1.0
+P2_s100,dbs,F1 http_probe IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P2_s100,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P2_s100,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P2_s100,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P2_s100,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P2_s100,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P2_s100,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P2_s100,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P2_s100,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P2_s100,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P2_s100,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P2_s100,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P2_s100,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P2_s100,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P2_s100,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P2_s100,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P2_s100,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P2_s100,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P2_s100,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P2_s100,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P2_s100,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P2_s100,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P2_s100,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P2_s100,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P2_s100,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P2_s100,dbs,F1 mqtt_flood IN_BYTES,1.0
+P2_s100,dbs,F1 mqtt_flood IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 scan L4_SRC_PORT,0.4993
+P2_s100,dbs,F1 scan OUT_PKTS,0.4995
+P2_s100,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P2_s100,dbs,F1 scan IN_PKTS,0.4995
+P2_s100,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P2_s100,dbs,F1 scan PROTOCOL,0.4995
+P2_s100,dbs,F1 scan OUT_BYTES,0.4995
+P2_s100,dbs,F1 scan L7_PROTO,0.4995
+P2_s100,dbs,F1 scan TCP_FLAGS,0.4995
+P2_s100,dbs,F1 scan IN_BYTES,1.0
+P2_s100,dbs,F1 scan IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 scan L4_DST_PORT,0.9794
+P2_s100,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P2_s100,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P2_s100,dbs,F1 slow_conn PROTOCOL,0.4989
+P2_s100,dbs,F1 slow_conn IN_PKTS,0.4989
+P2_s100,dbs,F1 slow_conn OUT_PKTS,0.4989
+P2_s100,dbs,F1 slow_conn L7_PROTO,0.4989
+P2_s100,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P2_s100,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P2_s100,dbs,F1 slow_conn IN_BYTES,0.7817
+P2_s100,dbs,F1 slow_conn OUT_BYTES,0.9746
+P2_s100,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P2_s100,dbs,F1 slow_conn IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P2_s100,dbs,F1 slow_scan IN_BYTES,0.5
+P2_s100,dbs,F1 slow_scan OUT_BYTES,0.5
+P2_s100,dbs,F1 slow_scan IN_PKTS,0.5
+P2_s100,dbs,F1 slow_scan OUT_PKTS,0.5
+P2_s100,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P2_s100,dbs,F1 slow_scan IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 slow_scan L4_DST_PORT,1.0
+P2_s100,dbs,F1 slow_scan L7_PROTO,0.5
+P2_s100,dbs,F1 slow_scan TCP_FLAGS,0.5
+P2_s100,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P2_s100,dbs,F1 slow_scan PROTOCOL,0.5
+P2_s100,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P2_s100,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P2_s100,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P2_s100,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P2_s100,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P2_s100,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P2_s100,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P2_s100,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P2_s100,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P2_s100,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P2_s100,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P2_s100,dbs,F1 synflood L4_SRC_PORT,0.4997
+P2_s100,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P2_s100,dbs,F1 synflood OUT_PKTS,0.4998
+P2_s100,dbs,F1 synflood L4_DST_PORT,0.4998
+P2_s100,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P2_s100,dbs,F1 synflood IN_PKTS,0.6872
+P2_s100,dbs,F1 synflood PROTOCOL,0.4998
+P2_s100,dbs,F1 synflood OUT_BYTES,0.7498
+P2_s100,dbs,F1 synflood L7_PROTO,0.4998
+P2_s100,dbs,F1 synflood TCP_FLAGS,0.4998
+P2_s100,dbs,F1 synflood IN_BYTES,0.939
+P2_s100,dbs,F1 synflood IPV4_SRC_ADDR,1.0
+P2_s100,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P2_s100,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P2_s100,dbs,F1 udpflood IN_PKTS,0.4996
+P2_s100,dbs,F1 udpflood TCP_FLAGS,0.4996
+P2_s100,dbs,F1 udpflood L4_DST_PORT,0.4996
+P2_s100,dbs,F1 udpflood PROTOCOL,0.4996
+P2_s100,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P2_s100,dbs,F1 udpflood L7_PROTO,0.4996
+P2_s100,dbs,F1 udpflood OUT_BYTES,0.4996
+P2_s100,dbs,F1 udpflood OUT_PKTS,0.4996
+P2_s100,dbs,F1 udpflood IN_BYTES,1.0
+P2_s100,dbs,F1 udpflood IPV4_SRC_ADDR,1.0
+P2_s40,idsaudit,status C1,PASS
+P2_s40,idsaudit,status C2,PASS
+P2_s40,idsaudit,status C3,PASS
+P2_s40,idsaudit,status C4,SKIP
+P2_s40,idsaudit,C2 columns,
+P2_s40,idsaudit,C3: file-order balanced accuracy,0.5
+P2_s40,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P2_s40,idsaudit,C3: rows with an exact duplicate (%),0.0
+P2_s40,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P2_s40,leakdepth,overlap dup,0.95651
+P2_s40,leakdepth,overlap 5tuple,0.34638
+P2_s40,leakdepth,overlap hostpair,1.0
+P2_s40,leakdepth,overlap session:300,0.99652
+P2_s40,leakdepth,overlap capture,1.0
+P2_s40,leakdepth,valid dup,True
+P2_s40,leakdepth,valid 5tuple,True
+P2_s40,leakdepth,valid hostpair,True
+P2_s40,leakdepth,valid session:300,True
+P2_s40,leakdepth,valid capture,True
+P2_s40,leakdepth,confined dup,scan
+P2_s40,leakdepth,confined 5tuple,
+P2_s40,leakdepth,confined hostpair,
+P2_s40,leakdepth,confined session:300,
+P2_s40,leakdepth,confined capture,
+P2_s40,leakdepth,capture-encoding columns,
+P2_s40,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P2_s40,dbs,F1 dns_tunnel IPV4_SRC_ADDR,1.0
+P2_s40,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P2_s40,dbs,F1 dns_tunnel IN_BYTES,0.5
+P2_s40,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P2_s40,dbs,F1 dns_tunnel IN_PKTS,0.5
+P2_s40,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P2_s40,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P2_s40,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P2_s40,dbs,F1 dns_tunnel L7_PROTO,0.5
+P2_s40,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P2_s40,dbs,F1 dns_tunnel PROTOCOL,0.5
+P2_s40,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P2_s40,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P2_s40,dbs,F1 http_probe IPV4_SRC_ADDR,0.7221
+P2_s40,dbs,F1 http_probe L4_DST_PORT,0.4998
+P2_s40,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P2_s40,dbs,F1 http_probe L7_PROTO,0.4998
+P2_s40,dbs,F1 http_probe TCP_FLAGS,0.4998
+P2_s40,dbs,F1 http_probe OUT_PKTS,0.4998
+P2_s40,dbs,F1 http_probe PROTOCOL,0.4998
+P2_s40,dbs,F1 http_probe IN_PKTS,0.4998
+P2_s40,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P2_s40,dbs,F1 http_probe OUT_BYTES,1.0
+P2_s40,dbs,F1 http_probe IN_BYTES,1.0
+P2_s40,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P2_s40,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P2_s40,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.7948
+P2_s40,dbs,F1 mqtt_bruteforce IN_PKTS,0.9196
+P2_s40,dbs,F1 mqtt_bruteforce IN_BYTES,0.9942
+P2_s40,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P2_s40,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P2_s40,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P2_s40,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P2_s40,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P2_s40,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.7915
+P2_s40,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P2_s40,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P2_s40,dbs,F1 mqtt_exfil IN_BYTES,0.6479
+P2_s40,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P2_s40,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P2_s40,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9848
+P2_s40,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P2_s40,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.5999
+P2_s40,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P2_s40,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P2_s40,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P2_s40,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P2_s40,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P2_s40,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P2_s40,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P2_s40,dbs,F1 mqtt_flood IN_PKTS,0.8333
+P2_s40,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8809
+P2_s40,dbs,F1 mqtt_flood IN_BYTES,1.0
+P2_s40,dbs,F1 scan L4_SRC_PORT,0.4993
+P2_s40,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P2_s40,dbs,F1 scan IN_PKTS,0.4995
+P2_s40,dbs,F1 scan OUT_PKTS,0.4995
+P2_s40,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P2_s40,dbs,F1 scan PROTOCOL,0.4995
+P2_s40,dbs,F1 scan IPV4_SRC_ADDR,0.796
+P2_s40,dbs,F1 scan OUT_BYTES,0.4995
+P2_s40,dbs,F1 scan L7_PROTO,0.4995
+P2_s40,dbs,F1 scan TCP_FLAGS,0.4995
+P2_s40,dbs,F1 scan IN_BYTES,1.0
+P2_s40,dbs,F1 scan L4_DST_PORT,0.9794
+P2_s40,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P2_s40,dbs,F1 slow_conn TCP_FLAGS,0.5109
+P2_s40,dbs,F1 slow_conn PROTOCOL,0.4989
+P2_s40,dbs,F1 slow_conn IN_PKTS,0.4989
+P2_s40,dbs,F1 slow_conn OUT_PKTS,0.4989
+P2_s40,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P2_s40,dbs,F1 slow_conn L7_PROTO,0.4989
+P2_s40,dbs,F1 slow_conn IPV4_SRC_ADDR,0.7582
+P2_s40,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P2_s40,dbs,F1 slow_conn IN_BYTES,0.7817
+P2_s40,dbs,F1 slow_conn OUT_BYTES,0.9746
+P2_s40,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9746
+P2_s40,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P2_s40,dbs,F1 slow_scan IN_BYTES,0.5
+P2_s40,dbs,F1 slow_scan OUT_BYTES,0.5
+P2_s40,dbs,F1 slow_scan IN_PKTS,0.5
+P2_s40,dbs,F1 slow_scan OUT_PKTS,0.5
+P2_s40,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P2_s40,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P2_s40,dbs,F1 slow_scan L4_DST_PORT,1.0
+P2_s40,dbs,F1 slow_scan L7_PROTO,0.5
+P2_s40,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P2_s40,dbs,F1 slow_scan TCP_FLAGS,0.5
+P2_s40,dbs,F1 slow_scan PROTOCOL,0.5
+P2_s40,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P2_s40,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P2_s40,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.8076
+P2_s40,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P2_s40,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P2_s40,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P2_s40,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P2_s40,dbs,F1 ssh_bruteforce L7_PROTO,0.8102
+P2_s40,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P2_s40,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P2_s40,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P2_s40,dbs,F1 ssh_bruteforce IN_BYTES,0.9737
+P2_s40,dbs,F1 synflood L4_SRC_PORT,0.4997
+P2_s40,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P2_s40,dbs,F1 synflood OUT_PKTS,0.4998
+P2_s40,dbs,F1 synflood L4_DST_PORT,0.4998
+P2_s40,dbs,F1 synflood IN_PKTS,0.6872
+P2_s40,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P2_s40,dbs,F1 synflood PROTOCOL,0.4998
+P2_s40,dbs,F1 synflood IPV4_SRC_ADDR,0.8999
+P2_s40,dbs,F1 synflood OUT_BYTES,0.7498
+P2_s40,dbs,F1 synflood L7_PROTO,0.4998
+P2_s40,dbs,F1 synflood TCP_FLAGS,0.4998
+P2_s40,dbs,F1 synflood IN_BYTES,0.939
+P2_s40,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P2_s40,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P2_s40,dbs,F1 udpflood IN_PKTS,0.4996
+P2_s40,dbs,F1 udpflood TCP_FLAGS,0.4996
+P2_s40,dbs,F1 udpflood PROTOCOL,0.4996
+P2_s40,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P2_s40,dbs,F1 udpflood L4_DST_PORT,0.4996
+P2_s40,dbs,F1 udpflood IPV4_SRC_ADDR,0.7997
+P2_s40,dbs,F1 udpflood L7_PROTO,0.4996
+P2_s40,dbs,F1 udpflood OUT_BYTES,0.4996
+P2_s40,dbs,F1 udpflood OUT_PKTS,0.4996
+P2_s40,dbs,F1 udpflood IN_BYTES,1.0
+P3_blocks20,idsaudit,status C1,PASS
+P3_blocks20,idsaudit,status C2,PASS
+P3_blocks20,idsaudit,status C3,FAIL
+P3_blocks20,idsaudit,status C4,SKIP
+P3_blocks20,idsaudit,C2 columns,
+P3_blocks20,idsaudit,C3: file-order balanced accuracy,0.5
+P3_blocks20,idsaudit,C3: label runs (observed / expected if shuffled),20 / 47285
+P3_blocks20,idsaudit,C3: rows with an exact duplicate (%),0.0
+P3_blocks20,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P3_blocks20,leakdepth,overlap dup,0.95651
+P3_blocks20,leakdepth,overlap 5tuple,0.34688
+P3_blocks20,leakdepth,overlap hostpair,1.0
+P3_blocks20,leakdepth,overlap session:300,0.99653
+P3_blocks20,leakdepth,overlap capture,1.0
+P3_blocks20,leakdepth,valid dup,True
+P3_blocks20,leakdepth,valid 5tuple,True
+P3_blocks20,leakdepth,valid hostpair,True
+P3_blocks20,leakdepth,valid session:300,True
+P3_blocks20,leakdepth,valid capture,True
+P3_blocks20,leakdepth,confined dup,scan
+P3_blocks20,leakdepth,confined 5tuple,
+P3_blocks20,leakdepth,confined hostpair,
+P3_blocks20,leakdepth,confined session:300,
+P3_blocks20,leakdepth,confined capture,
+P3_blocks20,leakdepth,capture-encoding columns,
+P3_blocks20,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P3_blocks20,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P3_blocks20,dbs,F1 dns_tunnel IN_BYTES,0.5
+P3_blocks20,dbs,F1 dns_tunnel L7_PROTO,0.5
+P3_blocks20,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P3_blocks20,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P3_blocks20,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P3_blocks20,dbs,F1 dns_tunnel IN_PKTS,0.8333
+P3_blocks20,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P3_blocks20,dbs,F1 dns_tunnel OUT_PKTS,0.8333
+P3_blocks20,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P3_blocks20,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P3_blocks20,dbs,F1 dns_tunnel PROTOCOL,0.5
+P3_blocks20,dbs,F1 http_probe L4_SRC_PORT,0.4997
+P3_blocks20,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P3_blocks20,dbs,F1 http_probe L4_DST_PORT,0.4998
+P3_blocks20,dbs,F1 http_probe TCP_FLAGS,0.4998
+P3_blocks20,dbs,F1 http_probe L7_PROTO,0.4998
+P3_blocks20,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P3_blocks20,dbs,F1 http_probe PROTOCOL,0.4998
+P3_blocks20,dbs,F1 http_probe OUT_PKTS,0.4998
+P3_blocks20,dbs,F1 http_probe IN_PKTS,0.4998
+P3_blocks20,dbs,F1 http_probe OUT_BYTES,1.0
+P3_blocks20,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.9857
+P3_blocks20,dbs,F1 http_probe IN_BYTES,1.0
+P3_blocks20,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4993
+P3_blocks20,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P3_blocks20,dbs,F1 mqtt_bruteforce IN_PKTS,0.9743
+P3_blocks20,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P3_blocks20,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil IN_BYTES,0.4997
+P3_blocks20,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P3_blocks20,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9815
+P3_blocks20,dbs,F1 mqtt_flood L4_SRC_PORT,0.4996
+P3_blocks20,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4997
+P3_blocks20,dbs,F1 mqtt_flood L7_PROTO,0.4997
+P3_blocks20,dbs,F1 mqtt_flood TCP_FLAGS,0.4997
+P3_blocks20,dbs,F1 mqtt_flood L4_DST_PORT,0.4997
+P3_blocks20,dbs,F1 mqtt_flood OUT_PKTS,0.4997
+P3_blocks20,dbs,F1 mqtt_flood OUT_BYTES,0.4997
+P3_blocks20,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4997
+P3_blocks20,dbs,F1 mqtt_flood PROTOCOL,0.4997
+P3_blocks20,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9565
+P3_blocks20,dbs,F1 mqtt_flood IN_PKTS,0.939
+P3_blocks20,dbs,F1 mqtt_flood IN_BYTES,1.0
+P3_blocks20,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4995
+P3_blocks20,dbs,F1 scan L4_SRC_PORT,0.4994
+P3_blocks20,dbs,F1 scan IN_PKTS,0.4995
+P3_blocks20,dbs,F1 scan OUT_PKTS,0.4995
+P3_blocks20,dbs,F1 scan IPV4_SRC_ADDR,0.4995
+P3_blocks20,dbs,F1 scan IPV4_DST_ADDR,0.4995
+P3_blocks20,dbs,F1 scan PROTOCOL,0.4995
+P3_blocks20,dbs,F1 scan OUT_BYTES,0.4995
+P3_blocks20,dbs,F1 scan L7_PROTO,0.4995
+P3_blocks20,dbs,F1 scan TCP_FLAGS,0.4995
+P3_blocks20,dbs,F1 scan L4_DST_PORT,0.9857
+P3_blocks20,dbs,F1 scan IN_BYTES,1.0
+P3_blocks20,dbs,F1 slow_conn L4_SRC_PORT,0.499
+P3_blocks20,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4992
+P3_blocks20,dbs,F1 slow_conn TCP_FLAGS,0.4992
+P3_blocks20,dbs,F1 slow_conn IN_PKTS,0.4992
+P3_blocks20,dbs,F1 slow_conn OUT_PKTS,0.4992
+P3_blocks20,dbs,F1 slow_conn PROTOCOL,0.4992
+P3_blocks20,dbs,F1 slow_conn IPV4_DST_ADDR,0.4992
+P3_blocks20,dbs,F1 slow_conn L4_DST_PORT,0.4992
+P3_blocks20,dbs,F1 slow_conn L7_PROTO,0.4992
+P3_blocks20,dbs,F1 slow_conn IN_BYTES,0.7746
+P3_blocks20,dbs,F1 slow_conn OUT_BYTES,0.9806
+P3_blocks20,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9883
+P3_blocks20,dbs,F1 slow_scan OUT_PKTS,0.4999
+P3_blocks20,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.4999
+P3_blocks20,dbs,F1 slow_scan IPV4_SRC_ADDR,0.4999
+P3_blocks20,dbs,F1 slow_scan L4_SRC_PORT,0.4999
+P3_blocks20,dbs,F1 slow_scan IN_PKTS,0.4999
+P3_blocks20,dbs,F1 slow_scan L4_DST_PORT,0.7499
+P3_blocks20,dbs,F1 slow_scan IN_BYTES,0.4999
+P3_blocks20,dbs,F1 slow_scan OUT_BYTES,0.4999
+P3_blocks20,dbs,F1 slow_scan IPV4_DST_ADDR,0.4999
+P3_blocks20,dbs,F1 slow_scan L7_PROTO,0.4999
+P3_blocks20,dbs,F1 slow_scan TCP_FLAGS,0.4999
+P3_blocks20,dbs,F1 slow_scan PROTOCOL,0.4999
+P3_blocks20,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce PROTOCOL,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce IN_PKTS,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce OUT_PKTS,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce IN_BYTES,0.9839
+P3_blocks20,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P3_blocks20,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P3_blocks20,dbs,F1 ssh_bruteforce L7_PROTO,0.4998
+P3_blocks20,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.6577
+P3_blocks20,dbs,F1 synflood L4_SRC_PORT,0.4995
+P3_blocks20,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4996
+P3_blocks20,dbs,F1 synflood OUT_PKTS,0.4996
+P3_blocks20,dbs,F1 synflood IPV4_SRC_ADDR,0.4996
+P3_blocks20,dbs,F1 synflood IPV4_DST_ADDR,0.4996
+P3_blocks20,dbs,F1 synflood PROTOCOL,0.4996
+P3_blocks20,dbs,F1 synflood L4_DST_PORT,0.4996
+P3_blocks20,dbs,F1 synflood IN_PKTS,0.4996
+P3_blocks20,dbs,F1 synflood L7_PROTO,0.4996
+P3_blocks20,dbs,F1 synflood TCP_FLAGS,0.4996
+P3_blocks20,dbs,F1 synflood OUT_BYTES,0.892
+P3_blocks20,dbs,F1 synflood IN_BYTES,0.9696
+P3_blocks20,dbs,F1 udpflood L4_SRC_PORT,0.5186
+P3_blocks20,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4995
+P3_blocks20,dbs,F1 udpflood IN_PKTS,0.5222
+P3_blocks20,dbs,F1 udpflood TCP_FLAGS,0.4995
+P3_blocks20,dbs,F1 udpflood PROTOCOL,0.4995
+P3_blocks20,dbs,F1 udpflood L4_DST_PORT,0.5222
+P3_blocks20,dbs,F1 udpflood IPV4_SRC_ADDR,0.4995
+P3_blocks20,dbs,F1 udpflood IPV4_DST_ADDR,0.4995
+P3_blocks20,dbs,F1 udpflood L7_PROTO,0.4995
+P3_blocks20,dbs,F1 udpflood OUT_BYTES,0.5222
+P3_blocks20,dbs,F1 udpflood OUT_PKTS,0.4995
+P3_blocks20,dbs,F1 udpflood IN_BYTES,1.0
+P3_shuffled,idsaudit,status C1,PASS
+P3_shuffled,idsaudit,status C2,PASS
+P3_shuffled,idsaudit,status C3,PASS
+P3_shuffled,idsaudit,status C4,SKIP
+P3_shuffled,idsaudit,C2 columns,
+P3_shuffled,idsaudit,C3: file-order balanced accuracy,0.5
+P3_shuffled,idsaudit,C3: label runs (observed / expected if shuffled),47315 / 47285
+P3_shuffled,idsaudit,C3: rows with an exact duplicate (%),0.0
+P3_shuffled,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P3_shuffled,leakdepth,overlap dup,0.95591
+P3_shuffled,leakdepth,overlap 5tuple,0.34662
+P3_shuffled,leakdepth,overlap hostpair,1.0
+P3_shuffled,leakdepth,overlap session:300,0.99671
+P3_shuffled,leakdepth,overlap capture,1.0
+P3_shuffled,leakdepth,valid dup,True
+P3_shuffled,leakdepth,valid 5tuple,True
+P3_shuffled,leakdepth,valid hostpair,True
+P3_shuffled,leakdepth,valid session:300,True
+P3_shuffled,leakdepth,valid capture,True
+P3_shuffled,leakdepth,confined dup,scan
+P3_shuffled,leakdepth,confined 5tuple,
+P3_shuffled,leakdepth,confined hostpair,
+P3_shuffled,leakdepth,confined session:300,
+P3_shuffled,leakdepth,confined capture,
+P3_shuffled,leakdepth,capture-encoding columns,
+P3_shuffled,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P3_shuffled,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P3_shuffled,dbs,F1 dns_tunnel L4_SRC_PORT,0.4999
+P3_shuffled,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P3_shuffled,dbs,F1 dns_tunnel IN_BYTES,0.75
+P3_shuffled,dbs,F1 dns_tunnel L7_PROTO,0.5
+P3_shuffled,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P3_shuffled,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P3_shuffled,dbs,F1 dns_tunnel IN_PKTS,0.9286
+P3_shuffled,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P3_shuffled,dbs,F1 dns_tunnel OUT_PKTS,1.0
+P3_shuffled,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P3_shuffled,dbs,F1 dns_tunnel PROTOCOL,0.5
+P3_shuffled,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P3_shuffled,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P3_shuffled,dbs,F1 http_probe OUT_PKTS,0.4999
+P3_shuffled,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P3_shuffled,dbs,F1 http_probe L4_DST_PORT,0.4999
+P3_shuffled,dbs,F1 http_probe TCP_FLAGS,0.4999
+P3_shuffled,dbs,F1 http_probe L7_PROTO,0.4999
+P3_shuffled,dbs,F1 http_probe PROTOCOL,0.4999
+P3_shuffled,dbs,F1 http_probe IN_PKTS,0.4999
+P3_shuffled,dbs,F1 http_probe IN_BYTES,0.9737
+P3_shuffled,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.9444
+P3_shuffled,dbs,F1 http_probe OUT_BYTES,1.0
+P3_shuffled,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4992
+P3_shuffled,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce L7_PROTO,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce PROTOCOL,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4994
+P3_shuffled,dbs,F1 mqtt_bruteforce IN_PKTS,0.9509
+P3_shuffled,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P3_shuffled,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P3_shuffled,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil IN_BYTES,0.5397
+P3_shuffled,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P3_shuffled,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P3_shuffled,dbs,F1 mqtt_flood L4_SRC_PORT,0.4996
+P3_shuffled,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4997
+P3_shuffled,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4997
+P3_shuffled,dbs,F1 mqtt_flood L4_DST_PORT,0.4997
+P3_shuffled,dbs,F1 mqtt_flood OUT_BYTES,0.4997
+P3_shuffled,dbs,F1 mqtt_flood OUT_PKTS,0.4997
+P3_shuffled,dbs,F1 mqtt_flood TCP_FLAGS,0.4997
+P3_shuffled,dbs,F1 mqtt_flood L7_PROTO,0.4997
+P3_shuffled,dbs,F1 mqtt_flood PROTOCOL,0.4997
+P3_shuffled,dbs,F1 mqtt_flood IN_PKTS,0.872
+P3_shuffled,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9117
+P3_shuffled,dbs,F1 mqtt_flood IN_BYTES,0.9898
+P3_shuffled,dbs,F1 scan L4_SRC_PORT,0.4995
+P3_shuffled,dbs,F1 scan OUT_PKTS,0.4996
+P3_shuffled,dbs,F1 scan IN_PKTS,0.4996
+P3_shuffled,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4996
+P3_shuffled,dbs,F1 scan IPV4_DST_ADDR,0.4996
+P3_shuffled,dbs,F1 scan IPV4_SRC_ADDR,0.4996
+P3_shuffled,dbs,F1 scan PROTOCOL,0.4996
+P3_shuffled,dbs,F1 scan OUT_BYTES,0.4996
+P3_shuffled,dbs,F1 scan L7_PROTO,0.4996
+P3_shuffled,dbs,F1 scan TCP_FLAGS,0.4996
+P3_shuffled,dbs,F1 scan L4_DST_PORT,0.9827
+P3_shuffled,dbs,F1 scan IN_BYTES,1.0
+P3_shuffled,dbs,F1 slow_conn L4_SRC_PORT,0.499
+P3_shuffled,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4993
+P3_shuffled,dbs,F1 slow_conn TCP_FLAGS,0.4993
+P3_shuffled,dbs,F1 slow_conn PROTOCOL,0.4993
+P3_shuffled,dbs,F1 slow_conn IN_PKTS,0.4993
+P3_shuffled,dbs,F1 slow_conn IPV4_DST_ADDR,0.4993
+P3_shuffled,dbs,F1 slow_conn L4_DST_PORT,0.4993
+P3_shuffled,dbs,F1 slow_conn OUT_PKTS,0.4993
+P3_shuffled,dbs,F1 slow_conn L7_PROTO,0.4993
+P3_shuffled,dbs,F1 slow_conn IN_BYTES,0.8362
+P3_shuffled,dbs,F1 slow_conn OUT_BYTES,0.9952
+P3_shuffled,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9905
+P3_shuffled,dbs,F1 slow_scan L4_SRC_PORT,0.4999
+P3_shuffled,dbs,F1 slow_scan IPV4_SRC_ADDR,0.4999
+P3_shuffled,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.4999
+P3_shuffled,dbs,F1 slow_scan IN_PKTS,0.4999
+P3_shuffled,dbs,F1 slow_scan OUT_BYTES,0.4999
+P3_shuffled,dbs,F1 slow_scan L4_DST_PORT,0.4999
+P3_shuffled,dbs,F1 slow_scan IPV4_DST_ADDR,0.4999
+P3_shuffled,dbs,F1 slow_scan IN_BYTES,0.4999
+P3_shuffled,dbs,F1 slow_scan OUT_PKTS,0.4999
+P3_shuffled,dbs,F1 slow_scan TCP_FLAGS,0.4999
+P3_shuffled,dbs,F1 slow_scan L7_PROTO,0.4999
+P3_shuffled,dbs,F1 slow_scan PROTOCOL,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.6817
+P3_shuffled,dbs,F1 ssh_bruteforce IN_BYTES,0.9444
+P3_shuffled,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,0.9444
+P3_shuffled,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P3_shuffled,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P3_shuffled,dbs,F1 ssh_bruteforce L7_PROTO,0.7221
+P3_shuffled,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P3_shuffled,dbs,F1 synflood L4_SRC_PORT,0.4996
+P3_shuffled,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4997
+P3_shuffled,dbs,F1 synflood IPV4_SRC_ADDR,0.4997
+P3_shuffled,dbs,F1 synflood IPV4_DST_ADDR,0.4997
+P3_shuffled,dbs,F1 synflood OUT_PKTS,0.4997
+P3_shuffled,dbs,F1 synflood L4_DST_PORT,0.4997
+P3_shuffled,dbs,F1 synflood PROTOCOL,0.4997
+P3_shuffled,dbs,F1 synflood IN_PKTS,0.8259
+P3_shuffled,dbs,F1 synflood L7_PROTO,0.4997
+P3_shuffled,dbs,F1 synflood TCP_FLAGS,0.4997
+P3_shuffled,dbs,F1 synflood OUT_BYTES,0.8845
+P3_shuffled,dbs,F1 synflood IN_BYTES,0.9706
+P3_shuffled,dbs,F1 udpflood L4_SRC_PORT,0.4995
+P3_shuffled,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P3_shuffled,dbs,F1 udpflood IN_PKTS,0.4996
+P3_shuffled,dbs,F1 udpflood TCP_FLAGS,0.4996
+P3_shuffled,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P3_shuffled,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P3_shuffled,dbs,F1 udpflood PROTOCOL,0.4996
+P3_shuffled,dbs,F1 udpflood L4_DST_PORT,0.4996
+P3_shuffled,dbs,F1 udpflood L7_PROTO,0.4996
+P3_shuffled,dbs,F1 udpflood OUT_BYTES,0.4996
+P3_shuffled,dbs,F1 udpflood OUT_PKTS,0.4996
+P3_shuffled,dbs,F1 udpflood IN_BYTES,1.0
+P3_sorted,idsaudit,status C1,PASS
+P3_sorted,idsaudit,status C2,PASS
+P3_sorted,idsaudit,status C3,FAIL
+P3_sorted,idsaudit,status C4,SKIP
+P3_sorted,idsaudit,C2 columns,
+P3_sorted,idsaudit,C3: file-order balanced accuracy,0.5
+P3_sorted,idsaudit,C3: label runs (observed / expected if shuffled),2 / 47285
+P3_sorted,idsaudit,C3: rows with an exact duplicate (%),0.0
+P3_sorted,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P3_sorted,leakdepth,overlap dup,0.95657
+P3_sorted,leakdepth,overlap 5tuple,0.34686
+P3_sorted,leakdepth,overlap hostpair,1.0
+P3_sorted,leakdepth,overlap session:300,0.99653
+P3_sorted,leakdepth,overlap capture,1.0
+P3_sorted,leakdepth,valid dup,True
+P3_sorted,leakdepth,valid 5tuple,True
+P3_sorted,leakdepth,valid hostpair,True
+P3_sorted,leakdepth,valid session:300,True
+P3_sorted,leakdepth,valid capture,True
+P3_sorted,leakdepth,confined dup,scan
+P3_sorted,leakdepth,confined 5tuple,
+P3_sorted,leakdepth,confined hostpair,
+P3_sorted,leakdepth,confined session:300,
+P3_sorted,leakdepth,confined capture,
+P3_sorted,leakdepth,capture-encoding columns,
+P3_sorted,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P3_sorted,dbs,F1 dns_tunnel L4_SRC_PORT,1.0
+P3_sorted,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P3_sorted,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,0.5
+P3_sorted,dbs,F1 dns_tunnel IPV4_SRC_ADDR,1.0
+P3_sorted,dbs,F1 dns_tunnel IN_BYTES,1.0
+P3_sorted,dbs,F1 dns_tunnel OUT_PKTS,1.0
+P3_sorted,dbs,F1 dns_tunnel L4_DST_PORT,1.0
+P3_sorted,dbs,F1 dns_tunnel IN_PKTS,1.0
+P3_sorted,dbs,F1 dns_tunnel L7_PROTO,1.0
+P3_sorted,dbs,F1 dns_tunnel TCP_FLAGS,1.0
+P3_sorted,dbs,F1 dns_tunnel IPV4_DST_ADDR,1.0
+P3_sorted,dbs,F1 dns_tunnel PROTOCOL,1.0
+P3_sorted,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P3_sorted,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P3_sorted,dbs,F1 http_probe OUT_PKTS,0.4999
+P3_sorted,dbs,F1 http_probe L4_DST_PORT,0.4999
+P3_sorted,dbs,F1 http_probe TCP_FLAGS,0.4999
+P3_sorted,dbs,F1 http_probe L7_PROTO,0.4999
+P3_sorted,dbs,F1 http_probe IN_PKTS,0.5908
+P3_sorted,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P3_sorted,dbs,F1 http_probe PROTOCOL,0.4999
+P3_sorted,dbs,F1 http_probe IN_BYTES,0.95
+P3_sorted,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.95
+P3_sorted,dbs,F1 http_probe OUT_BYTES,0.9737
+P3_sorted,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P3_sorted,dbs,F1 mqtt_bruteforce IN_PKTS,0.9857
+P3_sorted,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P3_sorted,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P3_sorted,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4999
+P3_sorted,dbs,F1 mqtt_exfil IN_PKTS,0.4999
+P3_sorted,dbs,F1 mqtt_exfil OUT_PKTS,0.4999
+P3_sorted,dbs,F1 mqtt_exfil L4_DST_PORT,0.4999
+P3_sorted,dbs,F1 mqtt_exfil OUT_BYTES,0.4999
+P3_sorted,dbs,F1 mqtt_exfil IN_BYTES,0.5432
+P3_sorted,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4999
+P3_sorted,dbs,F1 mqtt_exfil L7_PROTO,0.4999
+P3_sorted,dbs,F1 mqtt_exfil TCP_FLAGS,0.4999
+P3_sorted,dbs,F1 mqtt_exfil PROTOCOL,0.4999
+P3_sorted,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P3_sorted,dbs,F1 mqtt_flood L4_SRC_PORT,0.4997
+P3_sorted,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4998
+P3_sorted,dbs,F1 mqtt_flood OUT_PKTS,0.4998
+P3_sorted,dbs,F1 mqtt_flood L7_PROTO,0.4998
+P3_sorted,dbs,F1 mqtt_flood L4_DST_PORT,0.4998
+P3_sorted,dbs,F1 mqtt_flood TCP_FLAGS,0.4998
+P3_sorted,dbs,F1 mqtt_flood OUT_BYTES,0.4998
+P3_sorted,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4998
+P3_sorted,dbs,F1 mqtt_flood PROTOCOL,0.4998
+P3_sorted,dbs,F1 mqtt_flood IN_PKTS,0.8783
+P3_sorted,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8635
+P3_sorted,dbs,F1 mqtt_flood IN_BYTES,1.0
+P3_sorted,dbs,F1 scan L4_SRC_PORT,0.4996
+P3_sorted,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4997
+P3_sorted,dbs,F1 scan OUT_PKTS,0.4997
+P3_sorted,dbs,F1 scan IPV4_SRC_ADDR,0.4997
+P3_sorted,dbs,F1 scan IN_PKTS,0.4997
+P3_sorted,dbs,F1 scan IPV4_DST_ADDR,0.4997
+P3_sorted,dbs,F1 scan PROTOCOL,0.4997
+P3_sorted,dbs,F1 scan OUT_BYTES,0.4997
+P3_sorted,dbs,F1 scan L7_PROTO,0.4997
+P3_sorted,dbs,F1 scan TCP_FLAGS,0.4997
+P3_sorted,dbs,F1 scan L4_DST_PORT,0.9906
+P3_sorted,dbs,F1 scan IN_BYTES,1.0
+P3_sorted,dbs,F1 slow_conn L4_SRC_PORT,0.499
+P3_sorted,dbs,F1 slow_conn IPV4_SRC_ADDR,0.499
+P3_sorted,dbs,F1 slow_conn PROTOCOL,0.499
+P3_sorted,dbs,F1 slow_conn TCP_FLAGS,0.499
+P3_sorted,dbs,F1 slow_conn IN_PKTS,0.499
+P3_sorted,dbs,F1 slow_conn OUT_PKTS,0.499
+P3_sorted,dbs,F1 slow_conn IPV4_DST_ADDR,0.499
+P3_sorted,dbs,F1 slow_conn L4_DST_PORT,0.499
+P3_sorted,dbs,F1 slow_conn L7_PROTO,0.499
+P3_sorted,dbs,F1 slow_conn IN_BYTES,0.8041
+P3_sorted,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9797
+P3_sorted,dbs,F1 slow_conn OUT_BYTES,0.9797
+P3_sorted,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P3_sorted,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P3_sorted,dbs,F1 slow_scan IN_BYTES,0.5
+P3_sorted,dbs,F1 slow_scan OUT_BYTES,0.5
+P3_sorted,dbs,F1 slow_scan IN_PKTS,0.5
+P3_sorted,dbs,F1 slow_scan OUT_PKTS,0.5
+P3_sorted,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P3_sorted,dbs,F1 slow_scan L4_DST_PORT,0.5
+P3_sorted,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P3_sorted,dbs,F1 slow_scan L7_PROTO,0.5
+P3_sorted,dbs,F1 slow_scan TCP_FLAGS,0.5
+P3_sorted,dbs,F1 slow_scan PROTOCOL,0.5
+P3_sorted,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P3_sorted,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P3_sorted,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P3_sorted,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.6537
+P3_sorted,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P3_sorted,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P3_sorted,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P3_sorted,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P3_sorted,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P3_sorted,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P3_sorted,dbs,F1 ssh_bruteforce L7_PROTO,0.738
+P3_sorted,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P3_sorted,dbs,F1 synflood L4_SRC_PORT,0.4997
+P3_sorted,dbs,F1 synflood OUT_PKTS,0.4998
+P3_sorted,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P3_sorted,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P3_sorted,dbs,F1 synflood L4_DST_PORT,0.4998
+P3_sorted,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P3_sorted,dbs,F1 synflood PROTOCOL,0.4998
+P3_sorted,dbs,F1 synflood IN_PKTS,0.8075
+P3_sorted,dbs,F1 synflood L7_PROTO,0.4998
+P3_sorted,dbs,F1 synflood TCP_FLAGS,0.4998
+P3_sorted,dbs,F1 synflood OUT_BYTES,0.9137
+P3_sorted,dbs,F1 synflood IN_BYTES,0.9145
+P3_sorted,dbs,F1 udpflood L4_SRC_PORT,0.5319
+P3_sorted,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4997
+P3_sorted,dbs,F1 udpflood IN_PKTS,0.5474
+P3_sorted,dbs,F1 udpflood L4_DST_PORT,0.5474
+P3_sorted,dbs,F1 udpflood TCP_FLAGS,0.4997
+P3_sorted,dbs,F1 udpflood IPV4_SRC_ADDR,0.5452
+P3_sorted,dbs,F1 udpflood IPV4_DST_ADDR,0.4997
+P3_sorted,dbs,F1 udpflood PROTOCOL,0.4997
+P3_sorted,dbs,F1 udpflood L7_PROTO,0.4997
+P3_sorted,dbs,F1 udpflood OUT_PKTS,0.4997
+P3_sorted,dbs,F1 udpflood OUT_BYTES,0.5474
+P3_sorted,dbs,F1 udpflood IN_BYTES,1.0
+P4_t10,idsaudit,status C1,PASS
+P4_t10,idsaudit,status C2,PASS
+P4_t10,idsaudit,status C3,PASS
+P4_t10,idsaudit,status C4,SKIP
+P4_t10,idsaudit,C2 columns,
+P4_t10,idsaudit,C3: file-order balanced accuracy,0.5
+P4_t10,idsaudit,C3: label runs (observed / expected if shuffled),44507 / 52142
+P4_t10,idsaudit,C3: rows with an exact duplicate (%),0.0
+P4_t10,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P4_t10,leakdepth,overlap dup,0.96233
+P4_t10,leakdepth,overlap 5tuple,0.36467
+P4_t10,leakdepth,overlap hostpair,0.9998
+P4_t10,leakdepth,overlap session:300,0.9964
+P4_t10,leakdepth,overlap capture,1.0
+P4_t10,leakdepth,valid dup,True
+P4_t10,leakdepth,valid 5tuple,True
+P4_t10,leakdepth,valid hostpair,True
+P4_t10,leakdepth,valid session:300,True
+P4_t10,leakdepth,valid capture,True
+P4_t10,leakdepth,confined dup,scan
+P4_t10,leakdepth,confined 5tuple,
+P4_t10,leakdepth,confined hostpair,
+P4_t10,leakdepth,confined session:300,
+P4_t10,leakdepth,confined capture,
+P4_t10,leakdepth,capture-encoding columns,
+P4_t10,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P4_t10,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P4_t10,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P4_t10,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P4_t10,dbs,F1 dns_tunnel IN_BYTES,0.6666
+P4_t10,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P4_t10,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P4_t10,dbs,F1 dns_tunnel L7_PROTO,0.5
+P4_t10,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P4_t10,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P4_t10,dbs,F1 dns_tunnel IN_PKTS,0.9
+P4_t10,dbs,F1 dns_tunnel OUT_PKTS,0.8333
+P4_t10,dbs,F1 dns_tunnel PROTOCOL,0.5
+P4_t10,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P4_t10,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P4_t10,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P4_t10,dbs,F1 http_probe TCP_FLAGS,0.4999
+P4_t10,dbs,F1 http_probe L7_PROTO,0.4999
+P4_t10,dbs,F1 http_probe L4_DST_PORT,0.4999
+P4_t10,dbs,F1 http_probe OUT_PKTS,0.4999
+P4_t10,dbs,F1 http_probe PROTOCOL,0.4999
+P4_t10,dbs,F1 http_probe IN_PKTS,0.4999
+P4_t10,dbs,F1 http_probe IN_BYTES,0.9117
+P4_t10,dbs,F1 http_probe OUT_BYTES,1.0
+P4_t10,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P4_t10,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4991
+P4_t10,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce L7_PROTO,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce PROTOCOL,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4993
+P4_t10,dbs,F1 mqtt_bruteforce IN_PKTS,0.9536
+P4_t10,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P4_t10,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P4_t10,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P4_t10,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P4_t10,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P4_t10,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P4_t10,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P4_t10,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P4_t10,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P4_t10,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P4_t10,dbs,F1 mqtt_exfil IN_BYTES,0.5831
+P4_t10,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P4_t10,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P4_t10,dbs,F1 mqtt_flood L4_SRC_PORT,0.4997
+P4_t10,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4997
+P4_t10,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4997
+P4_t10,dbs,F1 mqtt_flood OUT_PKTS,0.4997
+P4_t10,dbs,F1 mqtt_flood L7_PROTO,0.4997
+P4_t10,dbs,F1 mqtt_flood L4_DST_PORT,0.4997
+P4_t10,dbs,F1 mqtt_flood OUT_BYTES,0.4997
+P4_t10,dbs,F1 mqtt_flood TCP_FLAGS,0.4997
+P4_t10,dbs,F1 mqtt_flood PROTOCOL,0.4997
+P4_t10,dbs,F1 mqtt_flood IN_PKTS,0.8242
+P4_t10,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9347
+P4_t10,dbs,F1 mqtt_flood IN_BYTES,0.9893
+P4_t10,dbs,F1 scan L4_SRC_PORT,0.4996
+P4_t10,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4997
+P4_t10,dbs,F1 scan IN_PKTS,0.4997
+P4_t10,dbs,F1 scan OUT_PKTS,0.4997
+P4_t10,dbs,F1 scan IPV4_SRC_ADDR,0.4997
+P4_t10,dbs,F1 scan IPV4_DST_ADDR,0.4997
+P4_t10,dbs,F1 scan PROTOCOL,0.4997
+P4_t10,dbs,F1 scan OUT_BYTES,0.4997
+P4_t10,dbs,F1 scan L7_PROTO,0.4997
+P4_t10,dbs,F1 scan TCP_FLAGS,0.4997
+P4_t10,dbs,F1 scan L4_DST_PORT,1.0
+P4_t10,dbs,F1 scan IN_BYTES,1.0
+P4_t10,dbs,F1 slow_conn L4_SRC_PORT,0.499
+P4_t10,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4993
+P4_t10,dbs,F1 slow_conn TCP_FLAGS,0.4993
+P4_t10,dbs,F1 slow_conn PROTOCOL,0.4993
+P4_t10,dbs,F1 slow_conn IN_PKTS,0.4993
+P4_t10,dbs,F1 slow_conn OUT_PKTS,0.4993
+P4_t10,dbs,F1 slow_conn IPV4_DST_ADDR,0.4993
+P4_t10,dbs,F1 slow_conn L4_DST_PORT,0.4993
+P4_t10,dbs,F1 slow_conn L7_PROTO,0.4993
+P4_t10,dbs,F1 slow_conn IN_BYTES,0.7852
+P4_t10,dbs,F1 slow_conn OUT_BYTES,0.9909
+P4_t10,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9909
+P4_t10,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P4_t10,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P4_t10,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P4_t10,dbs,F1 slow_scan L4_DST_PORT,0.5
+P4_t10,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P4_t10,dbs,F1 slow_scan OUT_BYTES,0.5
+P4_t10,dbs,F1 slow_scan IN_BYTES,0.5
+P4_t10,dbs,F1 slow_scan IN_PKTS,0.5
+P4_t10,dbs,F1 slow_scan TCP_FLAGS,0.5
+P4_t10,dbs,F1 slow_scan OUT_PKTS,0.5
+P4_t10,dbs,F1 slow_scan L7_PROTO,0.5
+P4_t10,dbs,F1 slow_scan PROTOCOL,0.5
+P4_t10,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P4_t10,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P4_t10,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7999
+P4_t10,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P4_t10,dbs,F1 ssh_bruteforce IN_BYTES,0.9667
+P4_t10,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,0.9667
+P4_t10,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P4_t10,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P4_t10,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P4_t10,dbs,F1 ssh_bruteforce L7_PROTO,0.4999
+P4_t10,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P4_t10,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P4_t10,dbs,F1 synflood L4_SRC_PORT,0.4996
+P4_t10,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4997
+P4_t10,dbs,F1 synflood IPV4_SRC_ADDR,0.4997
+P4_t10,dbs,F1 synflood OUT_PKTS,0.4997
+P4_t10,dbs,F1 synflood IPV4_DST_ADDR,0.4997
+P4_t10,dbs,F1 synflood L4_DST_PORT,0.4997
+P4_t10,dbs,F1 synflood IN_PKTS,0.6839
+P4_t10,dbs,F1 synflood PROTOCOL,0.4997
+P4_t10,dbs,F1 synflood L7_PROTO,0.4997
+P4_t10,dbs,F1 synflood OUT_BYTES,0.7256
+P4_t10,dbs,F1 synflood TCP_FLAGS,0.4997
+P4_t10,dbs,F1 synflood IN_BYTES,0.9615
+P4_t10,dbs,F1 udpflood L4_SRC_PORT,0.4995
+P4_t10,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P4_t10,dbs,F1 udpflood IN_PKTS,0.4996
+P4_t10,dbs,F1 udpflood TCP_FLAGS,0.4996
+P4_t10,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P4_t10,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P4_t10,dbs,F1 udpflood L4_DST_PORT,0.4996
+P4_t10,dbs,F1 udpflood PROTOCOL,0.4996
+P4_t10,dbs,F1 udpflood L7_PROTO,0.4996
+P4_t10,dbs,F1 udpflood OUT_BYTES,0.4996
+P4_t10,dbs,F1 udpflood OUT_PKTS,0.4996
+P4_t10,dbs,F1 udpflood IN_BYTES,1.0
+P4_t30,idsaudit,status C1,PASS
+P4_t30,idsaudit,status C2,PASS
+P4_t30,idsaudit,status C3,PASS
+P4_t30,idsaudit,status C4,SKIP
+P4_t30,idsaudit,C2 columns,
+P4_t30,idsaudit,C3: file-order balanced accuracy,0.5
+P4_t30,idsaudit,C3: label runs (observed / expected if shuffled),54613 / 61299
+P4_t30,idsaudit,C3: rows with an exact duplicate (%),0.0
+P4_t30,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P4_t30,leakdepth,overlap dup,0.97205
+P4_t30,leakdepth,overlap 5tuple,0.40072
+P4_t30,leakdepth,overlap hostpair,0.99973
+P4_t30,leakdepth,overlap session:300,0.99623
+P4_t30,leakdepth,overlap capture,1.0
+P4_t30,leakdepth,valid dup,True
+P4_t30,leakdepth,valid 5tuple,True
+P4_t30,leakdepth,valid hostpair,True
+P4_t30,leakdepth,valid session:300,True
+P4_t30,leakdepth,valid capture,True
+P4_t30,leakdepth,confined dup,scan
+P4_t30,leakdepth,confined 5tuple,
+P4_t30,leakdepth,confined hostpair,
+P4_t30,leakdepth,confined session:300,
+P4_t30,leakdepth,confined capture,
+P4_t30,leakdepth,capture-encoding columns,
+P4_t30,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P4_t30,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P4_t30,dbs,F1 dns_tunnel L4_SRC_PORT,0.4999
+P4_t30,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P4_t30,dbs,F1 dns_tunnel IN_BYTES,0.4999
+P4_t30,dbs,F1 dns_tunnel IN_PKTS,0.8333
+P4_t30,dbs,F1 dns_tunnel OUT_PKTS,0.75
+P4_t30,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P4_t30,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,0.5
+P4_t30,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P4_t30,dbs,F1 dns_tunnel L7_PROTO,0.5
+P4_t30,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P4_t30,dbs,F1 dns_tunnel PROTOCOL,0.5
+P4_t30,dbs,F1 http_probe L4_SRC_PORT,0.4999
+P4_t30,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P4_t30,dbs,F1 http_probe OUT_PKTS,0.4999
+P4_t30,dbs,F1 http_probe IN_PKTS,0.4999
+P4_t30,dbs,F1 http_probe IN_BYTES,1.0
+P4_t30,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.9615
+P4_t30,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P4_t30,dbs,F1 http_probe OUT_BYTES,1.0
+P4_t30,dbs,F1 http_probe L4_DST_PORT,0.4999
+P4_t30,dbs,F1 http_probe L7_PROTO,0.4999
+P4_t30,dbs,F1 http_probe TCP_FLAGS,0.4999
+P4_t30,dbs,F1 http_probe PROTOCOL,0.4999
+P4_t30,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4992
+P4_t30,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce L7_PROTO,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce PROTOCOL,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4993
+P4_t30,dbs,F1 mqtt_bruteforce IN_PKTS,0.9139
+P4_t30,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P4_t30,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4997
+P4_t30,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P4_t30,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P4_t30,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P4_t30,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P4_t30,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P4_t30,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P4_t30,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P4_t30,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P4_t30,dbs,F1 mqtt_exfil IN_BYTES,0.5711
+P4_t30,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P4_t30,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P4_t30,dbs,F1 mqtt_flood L4_SRC_PORT,0.4997
+P4_t30,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4997
+P4_t30,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4997
+P4_t30,dbs,F1 mqtt_flood OUT_PKTS,0.4997
+P4_t30,dbs,F1 mqtt_flood L4_DST_PORT,0.4997
+P4_t30,dbs,F1 mqtt_flood L7_PROTO,0.4997
+P4_t30,dbs,F1 mqtt_flood OUT_BYTES,0.4997
+P4_t30,dbs,F1 mqtt_flood TCP_FLAGS,0.4997
+P4_t30,dbs,F1 mqtt_flood PROTOCOL,0.4997
+P4_t30,dbs,F1 mqtt_flood IN_PKTS,0.8029
+P4_t30,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9467
+P4_t30,dbs,F1 mqtt_flood IN_BYTES,1.0
+P4_t30,dbs,F1 scan L4_SRC_PORT,0.4994
+P4_t30,dbs,F1 scan IPV4_SRC_ADDR,0.4996
+P4_t30,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4996
+P4_t30,dbs,F1 scan IN_PKTS,0.4996
+P4_t30,dbs,F1 scan OUT_PKTS,0.4996
+P4_t30,dbs,F1 scan IPV4_DST_ADDR,0.4996
+P4_t30,dbs,F1 scan PROTOCOL,0.4996
+P4_t30,dbs,F1 scan OUT_BYTES,0.4996
+P4_t30,dbs,F1 scan L7_PROTO,0.4996
+P4_t30,dbs,F1 scan TCP_FLAGS,0.4996
+P4_t30,dbs,F1 scan L4_DST_PORT,0.9696
+P4_t30,dbs,F1 scan IN_BYTES,1.0
+P4_t30,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P4_t30,dbs,F1 slow_conn IPV4_SRC_ADDR,0.499
+P4_t30,dbs,F1 slow_conn TCP_FLAGS,0.499
+P4_t30,dbs,F1 slow_conn PROTOCOL,0.499
+P4_t30,dbs,F1 slow_conn IN_PKTS,0.499
+P4_t30,dbs,F1 slow_conn OUT_PKTS,0.499
+P4_t30,dbs,F1 slow_conn IPV4_DST_ADDR,0.499
+P4_t30,dbs,F1 slow_conn L4_DST_PORT,0.499
+P4_t30,dbs,F1 slow_conn L7_PROTO,0.499
+P4_t30,dbs,F1 slow_conn IN_BYTES,0.8397
+P4_t30,dbs,F1 slow_conn OUT_BYTES,0.9938
+P4_t30,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9906
+P4_t30,dbs,F1 slow_scan IPV4_SRC_ADDR,0.4999
+P4_t30,dbs,F1 slow_scan L4_SRC_PORT,0.4999
+P4_t30,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.4999
+P4_t30,dbs,F1 slow_scan IPV4_DST_ADDR,0.4999
+P4_t30,dbs,F1 slow_scan L4_DST_PORT,0.7
+P4_t30,dbs,F1 slow_scan IN_PKTS,0.4999
+P4_t30,dbs,F1 slow_scan OUT_BYTES,0.4999
+P4_t30,dbs,F1 slow_scan OUT_PKTS,0.4999
+P4_t30,dbs,F1 slow_scan IN_BYTES,0.4999
+P4_t30,dbs,F1 slow_scan L7_PROTO,0.4999
+P4_t30,dbs,F1 slow_scan TCP_FLAGS,0.4999
+P4_t30,dbs,F1 slow_scan PROTOCOL,0.4999
+P4_t30,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P4_t30,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4998
+P4_t30,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.8529
+P4_t30,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P4_t30,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P4_t30,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P4_t30,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P4_t30,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P4_t30,dbs,F1 ssh_bruteforce L7_PROTO,0.8332
+P4_t30,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P4_t30,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P4_t30,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P4_t30,dbs,F1 synflood L4_SRC_PORT,0.4995
+P4_t30,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4996
+P4_t30,dbs,F1 synflood OUT_PKTS,0.4996
+P4_t30,dbs,F1 synflood IPV4_SRC_ADDR,0.4996
+P4_t30,dbs,F1 synflood IPV4_DST_ADDR,0.4996
+P4_t30,dbs,F1 synflood L4_DST_PORT,0.4996
+P4_t30,dbs,F1 synflood IN_PKTS,0.7638
+P4_t30,dbs,F1 synflood PROTOCOL,0.4996
+P4_t30,dbs,F1 synflood L7_PROTO,0.4996
+P4_t30,dbs,F1 synflood OUT_BYTES,0.8109
+P4_t30,dbs,F1 synflood TCP_FLAGS,0.4996
+P4_t30,dbs,F1 synflood IN_BYTES,0.9558
+P4_t30,dbs,F1 udpflood L4_SRC_PORT,0.4996
+P4_t30,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4997
+P4_t30,dbs,F1 udpflood IN_PKTS,0.4997
+P4_t30,dbs,F1 udpflood IPV4_SRC_ADDR,0.4997
+P4_t30,dbs,F1 udpflood IPV4_DST_ADDR,0.4997
+P4_t30,dbs,F1 udpflood L4_DST_PORT,0.4997
+P4_t30,dbs,F1 udpflood TCP_FLAGS,0.4997
+P4_t30,dbs,F1 udpflood PROTOCOL,0.4997
+P4_t30,dbs,F1 udpflood L7_PROTO,0.4997
+P4_t30,dbs,F1 udpflood OUT_BYTES,0.4997
+P4_t30,dbs,F1 udpflood OUT_PKTS,0.4997
+P4_t30,dbs,F1 udpflood IN_BYTES,1.0
+P4_t60,idsaudit,status C1,PASS
+P4_t60,idsaudit,status C2,PASS
+P4_t60,idsaudit,status C3,PASS
+P4_t60,idsaudit,status C4,SKIP
+P4_t60,idsaudit,C2 columns,
+P4_t60,idsaudit,C3: file-order balanced accuracy,0.5
+P4_t60,idsaudit,C3: label runs (observed / expected if shuffled),69653 / 75606
+P4_t60,idsaudit,C3: rows with an exact duplicate (%),0.0
+P4_t60,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P4_t60,leakdepth,overlap dup,0.98193
+P4_t60,leakdepth,overlap 5tuple,0.45177
+P4_t60,leakdepth,overlap hostpair,0.99984
+P4_t60,leakdepth,overlap session:300,0.99623
+P4_t60,leakdepth,overlap capture,1.0
+P4_t60,leakdepth,valid dup,True
+P4_t60,leakdepth,valid 5tuple,True
+P4_t60,leakdepth,valid hostpair,True
+P4_t60,leakdepth,valid session:300,True
+P4_t60,leakdepth,valid capture,True
+P4_t60,leakdepth,confined dup,scan
+P4_t60,leakdepth,confined 5tuple,
+P4_t60,leakdepth,confined hostpair,
+P4_t60,leakdepth,confined session:300,
+P4_t60,leakdepth,confined capture,
+P4_t60,leakdepth,capture-encoding columns,
+P4_t60,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P4_t60,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P4_t60,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P4_t60,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P4_t60,dbs,F1 dns_tunnel IN_BYTES,0.75
+P4_t60,dbs,F1 dns_tunnel OUT_PKTS,0.7
+P4_t60,dbs,F1 dns_tunnel IN_PKTS,0.8333
+P4_t60,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P4_t60,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,0.9
+P4_t60,dbs,F1 dns_tunnel L7_PROTO,0.5
+P4_t60,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P4_t60,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P4_t60,dbs,F1 dns_tunnel PROTOCOL,0.5
+P4_t60,dbs,F1 http_probe L4_SRC_PORT,0.4999
+P4_t60,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P4_t60,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P4_t60,dbs,F1 http_probe L4_DST_PORT,0.4999
+P4_t60,dbs,F1 http_probe OUT_PKTS,0.4999
+P4_t60,dbs,F1 http_probe L7_PROTO,0.4999
+P4_t60,dbs,F1 http_probe TCP_FLAGS,0.4999
+P4_t60,dbs,F1 http_probe IN_BYTES,0.9706
+P4_t60,dbs,F1 http_probe PROTOCOL,0.4999
+P4_t60,dbs,F1 http_probe IN_PKTS,0.4999
+P4_t60,dbs,F1 http_probe OUT_BYTES,1.0
+P4_t60,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P4_t60,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4992
+P4_t60,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce PROTOCOL,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce L7_PROTO,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4993
+P4_t60,dbs,F1 mqtt_bruteforce IN_PKTS,0.9562
+P4_t60,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P4_t60,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4999
+P4_t60,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P4_t60,dbs,F1 mqtt_exfil IN_BYTES,0.4998
+P4_t60,dbs,F1 mqtt_exfil OUT_BYTES,0.4999
+P4_t60,dbs,F1 mqtt_exfil IN_PKTS,0.4999
+P4_t60,dbs,F1 mqtt_exfil OUT_PKTS,0.4999
+P4_t60,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P4_t60,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4999
+P4_t60,dbs,F1 mqtt_exfil TCP_FLAGS,0.4999
+P4_t60,dbs,F1 mqtt_exfil L4_DST_PORT,0.4999
+P4_t60,dbs,F1 mqtt_exfil L7_PROTO,0.4999
+P4_t60,dbs,F1 mqtt_exfil PROTOCOL,0.4999
+P4_t60,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4998
+P4_t60,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P4_t60,dbs,F1 mqtt_flood OUT_PKTS,0.4998
+P4_t60,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4998
+P4_t60,dbs,F1 mqtt_flood L4_DST_PORT,0.4998
+P4_t60,dbs,F1 mqtt_flood OUT_BYTES,0.4998
+P4_t60,dbs,F1 mqtt_flood L7_PROTO,0.4998
+P4_t60,dbs,F1 mqtt_flood TCP_FLAGS,0.4998
+P4_t60,dbs,F1 mqtt_flood PROTOCOL,0.4998
+P4_t60,dbs,F1 mqtt_flood IN_PKTS,0.8436
+P4_t60,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8999
+P4_t60,dbs,F1 mqtt_flood IN_BYTES,0.9839
+P4_t60,dbs,F1 scan L4_SRC_PORT,0.4995
+P4_t60,dbs,F1 scan OUT_PKTS,0.4996
+P4_t60,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4996
+P4_t60,dbs,F1 scan IPV4_SRC_ADDR,0.4996
+P4_t60,dbs,F1 scan IN_PKTS,0.4996
+P4_t60,dbs,F1 scan IPV4_DST_ADDR,0.4996
+P4_t60,dbs,F1 scan PROTOCOL,0.4996
+P4_t60,dbs,F1 scan OUT_BYTES,0.4996
+P4_t60,dbs,F1 scan L7_PROTO,0.4996
+P4_t60,dbs,F1 scan TCP_FLAGS,0.4996
+P4_t60,dbs,F1 scan L4_DST_PORT,0.9717
+P4_t60,dbs,F1 scan IN_BYTES,1.0
+P4_t60,dbs,F1 slow_conn L4_SRC_PORT,0.499
+P4_t60,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4992
+P4_t60,dbs,F1 slow_conn TCP_FLAGS,0.4992
+P4_t60,dbs,F1 slow_conn PROTOCOL,0.4992
+P4_t60,dbs,F1 slow_conn IN_PKTS,0.4992
+P4_t60,dbs,F1 slow_conn OUT_PKTS,0.4992
+P4_t60,dbs,F1 slow_conn IPV4_DST_ADDR,0.4992
+P4_t60,dbs,F1 slow_conn L4_DST_PORT,0.4992
+P4_t60,dbs,F1 slow_conn L7_PROTO,0.4992
+P4_t60,dbs,F1 slow_conn IN_BYTES,0.8072
+P4_t60,dbs,F1 slow_conn OUT_BYTES,0.9827
+P4_t60,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9827
+P4_t60,dbs,F1 slow_scan IN_PKTS,0.5
+P4_t60,dbs,F1 slow_scan OUT_PKTS,0.5
+P4_t60,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P4_t60,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P4_t60,dbs,F1 slow_scan IPV4_DST_ADDR,0.4999
+P4_t60,dbs,F1 slow_scan L4_SRC_PORT,0.4999
+P4_t60,dbs,F1 slow_scan L4_DST_PORT,0.75
+P4_t60,dbs,F1 slow_scan IN_BYTES,0.5
+P4_t60,dbs,F1 slow_scan OUT_BYTES,0.5
+P4_t60,dbs,F1 slow_scan L7_PROTO,0.5
+P4_t60,dbs,F1 slow_scan TCP_FLAGS,0.5
+P4_t60,dbs,F1 slow_scan PROTOCOL,0.5
+P4_t60,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P4_t60,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P4_t60,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.8333
+P4_t60,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P4_t60,dbs,F1 ssh_bruteforce IN_BYTES,0.9615
+P4_t60,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P4_t60,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P4_t60,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P4_t60,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P4_t60,dbs,F1 ssh_bruteforce L7_PROTO,0.7999
+P4_t60,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P4_t60,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P4_t60,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P4_t60,dbs,F1 synflood L4_SRC_PORT,0.4997
+P4_t60,dbs,F1 synflood OUT_PKTS,0.4998
+P4_t60,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P4_t60,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P4_t60,dbs,F1 synflood L4_DST_PORT,0.4998
+P4_t60,dbs,F1 synflood IN_PKTS,0.743
+P4_t60,dbs,F1 synflood PROTOCOL,0.4998
+P4_t60,dbs,F1 synflood L7_PROTO,0.4998
+P4_t60,dbs,F1 synflood OUT_BYTES,0.8332
+P4_t60,dbs,F1 synflood TCP_FLAGS,0.4998
+P4_t60,dbs,F1 synflood IN_BYTES,0.939
+P4_t60,dbs,F1 udpflood L4_SRC_PORT,0.4995
+P4_t60,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P4_t60,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P4_t60,dbs,F1 udpflood IN_PKTS,0.4996
+P4_t60,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P4_t60,dbs,F1 udpflood L4_DST_PORT,0.4996
+P4_t60,dbs,F1 udpflood TCP_FLAGS,0.4996
+P4_t60,dbs,F1 udpflood PROTOCOL,0.4996
+P4_t60,dbs,F1 udpflood L7_PROTO,0.4996
+P4_t60,dbs,F1 udpflood OUT_BYTES,0.4996
+P4_t60,dbs,F1 udpflood OUT_PKTS,0.4996
+P4_t60,dbs,F1 udpflood IN_BYTES,0.9925
+P6_k1,idsaudit,status C1,PASS
+P6_k1,idsaudit,status C2,PASS
+P6_k1,idsaudit,status C3,PASS
+P6_k1,idsaudit,status C4,SKIP
+P6_k1,idsaudit,C2 columns,
+P6_k1,idsaudit,C3: file-order balanced accuracy,0.5
+P6_k1,idsaudit,C3: label runs (observed / expected if shuffled),12509 / 15618
+P6_k1,idsaudit,C3: rows with an exact duplicate (%),0.0
+P6_k1,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P6_k1,leakdepth,overlap dup,0.95788
+P6_k1,leakdepth,overlap 5tuple,0.34843
+P6_k1,leakdepth,overlap hostpair,1.0
+P6_k1,leakdepth,overlap session:300,0.9965
+P6_k1,leakdepth,overlap capture,1.0
+P6_k1,leakdepth,valid dup,True
+P6_k1,leakdepth,valid 5tuple,False
+P6_k1,leakdepth,valid hostpair,True
+P6_k1,leakdepth,valid session:300,False
+P6_k1,leakdepth,valid capture,False
+P6_k1,leakdepth,confined dup,scan
+P6_k1,leakdepth,confined 5tuple,
+P6_k1,leakdepth,confined hostpair,
+P6_k1,leakdepth,confined session:300,
+P6_k1,leakdepth,confined capture,dns_tunnel;http_probe;mqtt_bruteforce;mqtt_exfil;mqtt_flood;scan;slow_conn;slow_scan;ssh_bruteforce;synflood;udpflood
+P6_k1,leakdepth,capture-encoding columns,
+P6_k1,leakdepth,findings,capture-confined-class:capture;invalid-5tuple:5tuple;invalid-capture:capture;invalid-session:session:300;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P6_k1,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P6_k1,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P6_k1,dbs,F1 dns_tunnel IN_BYTES,0.5
+P6_k1,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P6_k1,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P6_k1,dbs,F1 dns_tunnel L7_PROTO,0.5
+P6_k1,dbs,F1 dns_tunnel IN_PKTS,0.8333
+P6_k1,dbs,F1 dns_tunnel OUT_PKTS,0.5
+P6_k1,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P6_k1,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P6_k1,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P6_k1,dbs,F1 dns_tunnel PROTOCOL,0.5
+P6_k1,dbs,F1 http_probe L4_SRC_PORT,0.5
+P6_k1,dbs,F1 http_probe OUT_BYTES,1.0
+P6_k1,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P6_k1,dbs,F1 http_probe IPV4_SRC_ADDR,0.5
+P6_k1,dbs,F1 http_probe IN_BYTES,0.5
+P6_k1,dbs,F1 http_probe L4_DST_PORT,0.5
+P6_k1,dbs,F1 http_probe IN_PKTS,0.5
+P6_k1,dbs,F1 http_probe OUT_PKTS,0.5
+P6_k1,dbs,F1 http_probe L7_PROTO,0.5
+P6_k1,dbs,F1 http_probe IPV4_DST_ADDR,0.5
+P6_k1,dbs,F1 http_probe PROTOCOL,0.5
+P6_k1,dbs,F1 http_probe TCP_FLAGS,0.5
+P6_k1,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4997
+P6_k1,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce L7_PROTO,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce PROTOCOL,0.4998
+P6_k1,dbs,F1 mqtt_bruteforce IN_PKTS,0.8547
+P6_k1,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P6_k1,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4999
+P6_k1,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4999
+P6_k1,dbs,F1 mqtt_exfil IN_BYTES,0.4999
+P6_k1,dbs,F1 mqtt_exfil OUT_BYTES,0.4999
+P6_k1,dbs,F1 mqtt_exfil IN_PKTS,0.4999
+P6_k1,dbs,F1 mqtt_exfil OUT_PKTS,0.4999
+P6_k1,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4999
+P6_k1,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P6_k1,dbs,F1 mqtt_exfil TCP_FLAGS,0.4999
+P6_k1,dbs,F1 mqtt_exfil L7_PROTO,0.4999
+P6_k1,dbs,F1 mqtt_exfil L4_DST_PORT,0.4999
+P6_k1,dbs,F1 mqtt_exfil PROTOCOL,0.4999
+P6_k1,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P6_k1,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P6_k1,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P6_k1,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P6_k1,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P6_k1,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P6_k1,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P6_k1,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P6_k1,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P6_k1,dbs,F1 mqtt_flood IN_BYTES,0.9737
+P6_k1,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.95
+P6_k1,dbs,F1 mqtt_flood IN_PKTS,0.9
+P6_k1,dbs,F1 scan L4_SRC_PORT,0.4998
+P6_k1,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4999
+P6_k1,dbs,F1 scan IPV4_SRC_ADDR,0.4999
+P6_k1,dbs,F1 scan IN_PKTS,0.4999
+P6_k1,dbs,F1 scan OUT_PKTS,0.4999
+P6_k1,dbs,F1 scan IPV4_DST_ADDR,0.4999
+P6_k1,dbs,F1 scan OUT_BYTES,0.4999
+P6_k1,dbs,F1 scan L4_DST_PORT,0.9706
+P6_k1,dbs,F1 scan TCP_FLAGS,0.4999
+P6_k1,dbs,F1 scan PROTOCOL,0.4999
+P6_k1,dbs,F1 scan L7_PROTO,0.4999
+P6_k1,dbs,F1 scan IN_BYTES,1.0
+P6_k1,dbs,F1 slow_conn L4_SRC_PORT,0.4997
+P6_k1,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4997
+P6_k1,dbs,F1 slow_conn OUT_PKTS,0.4997
+P6_k1,dbs,F1 slow_conn IN_PKTS,0.4997
+P6_k1,dbs,F1 slow_conn TCP_FLAGS,0.4997
+P6_k1,dbs,F1 slow_conn L7_PROTO,0.4997
+P6_k1,dbs,F1 slow_conn L4_DST_PORT,0.4997
+P6_k1,dbs,F1 slow_conn PROTOCOL,0.4997
+P6_k1,dbs,F1 slow_conn IPV4_DST_ADDR,0.4997
+P6_k1,dbs,F1 slow_conn IN_BYTES,0.7247
+P6_k1,dbs,F1 slow_conn OUT_BYTES,0.9666
+P6_k1,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9782
+P6_k1,dbs,F1 slow_scan L4_SRC_PORT,1.0
+P6_k1,dbs,F1 slow_scan IN_BYTES,1.0
+P6_k1,dbs,F1 slow_scan OUT_BYTES,1.0
+P6_k1,dbs,F1 slow_scan IN_PKTS,1.0
+P6_k1,dbs,F1 slow_scan OUT_PKTS,1.0
+P6_k1,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,1.0
+P6_k1,dbs,F1 slow_scan IPV4_SRC_ADDR,1.0
+P6_k1,dbs,F1 slow_scan L4_DST_PORT,1.0
+P6_k1,dbs,F1 slow_scan L7_PROTO,1.0
+P6_k1,dbs,F1 slow_scan IPV4_DST_ADDR,1.0
+P6_k1,dbs,F1 slow_scan TCP_FLAGS,1.0
+P6_k1,dbs,F1 slow_scan PROTOCOL,1.0
+P6_k1,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,1.0
+P6_k1,dbs,F1 ssh_bruteforce L4_SRC_PORT,1.0
+P6_k1,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P6_k1,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P6_k1,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P6_k1,dbs,F1 ssh_bruteforce OUT_PKTS,1.0
+P6_k1,dbs,F1 ssh_bruteforce IN_PKTS,1.0
+P6_k1,dbs,F1 ssh_bruteforce L4_DST_PORT,1.0
+P6_k1,dbs,F1 ssh_bruteforce L7_PROTO,1.0
+P6_k1,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,1.0
+P6_k1,dbs,F1 ssh_bruteforce TCP_FLAGS,1.0
+P6_k1,dbs,F1 ssh_bruteforce PROTOCOL,1.0
+P6_k1,dbs,F1 synflood IPV4_SRC_ADDR,0.4999
+P6_k1,dbs,F1 synflood L4_SRC_PORT,0.4999
+P6_k1,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4999
+P6_k1,dbs,F1 synflood IN_BYTES,0.9285
+P6_k1,dbs,F1 synflood IN_PKTS,0.4999
+P6_k1,dbs,F1 synflood IPV4_DST_ADDR,0.4999
+P6_k1,dbs,F1 synflood TCP_FLAGS,0.4999
+P6_k1,dbs,F1 synflood OUT_BYTES,0.8333
+P6_k1,dbs,F1 synflood OUT_PKTS,0.4999
+P6_k1,dbs,F1 synflood L7_PROTO,0.4999
+P6_k1,dbs,F1 synflood L4_DST_PORT,0.4999
+P6_k1,dbs,F1 synflood PROTOCOL,0.4999
+P6_k1,dbs,F1 udpflood L4_SRC_PORT,0.4999
+P6_k1,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4999
+P6_k1,dbs,F1 udpflood IPV4_SRC_ADDR,0.4999
+P6_k1,dbs,F1 udpflood OUT_BYTES,0.4999
+P6_k1,dbs,F1 udpflood IN_PKTS,0.4999
+P6_k1,dbs,F1 udpflood OUT_PKTS,0.4999
+P6_k1,dbs,F1 udpflood L4_DST_PORT,0.4999
+P6_k1,dbs,F1 udpflood IN_BYTES,1.0
+P6_k1,dbs,F1 udpflood L7_PROTO,0.4999
+P6_k1,dbs,F1 udpflood IPV4_DST_ADDR,0.4999
+P6_k1,dbs,F1 udpflood TCP_FLAGS,0.4999
+P6_k1,dbs,F1 udpflood PROTOCOL,0.4999
+P6_k2,idsaudit,status C1,PASS
+P6_k2,idsaudit,status C2,PASS
+P6_k2,idsaudit,status C3,PASS
+P6_k2,idsaudit,status C4,SKIP
+P6_k2,idsaudit,C2 columns,
+P6_k2,idsaudit,C3: file-order balanced accuracy,0.5
+P6_k2,idsaudit,C3: label runs (observed / expected if shuffled),25287 / 31478
+P6_k2,idsaudit,C3: rows with an exact duplicate (%),0.0
+P6_k2,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P6_k2,leakdepth,overlap dup,0.95722
+P6_k2,leakdepth,overlap 5tuple,0.34766
+P6_k2,leakdepth,overlap hostpair,1.0
+P6_k2,leakdepth,overlap session:300,0.99651
+P6_k2,leakdepth,overlap capture,1.0
+P6_k2,leakdepth,valid dup,True
+P6_k2,leakdepth,valid 5tuple,False
+P6_k2,leakdepth,valid hostpair,True
+P6_k2,leakdepth,valid session:300,True
+P6_k2,leakdepth,valid capture,False
+P6_k2,leakdepth,confined dup,scan
+P6_k2,leakdepth,confined 5tuple,
+P6_k2,leakdepth,confined hostpair,
+P6_k2,leakdepth,confined session:300,
+P6_k2,leakdepth,confined capture,
+P6_k2,leakdepth,capture-encoding columns,
+P6_k2,leakdepth,findings,invalid-5tuple:5tuple;invalid-capture:capture;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P6_k2,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P6_k2,dbs,F1 dns_tunnel IN_BYTES,0.8333
+P6_k2,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P6_k2,dbs,F1 dns_tunnel IN_PKTS,1.0
+P6_k2,dbs,F1 dns_tunnel OUT_PKTS,1.0
+P6_k2,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,0.8333
+P6_k2,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P6_k2,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P6_k2,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P6_k2,dbs,F1 dns_tunnel L7_PROTO,0.5
+P6_k2,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P6_k2,dbs,F1 dns_tunnel PROTOCOL,0.5
+P6_k2,dbs,F1 http_probe L4_SRC_PORT,0.4999
+P6_k2,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P6_k2,dbs,F1 http_probe L4_DST_PORT,0.4999
+P6_k2,dbs,F1 http_probe TCP_FLAGS,0.4999
+P6_k2,dbs,F1 http_probe OUT_PKTS,0.4999
+P6_k2,dbs,F1 http_probe L7_PROTO,0.4999
+P6_k2,dbs,F1 http_probe PROTOCOL,0.4999
+P6_k2,dbs,F1 http_probe IN_BYTES,0.9375
+P6_k2,dbs,F1 http_probe IN_PKTS,0.4999
+P6_k2,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P6_k2,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.9667
+P6_k2,dbs,F1 http_probe OUT_BYTES,0.9667
+P6_k2,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4996
+P6_k2,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce L7_PROTO,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce PROTOCOL,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4997
+P6_k2,dbs,F1 mqtt_bruteforce IN_PKTS,0.9464
+P6_k2,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P6_k2,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4999
+P6_k2,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4999
+P6_k2,dbs,F1 mqtt_exfil IN_PKTS,0.4999
+P6_k2,dbs,F1 mqtt_exfil OUT_PKTS,0.4999
+P6_k2,dbs,F1 mqtt_exfil IN_BYTES,0.4998
+P6_k2,dbs,F1 mqtt_exfil OUT_BYTES,0.4999
+P6_k2,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P6_k2,dbs,F1 mqtt_exfil L4_DST_PORT,0.4999
+P6_k2,dbs,F1 mqtt_exfil L7_PROTO,0.4999
+P6_k2,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4999
+P6_k2,dbs,F1 mqtt_exfil TCP_FLAGS,0.4999
+P6_k2,dbs,F1 mqtt_exfil PROTOCOL,0.4999
+P6_k2,dbs,F1 mqtt_flood L4_SRC_PORT,0.4999
+P6_k2,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P6_k2,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P6_k2,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P6_k2,dbs,F1 mqtt_flood IN_PKTS,0.8571
+P6_k2,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9
+P6_k2,dbs,F1 mqtt_flood IN_BYTES,1.0
+P6_k2,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P6_k2,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P6_k2,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P6_k2,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P6_k2,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P6_k2,dbs,F1 scan IPV4_SRC_ADDR,0.4999
+P6_k2,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4999
+P6_k2,dbs,F1 scan OUT_PKTS,0.4999
+P6_k2,dbs,F1 scan L4_SRC_PORT,0.4999
+P6_k2,dbs,F1 scan IN_PKTS,0.4999
+P6_k2,dbs,F1 scan IPV4_DST_ADDR,0.4999
+P6_k2,dbs,F1 scan OUT_BYTES,0.4999
+P6_k2,dbs,F1 scan PROTOCOL,0.4999
+P6_k2,dbs,F1 scan L7_PROTO,0.4999
+P6_k2,dbs,F1 scan TCP_FLAGS,0.4999
+P6_k2,dbs,F1 scan L4_DST_PORT,1.0
+P6_k2,dbs,F1 scan IN_BYTES,1.0
+P6_k2,dbs,F1 slow_conn L4_SRC_PORT,0.4993
+P6_k2,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4994
+P6_k2,dbs,F1 slow_conn TCP_FLAGS,0.4994
+P6_k2,dbs,F1 slow_conn PROTOCOL,0.4994
+P6_k2,dbs,F1 slow_conn IPV4_DST_ADDR,0.4994
+P6_k2,dbs,F1 slow_conn L7_PROTO,0.4994
+P6_k2,dbs,F1 slow_conn L4_DST_PORT,0.4994
+P6_k2,dbs,F1 slow_conn IN_PKTS,0.4994
+P6_k2,dbs,F1 slow_conn OUT_PKTS,0.4994
+P6_k2,dbs,F1 slow_conn IN_BYTES,0.7819
+P6_k2,dbs,F1 slow_conn OUT_BYTES,0.9886
+P6_k2,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9944
+P6_k2,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P6_k2,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P6_k2,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P6_k2,dbs,F1 slow_scan IN_BYTES,0.5
+P6_k2,dbs,F1 slow_scan OUT_BYTES,0.5
+P6_k2,dbs,F1 slow_scan OUT_PKTS,0.5
+P6_k2,dbs,F1 slow_scan IN_PKTS,0.5
+P6_k2,dbs,F1 slow_scan L4_DST_PORT,0.5
+P6_k2,dbs,F1 slow_scan L7_PROTO,0.5
+P6_k2,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P6_k2,dbs,F1 slow_scan TCP_FLAGS,0.5
+P6_k2,dbs,F1 slow_scan PROTOCOL,0.5
+P6_k2,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P6_k2,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P6_k2,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P6_k2,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P6_k2,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P6_k2,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P6_k2,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P6_k2,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P6_k2,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P6_k2,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,0.9706
+P6_k2,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P6_k2,dbs,F1 ssh_bruteforce L7_PROTO,0.4999
+P6_k2,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P6_k2,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P6_k2,dbs,F1 synflood L4_SRC_PORT,0.4997
+P6_k2,dbs,F1 synflood OUT_PKTS,0.4998
+P6_k2,dbs,F1 synflood L4_DST_PORT,0.4998
+P6_k2,dbs,F1 synflood PROTOCOL,0.4998
+P6_k2,dbs,F1 synflood IN_PKTS,0.7811
+P6_k2,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P6_k2,dbs,F1 synflood L7_PROTO,0.4998
+P6_k2,dbs,F1 synflood OUT_BYTES,0.8599
+P6_k2,dbs,F1 synflood TCP_FLAGS,0.4998
+P6_k2,dbs,F1 synflood IN_BYTES,0.9324
+P6_k2,dbs,F1 udpflood IPV4_SRC_ADDR,0.4998
+P6_k2,dbs,F1 udpflood L4_SRC_PORT,0.4997
+P6_k2,dbs,F1 udpflood IN_PKTS,0.4998
+P6_k2,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4998
+P6_k2,dbs,F1 udpflood L4_DST_PORT,0.4998
+P6_k2,dbs,F1 udpflood TCP_FLAGS,0.4998
+P6_k2,dbs,F1 udpflood PROTOCOL,0.4998
+P6_k2,dbs,F1 udpflood IPV4_DST_ADDR,0.4998
+P6_k2,dbs,F1 udpflood L7_PROTO,0.4998
+P6_k2,dbs,F1 udpflood OUT_BYTES,0.4998
+P6_k2,dbs,F1 udpflood OUT_PKTS,0.4998
+P6_k2,dbs,F1 udpflood IN_BYTES,1.0
+P6c_k1,idsaudit,status C1,PASS
+P6c_k1,idsaudit,status C2,PASS
+P6c_k1,idsaudit,status C3,PASS
+P6c_k1,idsaudit,status C4,SKIP
+P6c_k1,idsaudit,C2 columns,
+P6c_k1,idsaudit,C3: file-order balanced accuracy,0.5
+P6c_k1,idsaudit,C3: label runs (observed / expected if shuffled),13827 / 15618
+P6c_k1,idsaudit,C3: rows with an exact duplicate (%),0.0
+P6c_k1,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P6c_k1,leakdepth,overlap dup,0.95778
+P6c_k1,leakdepth,overlap 5tuple,0.34846
+P6c_k1,leakdepth,overlap hostpair,1.0
+P6c_k1,leakdepth,overlap session:300,0.9965
+P6c_k1,leakdepth,overlap capture,1.0
+P6c_k1,leakdepth,valid dup,True
+P6c_k1,leakdepth,valid 5tuple,False
+P6c_k1,leakdepth,valid hostpair,False
+P6c_k1,leakdepth,valid session:300,False
+P6c_k1,leakdepth,valid capture,False
+P6c_k1,leakdepth,confined dup,scan
+P6c_k1,leakdepth,confined 5tuple,
+P6c_k1,leakdepth,confined hostpair,
+P6c_k1,leakdepth,confined session:300,
+P6c_k1,leakdepth,confined capture,
+P6c_k1,leakdepth,capture-encoding columns,
+P6c_k1,leakdepth,findings,invalid-5tuple:5tuple;invalid-capture:capture;invalid-hostpair:hostpair;invalid-session:session:300;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P6c_k1,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P6c_k1,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P6c_k1,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P6c_k1,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,0.8333
+P6c_k1,dbs,F1 dns_tunnel OUT_BYTES,0.9
+P6c_k1,dbs,F1 dns_tunnel IN_BYTES,0.5
+P6c_k1,dbs,F1 dns_tunnel IN_PKTS,0.5
+P6c_k1,dbs,F1 dns_tunnel OUT_PKTS,0.9
+P6c_k1,dbs,F1 dns_tunnel L7_PROTO,0.5
+P6c_k1,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P6c_k1,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P6c_k1,dbs,F1 dns_tunnel PROTOCOL,0.5
+P6c_k1,dbs,F1 http_probe L4_SRC_PORT,0.4999
+P6c_k1,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 http_probe OUT_PKTS,0.4999
+P6c_k1,dbs,F1 http_probe IN_BYTES,1.0
+P6c_k1,dbs,F1 http_probe IN_PKTS,0.4999
+P6c_k1,dbs,F1 http_probe L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,0.9286
+P6c_k1,dbs,F1 http_probe OUT_BYTES,1.0
+P6c_k1,dbs,F1 http_probe TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 http_probe PROTOCOL,0.4999
+P6c_k1,dbs,F1 http_probe L7_PROTO,0.4999
+P6c_k1,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce L7_PROTO,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce PROTOCOL,0.4999
+P6c_k1,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P6c_k1,dbs,F1 mqtt_bruteforce IN_PKTS,0.9545
+P6c_k1,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4999
+P6c_k1,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_exfil IN_PKTS,0.4999
+P6c_k1,dbs,F1 mqtt_exfil L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 mqtt_exfil OUT_BYTES,0.4999
+P6c_k1,dbs,F1 mqtt_exfil OUT_PKTS,0.4999
+P6c_k1,dbs,F1 mqtt_exfil IN_BYTES,0.4999
+P6c_k1,dbs,F1 mqtt_exfil L7_PROTO,0.4999
+P6c_k1,dbs,F1 mqtt_exfil TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_exfil PROTOCOL,0.4999
+P6c_k1,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P6c_k1,dbs,F1 mqtt_flood L4_SRC_PORT,0.4999
+P6c_k1,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_flood OUT_BYTES,0.4999
+P6c_k1,dbs,F1 mqtt_flood IN_PKTS,0.6428
+P6c_k1,dbs,F1 mqtt_flood OUT_PKTS,0.4999
+P6c_k1,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.6428
+P6c_k1,dbs,F1 mqtt_flood IN_BYTES,0.9444
+P6c_k1,dbs,F1 mqtt_flood L7_PROTO,0.4999
+P6c_k1,dbs,F1 mqtt_flood L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 mqtt_flood TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 mqtt_flood PROTOCOL,0.4999
+P6c_k1,dbs,F1 scan L4_SRC_PORT,0.4998
+P6c_k1,dbs,F1 scan IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4999
+P6c_k1,dbs,F1 scan IN_PKTS,0.4999
+P6c_k1,dbs,F1 scan OUT_PKTS,0.4999
+P6c_k1,dbs,F1 scan OUT_BYTES,0.4999
+P6c_k1,dbs,F1 scan IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 scan PROTOCOL,0.4999
+P6c_k1,dbs,F1 scan L7_PROTO,0.4999
+P6c_k1,dbs,F1 scan L4_DST_PORT,1.0
+P6c_k1,dbs,F1 scan IN_BYTES,1.0
+P6c_k1,dbs,F1 scan TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 slow_conn L4_SRC_PORT,0.4997
+P6c_k1,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4997
+P6c_k1,dbs,F1 slow_conn TCP_FLAGS,0.4997
+P6c_k1,dbs,F1 slow_conn L4_DST_PORT,0.4997
+P6c_k1,dbs,F1 slow_conn OUT_PKTS,0.4997
+P6c_k1,dbs,F1 slow_conn IN_PKTS,0.4997
+P6c_k1,dbs,F1 slow_conn PROTOCOL,0.4997
+P6c_k1,dbs,F1 slow_conn IPV4_DST_ADDR,0.4997
+P6c_k1,dbs,F1 slow_conn L7_PROTO,0.4997
+P6c_k1,dbs,F1 slow_conn IN_BYTES,0.6512
+P6c_k1,dbs,F1 slow_conn OUT_BYTES,1.0
+P6c_k1,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,1.0
+P6c_k1,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P6c_k1,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P6c_k1,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P6c_k1,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.6249
+P6c_k1,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce L7_PROTO,0.4999
+P6c_k1,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 synflood L4_SRC_PORT,0.4998
+P6c_k1,dbs,F1 synflood IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4999
+P6c_k1,dbs,F1 synflood OUT_PKTS,0.4999
+P6c_k1,dbs,F1 synflood IN_PKTS,0.4999
+P6c_k1,dbs,F1 synflood L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 synflood IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 synflood L7_PROTO,0.4999
+P6c_k1,dbs,F1 synflood OUT_BYTES,0.8076
+P6c_k1,dbs,F1 synflood PROTOCOL,0.4999
+P6c_k1,dbs,F1 synflood TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 synflood IN_BYTES,0.8571
+P6c_k1,dbs,F1 udpflood L4_SRC_PORT,0.4998
+P6c_k1,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4999
+P6c_k1,dbs,F1 udpflood IPV4_SRC_ADDR,0.4999
+P6c_k1,dbs,F1 udpflood IN_PKTS,0.4999
+P6c_k1,dbs,F1 udpflood L4_DST_PORT,0.4999
+P6c_k1,dbs,F1 udpflood TCP_FLAGS,0.4999
+P6c_k1,dbs,F1 udpflood IPV4_DST_ADDR,0.4999
+P6c_k1,dbs,F1 udpflood OUT_PKTS,0.4999
+P6c_k1,dbs,F1 udpflood PROTOCOL,0.4999
+P6c_k1,dbs,F1 udpflood OUT_BYTES,0.4999
+P6c_k1,dbs,F1 udpflood L7_PROTO,0.4999
+P6c_k1,dbs,F1 udpflood IN_BYTES,1.0
+P6c_k2,idsaudit,status C1,PASS
+P6c_k2,idsaudit,status C2,PASS
+P6c_k2,idsaudit,status C3,PASS
+P6c_k2,idsaudit,status C4,SKIP
+P6c_k2,idsaudit,C2 columns,
+P6c_k2,idsaudit,C3: file-order balanced accuracy,0.5
+P6c_k2,idsaudit,C3: label runs (observed / expected if shuffled),26233 / 31478
+P6c_k2,idsaudit,C3: rows with an exact duplicate (%),0.0
+P6c_k2,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P6c_k2,leakdepth,overlap dup,0.95699
+P6c_k2,leakdepth,overlap 5tuple,0.34762
+P6c_k2,leakdepth,overlap hostpair,1.0
+P6c_k2,leakdepth,overlap session:300,0.99652
+P6c_k2,leakdepth,overlap capture,1.0
+P6c_k2,leakdepth,valid dup,True
+P6c_k2,leakdepth,valid 5tuple,False
+P6c_k2,leakdepth,valid hostpair,True
+P6c_k2,leakdepth,valid session:300,True
+P6c_k2,leakdepth,valid capture,False
+P6c_k2,leakdepth,confined dup,scan
+P6c_k2,leakdepth,confined 5tuple,
+P6c_k2,leakdepth,confined hostpair,
+P6c_k2,leakdepth,confined session:300,
+P6c_k2,leakdepth,confined capture,
+P6c_k2,leakdepth,capture-encoding columns,
+P6c_k2,leakdepth,findings,invalid-5tuple:5tuple;invalid-capture:capture;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P6c_k2,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P6c_k2,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P6c_k2,dbs,F1 dns_tunnel IN_BYTES,0.5
+P6c_k2,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,0.5
+P6c_k2,dbs,F1 dns_tunnel OUT_BYTES,0.5
+P6c_k2,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P6c_k2,dbs,F1 dns_tunnel IN_PKTS,0.5
+P6c_k2,dbs,F1 dns_tunnel OUT_PKTS,0.5
+P6c_k2,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P6c_k2,dbs,F1 dns_tunnel L7_PROTO,0.5
+P6c_k2,dbs,F1 dns_tunnel PROTOCOL,0.5
+P6c_k2,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P6c_k2,dbs,F1 http_probe IPV4_SRC_ADDR,0.4999
+P6c_k2,dbs,F1 http_probe L4_SRC_PORT,0.4999
+P6c_k2,dbs,F1 http_probe IN_BYTES,0.9375
+P6c_k2,dbs,F1 http_probe OUT_BYTES,1.0
+P6c_k2,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P6c_k2,dbs,F1 http_probe IN_PKTS,0.4999
+P6c_k2,dbs,F1 http_probe OUT_PKTS,0.4999
+P6c_k2,dbs,F1 http_probe L4_DST_PORT,0.4999
+P6c_k2,dbs,F1 http_probe IPV4_DST_ADDR,0.4999
+P6c_k2,dbs,F1 http_probe L7_PROTO,0.4999
+P6c_k2,dbs,F1 http_probe PROTOCOL,0.4999
+P6c_k2,dbs,F1 http_probe TCP_FLAGS,0.4999
+P6c_k2,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4994
+P6c_k2,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P6c_k2,dbs,F1 mqtt_bruteforce IN_PKTS,0.9116
+P6c_k2,dbs,F1 mqtt_bruteforce IN_BYTES,0.9931
+P6c_k2,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P6c_k2,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P6c_k2,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P6c_k2,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P6c_k2,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P6c_k2,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P6c_k2,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P6c_k2,dbs,F1 mqtt_exfil IN_BYTES,0.5524
+P6c_k2,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P6c_k2,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P6c_k2,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P6c_k2,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P6c_k2,dbs,F1 mqtt_flood L4_SRC_PORT,0.4997
+P6c_k2,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4998
+P6c_k2,dbs,F1 mqtt_flood L4_DST_PORT,0.4998
+P6c_k2,dbs,F1 mqtt_flood L7_PROTO,0.4998
+P6c_k2,dbs,F1 mqtt_flood OUT_PKTS,0.4998
+P6c_k2,dbs,F1 mqtt_flood OUT_BYTES,0.4998
+P6c_k2,dbs,F1 mqtt_flood TCP_FLAGS,0.4998
+P6c_k2,dbs,F1 mqtt_flood PROTOCOL,0.4998
+P6c_k2,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4998
+P6c_k2,dbs,F1 mqtt_flood IN_PKTS,0.8213
+P6c_k2,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.9687
+P6c_k2,dbs,F1 mqtt_flood IN_BYTES,1.0
+P6c_k2,dbs,F1 scan L4_SRC_PORT,0.4997
+P6c_k2,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4997
+P6c_k2,dbs,F1 scan OUT_PKTS,0.4997
+P6c_k2,dbs,F1 scan IN_PKTS,0.4997
+P6c_k2,dbs,F1 scan IPV4_SRC_ADDR,0.4997
+P6c_k2,dbs,F1 scan IPV4_DST_ADDR,0.4997
+P6c_k2,dbs,F1 scan PROTOCOL,0.4997
+P6c_k2,dbs,F1 scan OUT_BYTES,0.4997
+P6c_k2,dbs,F1 scan L7_PROTO,0.4997
+P6c_k2,dbs,F1 scan TCP_FLAGS,0.4997
+P6c_k2,dbs,F1 scan L4_DST_PORT,0.9889
+P6c_k2,dbs,F1 scan IN_BYTES,1.0
+P6c_k2,dbs,F1 slow_conn L4_SRC_PORT,0.4992
+P6c_k2,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4993
+P6c_k2,dbs,F1 slow_conn TCP_FLAGS,0.4993
+P6c_k2,dbs,F1 slow_conn IN_PKTS,0.4993
+P6c_k2,dbs,F1 slow_conn PROTOCOL,0.4993
+P6c_k2,dbs,F1 slow_conn OUT_PKTS,0.4993
+P6c_k2,dbs,F1 slow_conn L4_DST_PORT,0.4993
+P6c_k2,dbs,F1 slow_conn L7_PROTO,0.4993
+P6c_k2,dbs,F1 slow_conn IPV4_DST_ADDR,0.4993
+P6c_k2,dbs,F1 slow_conn IN_BYTES,0.7821
+P6c_k2,dbs,F1 slow_conn OUT_BYTES,0.9952
+P6c_k2,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,1.0
+P6c_k2,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P6c_k2,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P6c_k2,dbs,F1 slow_scan IN_BYTES,0.5
+P6c_k2,dbs,F1 slow_scan OUT_BYTES,0.5
+P6c_k2,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P6c_k2,dbs,F1 slow_scan L4_DST_PORT,0.5
+P6c_k2,dbs,F1 slow_scan OUT_PKTS,0.5
+P6c_k2,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P6c_k2,dbs,F1 slow_scan IN_PKTS,0.5
+P6c_k2,dbs,F1 slow_scan L7_PROTO,0.5
+P6c_k2,dbs,F1 slow_scan TCP_FLAGS,0.5
+P6c_k2,dbs,F1 slow_scan PROTOCOL,0.5
+P6c_k2,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P6c_k2,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,0.9444
+P6c_k2,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P6c_k2,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce L7_PROTO,0.4999
+P6c_k2,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P6c_k2,dbs,F1 synflood L4_SRC_PORT,0.4998
+P6c_k2,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4998
+P6c_k2,dbs,F1 synflood IPV4_SRC_ADDR,0.4998
+P6c_k2,dbs,F1 synflood OUT_PKTS,0.4998
+P6c_k2,dbs,F1 synflood L4_DST_PORT,0.4998
+P6c_k2,dbs,F1 synflood IPV4_DST_ADDR,0.4998
+P6c_k2,dbs,F1 synflood IN_PKTS,0.4998
+P6c_k2,dbs,F1 synflood PROTOCOL,0.4998
+P6c_k2,dbs,F1 synflood L7_PROTO,0.4998
+P6c_k2,dbs,F1 synflood OUT_BYTES,0.7999
+P6c_k2,dbs,F1 synflood TCP_FLAGS,0.4998
+P6c_k2,dbs,F1 synflood IN_BYTES,1.0
+P6c_k2,dbs,F1 udpflood L4_SRC_PORT,0.4997
+P6c_k2,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4998
+P6c_k2,dbs,F1 udpflood IN_PKTS,0.4998
+P6c_k2,dbs,F1 udpflood IPV4_SRC_ADDR,0.4998
+P6c_k2,dbs,F1 udpflood L4_DST_PORT,0.4998
+P6c_k2,dbs,F1 udpflood TCP_FLAGS,0.4998
+P6c_k2,dbs,F1 udpflood IPV4_DST_ADDR,0.4998
+P6c_k2,dbs,F1 udpflood PROTOCOL,0.4998
+P6c_k2,dbs,F1 udpflood L7_PROTO,0.4998
+P6c_k2,dbs,F1 udpflood OUT_BYTES,0.4998
+P6c_k2,dbs,F1 udpflood OUT_PKTS,0.4998
+P6c_k2,dbs,F1 udpflood IN_BYTES,1.0
+P7_c1,idsaudit,status C1,PASS
+P7_c1,idsaudit,status C2,PASS
+P7_c1,idsaudit,status C3,PASS
+P7_c1,idsaudit,status C4,SKIP
+P7_c1,idsaudit,C2 columns,
+P7_c1,idsaudit,C3: file-order balanced accuracy,0.5
+P7_c1,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P7_c1,idsaudit,C3: rows with an exact duplicate (%),0.0
+P7_c1,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P7_c1,leakdepth,overlap dup,0.95651
+P7_c1,leakdepth,overlap 5tuple,0.34688
+P7_c1,leakdepth,overlap hostpair,1.0
+P7_c1,leakdepth,overlap session:300,0.99653
+P7_c1,leakdepth,overlap capture,1.0
+P7_c1,leakdepth,valid dup,True
+P7_c1,leakdepth,valid 5tuple,True
+P7_c1,leakdepth,valid hostpair,True
+P7_c1,leakdepth,valid session:300,True
+P7_c1,leakdepth,valid capture,True
+P7_c1,leakdepth,confined dup,scan
+P7_c1,leakdepth,confined 5tuple,
+P7_c1,leakdepth,confined hostpair,
+P7_c1,leakdepth,confined session:300,
+P7_c1,leakdepth,confined capture,
+P7_c1,leakdepth,capture-encoding columns,
+P7_c1,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P7_c1,dbs,F1 dns_tunnel L4_SRC_PORT,1.0
+P7_c1,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P7_c1,dbs,F1 dns_tunnel IPV4_SRC_ADDR,1.0
+P7_c1,dbs,F1 dns_tunnel IN_BYTES,0.5
+P7_c1,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P7_c1,dbs,F1 dns_tunnel IN_PKTS,0.5
+P7_c1,dbs,F1 dns_tunnel L4_DST_PORT,1.0
+P7_c1,dbs,F1 dns_tunnel OUT_PKTS,0.5
+P7_c1,dbs,F1 dns_tunnel L7_PROTO,1.0
+P7_c1,dbs,F1 dns_tunnel TCP_FLAGS,1.0
+P7_c1,dbs,F1 dns_tunnel PROTOCOL,1.0
+P7_c1,dbs,F1 dns_tunnel IPV4_DST_ADDR,1.0
+P7_c1,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P7_c1,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P7_c1,dbs,F1 http_probe L4_DST_PORT,0.4998
+P7_c1,dbs,F1 http_probe OUT_PKTS,0.4998
+P7_c1,dbs,F1 http_probe TCP_FLAGS,0.4998
+P7_c1,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P7_c1,dbs,F1 http_probe L7_PROTO,0.4998
+P7_c1,dbs,F1 http_probe PROTOCOL,0.4998
+P7_c1,dbs,F1 http_probe IN_PKTS,0.4998
+P7_c1,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P7_c1,dbs,F1 http_probe IN_BYTES,0.9815
+P7_c1,dbs,F1 http_probe OUT_BYTES,1.0
+P7_c1,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P7_c1,dbs,F1 mqtt_bruteforce IN_PKTS,0.9365
+P7_c1,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P7_c1,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P7_c1,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P7_c1,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P7_c1,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P7_c1,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P7_c1,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P7_c1,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P7_c1,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P7_c1,dbs,F1 mqtt_exfil IN_BYTES,0.5907
+P7_c1,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P7_c1,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P7_c1,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9815
+P7_c1,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P7_c1,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4998
+P7_c1,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4998
+P7_c1,dbs,F1 mqtt_flood OUT_PKTS,0.4998
+P7_c1,dbs,F1 mqtt_flood L7_PROTO,0.4998
+P7_c1,dbs,F1 mqtt_flood OUT_BYTES,0.4998
+P7_c1,dbs,F1 mqtt_flood L4_DST_PORT,0.4998
+P7_c1,dbs,F1 mqtt_flood TCP_FLAGS,0.4998
+P7_c1,dbs,F1 mqtt_flood PROTOCOL,0.4998
+P7_c1,dbs,F1 mqtt_flood IN_PKTS,0.8181
+P7_c1,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8939
+P7_c1,dbs,F1 mqtt_flood IN_BYTES,0.9839
+P7_c1,dbs,F1 scan L4_SRC_PORT,0.4996
+P7_c1,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4996
+P7_c1,dbs,F1 scan IN_PKTS,0.4996
+P7_c1,dbs,F1 scan IPV4_SRC_ADDR,0.4996
+P7_c1,dbs,F1 scan OUT_PKTS,0.4996
+P7_c1,dbs,F1 scan PROTOCOL,0.4996
+P7_c1,dbs,F1 scan IPV4_DST_ADDR,0.4996
+P7_c1,dbs,F1 scan OUT_BYTES,0.4996
+P7_c1,dbs,F1 scan L7_PROTO,0.4996
+P7_c1,dbs,F1 scan TCP_FLAGS,0.4996
+P7_c1,dbs,F1 scan L4_DST_PORT,0.9717
+P7_c1,dbs,F1 scan IN_BYTES,1.0
+P7_c1,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P7_c1,dbs,F1 slow_conn IPV4_SRC_ADDR,0.499
+P7_c1,dbs,F1 slow_conn TCP_FLAGS,0.499
+P7_c1,dbs,F1 slow_conn PROTOCOL,0.499
+P7_c1,dbs,F1 slow_conn IN_PKTS,0.499
+P7_c1,dbs,F1 slow_conn OUT_PKTS,0.499
+P7_c1,dbs,F1 slow_conn L4_DST_PORT,0.499
+P7_c1,dbs,F1 slow_conn L7_PROTO,0.499
+P7_c1,dbs,F1 slow_conn IPV4_DST_ADDR,0.499
+P7_c1,dbs,F1 slow_conn IN_BYTES,0.81
+P7_c1,dbs,F1 slow_conn OUT_BYTES,0.9799
+P7_c1,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9868
+P7_c1,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P7_c1,dbs,F1 slow_scan OUT_BYTES,0.5
+P7_c1,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P7_c1,dbs,F1 slow_scan IN_BYTES,0.5
+P7_c1,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P7_c1,dbs,F1 slow_scan IN_PKTS,0.5
+P7_c1,dbs,F1 slow_scan L4_DST_PORT,0.5
+P7_c1,dbs,F1 slow_scan OUT_PKTS,0.5
+P7_c1,dbs,F1 slow_scan L7_PROTO,0.5
+P7_c1,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P7_c1,dbs,F1 slow_scan TCP_FLAGS,0.5
+P7_c1,dbs,F1 slow_scan PROTOCOL,0.5
+P7_c1,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P7_c1,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P7_c1,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P7_c1,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P7_c1,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P7_c1,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P7_c1,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P7_c1,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.794
+P7_c1,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P7_c1,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P7_c1,dbs,F1 ssh_bruteforce L7_PROTO,0.7398
+P7_c1,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P7_c1,dbs,F1 synflood L4_SRC_PORT,0.4996
+P7_c1,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4997
+P7_c1,dbs,F1 synflood OUT_PKTS,0.4997
+P7_c1,dbs,F1 synflood IPV4_SRC_ADDR,0.4997
+P7_c1,dbs,F1 synflood L4_DST_PORT,0.4997
+P7_c1,dbs,F1 synflood IPV4_DST_ADDR,0.4997
+P7_c1,dbs,F1 synflood IN_PKTS,0.7305
+P7_c1,dbs,F1 synflood PROTOCOL,0.4997
+P7_c1,dbs,F1 synflood L7_PROTO,0.4997
+P7_c1,dbs,F1 synflood OUT_BYTES,0.7811
+P7_c1,dbs,F1 synflood TCP_FLAGS,0.4997
+P7_c1,dbs,F1 synflood IN_BYTES,0.9339
+P7_c1,dbs,F1 udpflood L4_SRC_PORT,0.4995
+P7_c1,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P7_c1,dbs,F1 udpflood IN_PKTS,0.4996
+P7_c1,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P7_c1,dbs,F1 udpflood TCP_FLAGS,0.4996
+P7_c1,dbs,F1 udpflood L4_DST_PORT,0.4996
+P7_c1,dbs,F1 udpflood PROTOCOL,0.4996
+P7_c1,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P7_c1,dbs,F1 udpflood L7_PROTO,0.4996
+P7_c1,dbs,F1 udpflood OUT_PKTS,0.837
+P7_c1,dbs,F1 udpflood OUT_BYTES,0.837
+P7_c1,dbs,F1 udpflood IN_BYTES,1.0
+P7_c3,idsaudit,status C1,PASS
+P7_c3,idsaudit,status C2,PASS
+P7_c3,idsaudit,status C3,PASS
+P7_c3,idsaudit,status C4,SKIP
+P7_c3,idsaudit,C2 columns,
+P7_c3,idsaudit,C3: file-order balanced accuracy,0.5
+P7_c3,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P7_c3,idsaudit,C3: rows with an exact duplicate (%),0.0
+P7_c3,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P7_c3,leakdepth,overlap dup,0.95651
+P7_c3,leakdepth,overlap 5tuple,0.34688
+P7_c3,leakdepth,overlap hostpair,1.0
+P7_c3,leakdepth,overlap session:300,0.99653
+P7_c3,leakdepth,overlap capture,1.0
+P7_c3,leakdepth,valid dup,True
+P7_c3,leakdepth,valid 5tuple,True
+P7_c3,leakdepth,valid hostpair,True
+P7_c3,leakdepth,valid session:300,True
+P7_c3,leakdepth,valid capture,True
+P7_c3,leakdepth,confined dup,scan
+P7_c3,leakdepth,confined 5tuple,
+P7_c3,leakdepth,confined hostpair,
+P7_c3,leakdepth,confined session:300,
+P7_c3,leakdepth,confined capture,
+P7_c3,leakdepth,capture-encoding columns,
+P7_c3,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P7_c3,dbs,F1 dns_tunnel L4_SRC_PORT,1.0
+P7_c3,dbs,F1 dns_tunnel IPV4_SRC_ADDR,1.0
+P7_c3,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P7_c3,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P7_c3,dbs,F1 dns_tunnel IN_BYTES,0.5
+P7_c3,dbs,F1 dns_tunnel IN_PKTS,0.5
+P7_c3,dbs,F1 dns_tunnel OUT_PKTS,0.5
+P7_c3,dbs,F1 dns_tunnel L4_DST_PORT,1.0
+P7_c3,dbs,F1 dns_tunnel L7_PROTO,1.0
+P7_c3,dbs,F1 dns_tunnel PROTOCOL,1.0
+P7_c3,dbs,F1 dns_tunnel TCP_FLAGS,1.0
+P7_c3,dbs,F1 dns_tunnel IPV4_DST_ADDR,1.0
+P7_c3,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P7_c3,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P7_c3,dbs,F1 http_probe OUT_PKTS,0.4998
+P7_c3,dbs,F1 http_probe TCP_FLAGS,0.4998
+P7_c3,dbs,F1 http_probe L4_DST_PORT,0.4998
+P7_c3,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P7_c3,dbs,F1 http_probe L7_PROTO,0.4998
+P7_c3,dbs,F1 http_probe PROTOCOL,0.4998
+P7_c3,dbs,F1 http_probe IN_PKTS,0.4998
+P7_c3,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P7_c3,dbs,F1 http_probe IN_BYTES,0.9815
+P7_c3,dbs,F1 http_probe OUT_BYTES,1.0
+P7_c3,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P7_c3,dbs,F1 mqtt_bruteforce IN_PKTS,0.9365
+P7_c3,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P7_c3,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P7_c3,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P7_c3,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P7_c3,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P7_c3,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P7_c3,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P7_c3,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P7_c3,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P7_c3,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P7_c3,dbs,F1 mqtt_exfil IN_BYTES,0.5907
+P7_c3,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P7_c3,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,0.9815
+P7_c3,dbs,F1 mqtt_flood L4_SRC_PORT,0.4998
+P7_c3,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4998
+P7_c3,dbs,F1 mqtt_flood OUT_PKTS,0.4998
+P7_c3,dbs,F1 mqtt_flood L7_PROTO,0.4998
+P7_c3,dbs,F1 mqtt_flood OUT_BYTES,0.4998
+P7_c3,dbs,F1 mqtt_flood L4_DST_PORT,0.4998
+P7_c3,dbs,F1 mqtt_flood TCP_FLAGS,0.4998
+P7_c3,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4998
+P7_c3,dbs,F1 mqtt_flood PROTOCOL,0.4998
+P7_c3,dbs,F1 mqtt_flood IN_PKTS,0.8181
+P7_c3,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8939
+P7_c3,dbs,F1 mqtt_flood IN_BYTES,0.9839
+P7_c3,dbs,F1 scan L4_SRC_PORT,0.4996
+P7_c3,dbs,F1 scan IN_PKTS,0.4996
+P7_c3,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4996
+P7_c3,dbs,F1 scan OUT_PKTS,0.4996
+P7_c3,dbs,F1 scan IPV4_SRC_ADDR,0.4996
+P7_c3,dbs,F1 scan IPV4_DST_ADDR,0.4996
+P7_c3,dbs,F1 scan PROTOCOL,0.4996
+P7_c3,dbs,F1 scan OUT_BYTES,0.4996
+P7_c3,dbs,F1 scan L7_PROTO,0.4996
+P7_c3,dbs,F1 scan TCP_FLAGS,0.4996
+P7_c3,dbs,F1 scan L4_DST_PORT,0.9717
+P7_c3,dbs,F1 scan IN_BYTES,1.0
+P7_c3,dbs,F1 slow_conn L4_SRC_PORT,0.4987
+P7_c3,dbs,F1 slow_conn IPV4_SRC_ADDR,0.499
+P7_c3,dbs,F1 slow_conn TCP_FLAGS,0.499
+P7_c3,dbs,F1 slow_conn PROTOCOL,0.499
+P7_c3,dbs,F1 slow_conn OUT_PKTS,0.499
+P7_c3,dbs,F1 slow_conn IN_PKTS,0.499
+P7_c3,dbs,F1 slow_conn L4_DST_PORT,0.499
+P7_c3,dbs,F1 slow_conn L7_PROTO,0.499
+P7_c3,dbs,F1 slow_conn IPV4_DST_ADDR,0.499
+P7_c3,dbs,F1 slow_conn IN_BYTES,0.81
+P7_c3,dbs,F1 slow_conn OUT_BYTES,0.9799
+P7_c3,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9868
+P7_c3,dbs,F1 slow_scan L4_SRC_PORT,0.5
+P7_c3,dbs,F1 slow_scan OUT_BYTES,0.5
+P7_c3,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P7_c3,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P7_c3,dbs,F1 slow_scan IN_BYTES,0.5
+P7_c3,dbs,F1 slow_scan IN_PKTS,0.5
+P7_c3,dbs,F1 slow_scan L4_DST_PORT,0.5
+P7_c3,dbs,F1 slow_scan L7_PROTO,0.5
+P7_c3,dbs,F1 slow_scan OUT_PKTS,0.5
+P7_c3,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P7_c3,dbs,F1 slow_scan TCP_FLAGS,0.5
+P7_c3,dbs,F1 slow_scan PROTOCOL,0.5
+P7_c3,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P7_c3,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P7_c3,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P7_c3,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P7_c3,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P7_c3,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.794
+P7_c3,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P7_c3,dbs,F1 ssh_bruteforce L7_PROTO,0.7398
+P7_c3,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P7_c3,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P7_c3,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P7_c3,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P7_c3,dbs,F1 synflood L4_SRC_PORT,0.4996
+P7_c3,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4997
+P7_c3,dbs,F1 synflood OUT_PKTS,0.4997
+P7_c3,dbs,F1 synflood IPV4_SRC_ADDR,0.4997
+P7_c3,dbs,F1 synflood L4_DST_PORT,0.4997
+P7_c3,dbs,F1 synflood IPV4_DST_ADDR,0.4997
+P7_c3,dbs,F1 synflood IN_PKTS,0.7305
+P7_c3,dbs,F1 synflood PROTOCOL,0.4997
+P7_c3,dbs,F1 synflood L7_PROTO,0.4997
+P7_c3,dbs,F1 synflood OUT_BYTES,0.7811
+P7_c3,dbs,F1 synflood TCP_FLAGS,0.4997
+P7_c3,dbs,F1 synflood IN_BYTES,0.9339
+P7_c3,dbs,F1 udpflood L4_SRC_PORT,0.4995
+P7_c3,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P7_c3,dbs,F1 udpflood IN_PKTS,0.4996
+P7_c3,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P7_c3,dbs,F1 udpflood TCP_FLAGS,0.4996
+P7_c3,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P7_c3,dbs,F1 udpflood L4_DST_PORT,0.4996
+P7_c3,dbs,F1 udpflood PROTOCOL,0.4996
+P7_c3,dbs,F1 udpflood L7_PROTO,0.4996
+P7_c3,dbs,F1 udpflood OUT_PKTS,0.837
+P7_c3,dbs,F1 udpflood OUT_BYTES,0.837
+P7_c3,dbs,F1 udpflood IN_BYTES,1.0
+P8_binary_only,idsaudit,status C1,WARN
+P8_binary_only,idsaudit,status C2,PASS
+P8_binary_only,idsaudit,status C3,PASS
+P8_binary_only,idsaudit,status C4,SKIP
+P8_binary_only,idsaudit,C1 IPV4_SRC_ADDR,0.996
+P8_binary_only,idsaudit,C2 columns,
+P8_binary_only,idsaudit,C3: file-order balanced accuracy,0.5
+P8_binary_only,idsaudit,C3: label runs (observed / expected if shuffled),38427 / 47285
+P8_binary_only,idsaudit,C3: rows with an exact duplicate (%),0.0
+P8_binary_only,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P8_binary_only,leakdepth,overlap dup,0.95651
+P8_binary_only,leakdepth,overlap 5tuple,0.34122
+P8_binary_only,leakdepth,overlap hostpair,0.99998
+P8_binary_only,leakdepth,overlap session:300,0.99648
+P8_binary_only,leakdepth,overlap capture,1.0
+P8_binary_only,leakdepth,valid dup,True
+P8_binary_only,leakdepth,valid 5tuple,True
+P8_binary_only,leakdepth,valid hostpair,True
+P8_binary_only,leakdepth,valid session:300,True
+P8_binary_only,leakdepth,valid capture,True
+P8_binary_only,leakdepth,confined dup,scan
+P8_binary_only,leakdepth,confined 5tuple,
+P8_binary_only,leakdepth,confined hostpair,
+P8_binary_only,leakdepth,confined session:300,
+P8_binary_only,leakdepth,confined capture,
+P8_binary_only,leakdepth,capture-encoding columns,
+P8_binary_only,leakdepth,findings,overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P8_binary_only,dbs,F1 dns_tunnel IPV4_SRC_ADDR,0.5
+P8_binary_only,dbs,F1 dns_tunnel L4_SRC_PORT,0.5
+P8_binary_only,dbs,F1 dns_tunnel IN_BYTES,0.5
+P8_binary_only,dbs,F1 dns_tunnel OUT_BYTES,1.0
+P8_binary_only,dbs,F1 dns_tunnel IN_PKTS,1.0
+P8_binary_only,dbs,F1 dns_tunnel OUT_PKTS,0.5
+P8_binary_only,dbs,F1 dns_tunnel FLOW_DURATION_MILLISECONDS,1.0
+P8_binary_only,dbs,F1 dns_tunnel L4_DST_PORT,0.5
+P8_binary_only,dbs,F1 dns_tunnel L7_PROTO,0.5
+P8_binary_only,dbs,F1 dns_tunnel TCP_FLAGS,0.5
+P8_binary_only,dbs,F1 dns_tunnel PROTOCOL,0.5
+P8_binary_only,dbs,F1 dns_tunnel IPV4_DST_ADDR,0.5
+P8_binary_only,dbs,F1 http_probe L4_SRC_PORT,0.4998
+P8_binary_only,dbs,F1 http_probe L4_DST_PORT,0.4998
+P8_binary_only,dbs,F1 http_probe TCP_FLAGS,0.4998
+P8_binary_only,dbs,F1 http_probe IPV4_DST_ADDR,0.4998
+P8_binary_only,dbs,F1 http_probe OUT_PKTS,0.4998
+P8_binary_only,dbs,F1 http_probe L7_PROTO,0.4998
+P8_binary_only,dbs,F1 http_probe IPV4_SRC_ADDR,0.4998
+P8_binary_only,dbs,F1 http_probe PROTOCOL,0.4998
+P8_binary_only,dbs,F1 http_probe IN_PKTS,0.4998
+P8_binary_only,dbs,F1 http_probe FLOW_DURATION_MILLISECONDS,1.0
+P8_binary_only,dbs,F1 http_probe IN_BYTES,0.9643
+P8_binary_only,dbs,F1 http_probe OUT_BYTES,1.0
+P8_binary_only,dbs,F1 mqtt_bruteforce L4_SRC_PORT,0.4994
+P8_binary_only,dbs,F1 mqtt_bruteforce FLOW_DURATION_MILLISECONDS,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce L4_DST_PORT,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce IPV4_DST_ADDR,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce TCP_FLAGS,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce L7_PROTO,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce OUT_PKTS,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce PROTOCOL,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce OUT_BYTES,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce IPV4_SRC_ADDR,0.4995
+P8_binary_only,dbs,F1 mqtt_bruteforce IN_PKTS,0.9178
+P8_binary_only,dbs,F1 mqtt_bruteforce IN_BYTES,1.0
+P8_binary_only,dbs,F1 mqtt_exfil L4_SRC_PORT,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil IN_PKTS,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil L7_PROTO,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil L4_DST_PORT,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil IPV4_DST_ADDR,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil OUT_BYTES,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil IPV4_SRC_ADDR,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil OUT_PKTS,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil TCP_FLAGS,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil PROTOCOL,0.4998
+P8_binary_only,dbs,F1 mqtt_exfil IN_BYTES,0.4997
+P8_binary_only,dbs,F1 mqtt_exfil FLOW_DURATION_MILLISECONDS,1.0
+P8_binary_only,dbs,F1 mqtt_flood L4_SRC_PORT,0.5397
+P8_binary_only,dbs,F1 mqtt_flood OUT_PKTS,0.4998
+P8_binary_only,dbs,F1 mqtt_flood L4_DST_PORT,0.4998
+P8_binary_only,dbs,F1 mqtt_flood OUT_BYTES,0.4998
+P8_binary_only,dbs,F1 mqtt_flood TCP_FLAGS,0.4998
+P8_binary_only,dbs,F1 mqtt_flood L7_PROTO,0.4998
+P8_binary_only,dbs,F1 mqtt_flood IPV4_SRC_ADDR,0.4998
+P8_binary_only,dbs,F1 mqtt_flood PROTOCOL,0.4998
+P8_binary_only,dbs,F1 mqtt_flood IPV4_DST_ADDR,0.4998
+P8_binary_only,dbs,F1 mqtt_flood IN_PKTS,0.7856
+P8_binary_only,dbs,F1 mqtt_flood FLOW_DURATION_MILLISECONDS,0.8683
+P8_binary_only,dbs,F1 mqtt_flood IN_BYTES,0.9722
+P8_binary_only,dbs,F1 scan L4_SRC_PORT,0.4995
+P8_binary_only,dbs,F1 scan FLOW_DURATION_MILLISECONDS,0.4996
+P8_binary_only,dbs,F1 scan IN_PKTS,0.4996
+P8_binary_only,dbs,F1 scan OUT_PKTS,0.4996
+P8_binary_only,dbs,F1 scan PROTOCOL,0.4996
+P8_binary_only,dbs,F1 scan IPV4_DST_ADDR,0.4996
+P8_binary_only,dbs,F1 scan OUT_BYTES,0.4996
+P8_binary_only,dbs,F1 scan IPV4_SRC_ADDR,0.4996
+P8_binary_only,dbs,F1 scan L7_PROTO,0.4996
+P8_binary_only,dbs,F1 scan TCP_FLAGS,0.4996
+P8_binary_only,dbs,F1 scan IN_BYTES,1.0
+P8_binary_only,dbs,F1 scan L4_DST_PORT,0.9736
+P8_binary_only,dbs,F1 slow_conn L4_SRC_PORT,0.4988
+P8_binary_only,dbs,F1 slow_conn TCP_FLAGS,0.5107
+P8_binary_only,dbs,F1 slow_conn PROTOCOL,0.4989
+P8_binary_only,dbs,F1 slow_conn OUT_PKTS,0.4989
+P8_binary_only,dbs,F1 slow_conn IN_PKTS,0.4989
+P8_binary_only,dbs,F1 slow_conn IPV4_DST_ADDR,0.4989
+P8_binary_only,dbs,F1 slow_conn L7_PROTO,0.4989
+P8_binary_only,dbs,F1 slow_conn L4_DST_PORT,0.4989
+P8_binary_only,dbs,F1 slow_conn IN_BYTES,0.8096
+P8_binary_only,dbs,F1 slow_conn IPV4_SRC_ADDR,0.4989
+P8_binary_only,dbs,F1 slow_conn OUT_BYTES,0.9846
+P8_binary_only,dbs,F1 slow_conn FLOW_DURATION_MILLISECONDS,0.9846
+P8_binary_only,dbs,F1 slow_scan L4_SRC_PORT,0.4999
+P8_binary_only,dbs,F1 slow_scan IPV4_SRC_ADDR,0.5
+P8_binary_only,dbs,F1 slow_scan FLOW_DURATION_MILLISECONDS,0.5
+P8_binary_only,dbs,F1 slow_scan OUT_BYTES,0.5
+P8_binary_only,dbs,F1 slow_scan L4_DST_PORT,0.8333
+P8_binary_only,dbs,F1 slow_scan IN_PKTS,0.5
+P8_binary_only,dbs,F1 slow_scan IPV4_DST_ADDR,0.5
+P8_binary_only,dbs,F1 slow_scan IN_BYTES,0.5
+P8_binary_only,dbs,F1 slow_scan OUT_PKTS,0.5
+P8_binary_only,dbs,F1 slow_scan L7_PROTO,0.5
+P8_binary_only,dbs,F1 slow_scan TCP_FLAGS,0.5
+P8_binary_only,dbs,F1 slow_scan PROTOCOL,0.5
+P8_binary_only,dbs,F1 ssh_bruteforce L4_SRC_PORT,0.4999
+P8_binary_only,dbs,F1 ssh_bruteforce IPV4_SRC_ADDR,0.4999
+P8_binary_only,dbs,F1 ssh_bruteforce FLOW_DURATION_MILLISECONDS,1.0
+P8_binary_only,dbs,F1 ssh_bruteforce IN_PKTS,0.4999
+P8_binary_only,dbs,F1 ssh_bruteforce IN_BYTES,1.0
+P8_binary_only,dbs,F1 ssh_bruteforce OUT_BYTES,1.0
+P8_binary_only,dbs,F1 ssh_bruteforce L4_DST_PORT,0.4999
+P8_binary_only,dbs,F1 ssh_bruteforce IPV4_DST_ADDR,0.7856
+P8_binary_only,dbs,F1 ssh_bruteforce OUT_PKTS,0.4999
+P8_binary_only,dbs,F1 ssh_bruteforce L7_PROTO,0.7331
+P8_binary_only,dbs,F1 ssh_bruteforce PROTOCOL,0.4999
+P8_binary_only,dbs,F1 ssh_bruteforce TCP_FLAGS,0.4999
+P8_binary_only,dbs,F1 synflood OUT_PKTS,0.4997
+P8_binary_only,dbs,F1 synflood L4_SRC_PORT,0.4997
+P8_binary_only,dbs,F1 synflood FLOW_DURATION_MILLISECONDS,0.4997
+P8_binary_only,dbs,F1 synflood IN_PKTS,0.6512
+P8_binary_only,dbs,F1 synflood L4_DST_PORT,0.4997
+P8_binary_only,dbs,F1 synflood IPV4_DST_ADDR,0.4997
+P8_binary_only,dbs,F1 synflood PROTOCOL,0.4997
+P8_binary_only,dbs,F1 synflood IPV4_SRC_ADDR,0.4997
+P8_binary_only,dbs,F1 synflood OUT_BYTES,0.6998
+P8_binary_only,dbs,F1 synflood L7_PROTO,0.4997
+P8_binary_only,dbs,F1 synflood TCP_FLAGS,0.4997
+P8_binary_only,dbs,F1 synflood IN_BYTES,0.9444
+P8_binary_only,dbs,F1 udpflood L4_SRC_PORT,0.4994
+P8_binary_only,dbs,F1 udpflood FLOW_DURATION_MILLISECONDS,0.4996
+P8_binary_only,dbs,F1 udpflood IN_PKTS,0.4996
+P8_binary_only,dbs,F1 udpflood TCP_FLAGS,0.4996
+P8_binary_only,dbs,F1 udpflood L4_DST_PORT,0.4996
+P8_binary_only,dbs,F1 udpflood PROTOCOL,0.4996
+P8_binary_only,dbs,F1 udpflood IPV4_DST_ADDR,0.4996
+P8_binary_only,dbs,F1 udpflood L7_PROTO,0.4996
+P8_binary_only,dbs,F1 udpflood IPV4_SRC_ADDR,0.4996
+P8_binary_only,dbs,F1 udpflood OUT_BYTES,0.4996
+P8_binary_only,dbs,F1 udpflood OUT_PKTS,0.4996
+P8_binary_only,dbs,F1 udpflood IN_BYTES,1.0

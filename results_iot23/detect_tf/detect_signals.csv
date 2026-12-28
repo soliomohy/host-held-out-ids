@@ -1,0 +1,365 @@
+file,tool,signal,value
+P0_base,idsaudit,status C1,PASS
+P0_base,idsaudit,status C2,PASS
+P0_base,idsaudit,status C3,PASS
+P0_base,idsaudit,status C4,FAIL
+P0_base,idsaudit,C2 columns,
+P0_base,idsaudit,C3: file-order balanced accuracy,0.7248
+P0_base,idsaudit,C3: label runs (observed / expected if shuffled),1826 / 5377
+P0_base,idsaudit,C3: rows with an exact duplicate (%),0.0
+P0_base,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P0_base,idsaudit,C4: host: host-grouped: MCC random split,0.8665
+P0_base,idsaudit,"C4: host: host-grouped: MCC random split, size and class mix matched",0.8521
+P0_base,idsaudit,C4: host: host-grouped: MCC host-grouped split,-0.1939
+P0_base,idsaudit,C4: host: host-grouped: raw gap,1.0604
+P0_base,idsaudit,C4: host: host-grouped: controlled gap (mean),1.046
+P0_base,idsaudit,C4: host: host-grouped: controlled gap (95% half-width),0.8401
+P0_base,idsaudit,C4: host: host-grouped: seeds used,3
+P0_base,idsaudit,C4: host: groups,259
+P0_base,idsaudit,C4: host: features used,8
+P0_base,idsaudit,C4: host: columns excluded (identifiers/flagged),"FLOW_START_MILLISECONDS, IPV4_DST_ADDR, IPV4_SRC_ADDR, L4_DST_PORT, L4_SRC_PORT"
+P0_base,idsaudit,C4: time: chronological: MCC random split,0.8751
+P0_base,idsaudit,"C4: time: chronological: MCC random split, size and class mix matched",0.8555
+P0_base,idsaudit,C4: time: chronological: MCC chronological split,0.629
+P0_base,idsaudit,C4: time: chronological: raw gap,0.2462
+P0_base,idsaudit,C4: time: chronological: controlled gap (mean),0.2265
+P0_base,idsaudit,C4: time: chronological: controlled gap (95% half-width),0.2363
+P0_base,idsaudit,C4: time: chronological: seeds used,6
+P0_base,leakdepth,overlap dup,0.0
+P0_base,leakdepth,overlap 5tuple,0.07271
+P0_base,leakdepth,overlap hostpair,0.87704
+P0_base,leakdepth,overlap session:300,0.82761
+P0_base,leakdepth,overlap capture,1.0
+P0_base,leakdepth,valid dup,True
+P0_base,leakdepth,valid 5tuple,True
+P0_base,leakdepth,valid hostpair,True
+P0_base,leakdepth,valid session:300,True
+P0_base,leakdepth,valid capture,True
+P0_base,leakdepth,confined dup,
+P0_base,leakdepth,confined 5tuple,
+P0_base,leakdepth,confined hostpair,FileDownload
+P0_base,leakdepth,confined session:300,FileDownload
+P0_base,leakdepth,confined capture,Attack;FileDownload
+P0_base,leakdepth,capture-encoding columns,
+P0_base,leakdepth,findings,capture-confined-class:capture;overlap-5tuple:5tuple;overlap-hostpair:hostpair;overlap-session:session:300
+P0_base,dbs,F1 Attack PROTOCOL,0.7808
+P0_base,dbs,F1 Attack FLOW_DURATION_MILLISECONDS,0.7462
+P0_base,dbs,F1 Attack L4_SRC_PORT,0.7297
+P0_base,dbs,F1 Attack IPV4_SRC_ADDR,0.8927
+P0_base,dbs,F1 Attack L4_DST_PORT,0.8945
+P0_base,dbs,F1 Attack TCP_FLAGS,0.9087
+P0_base,dbs,F1 Attack IN_PKTS,0.9518
+P0_base,dbs,F1 Attack IPV4_DST_ADDR,0.9613
+P0_base,dbs,F1 Attack OUT_PKTS,0.9654
+P0_base,dbs,F1 Attack L7_PROTO,0.9766
+P0_base,dbs,F1 Attack IN_BYTES,0.9759
+P0_base,dbs,F1 Attack OUT_BYTES,0.9811
+P0_base,dbs,F1 C&C PROTOCOL,0.4423
+P0_base,dbs,F1 C&C IN_PKTS,0.812
+P0_base,dbs,F1 C&C TCP_FLAGS,0.8455
+P0_base,dbs,F1 C&C L4_SRC_PORT,0.7388
+P0_base,dbs,F1 C&C OUT_PKTS,0.8657
+P0_base,dbs,F1 C&C FLOW_DURATION_MILLISECONDS,0.8058
+P0_base,dbs,F1 C&C IN_BYTES,0.9297
+P0_base,dbs,F1 C&C IPV4_SRC_ADDR,0.9661
+P0_base,dbs,F1 C&C OUT_BYTES,0.9786
+P0_base,dbs,F1 C&C IPV4_DST_ADDR,0.993
+P0_base,dbs,F1 C&C L4_DST_PORT,1.0
+P0_base,dbs,F1 C&C L7_PROTO,0.9965
+P0_base,dbs,F1 DDoS IPV4_SRC_ADDR,1.0
+P0_base,dbs,F1 DDoS L4_SRC_PORT,0.4982
+P0_base,dbs,F1 DDoS IPV4_DST_ADDR,1.0
+P0_base,dbs,F1 DDoS L4_DST_PORT,1.0
+P0_base,dbs,F1 DDoS PROTOCOL,1.0
+P0_base,dbs,F1 DDoS L7_PROTO,1.0
+P0_base,dbs,F1 DDoS IN_BYTES,0.4989
+P0_base,dbs,F1 DDoS OUT_BYTES,1.0
+P0_base,dbs,F1 DDoS IN_PKTS,0.4993
+P0_base,dbs,F1 DDoS OUT_PKTS,1.0
+P0_base,dbs,F1 DDoS TCP_FLAGS,0.4978
+P0_base,dbs,F1 DDoS FLOW_DURATION_MILLISECONDS,0.4993
+P0_base,dbs,F1 PartOfAHorizontalPortScan L7_PROTO,0.6047
+P0_base,dbs,F1 PartOfAHorizontalPortScan PROTOCOL,0.7814
+P0_base,dbs,F1 PartOfAHorizontalPortScan IN_PKTS,0.7763
+P0_base,dbs,F1 PartOfAHorizontalPortScan L4_SRC_PORT,0.6986
+P0_base,dbs,F1 PartOfAHorizontalPortScan FLOW_DURATION_MILLISECONDS,0.7307
+P0_base,dbs,F1 PartOfAHorizontalPortScan OUT_PKTS,0.8212
+P0_base,dbs,F1 PartOfAHorizontalPortScan TCP_FLAGS,0.8248
+P0_base,dbs,F1 PartOfAHorizontalPortScan IN_BYTES,0.8724
+P0_base,dbs,F1 PartOfAHorizontalPortScan OUT_BYTES,0.8926
+P0_base,dbs,F1 PartOfAHorizontalPortScan IPV4_SRC_ADDR,0.9332
+P0_base,dbs,F1 PartOfAHorizontalPortScan IPV4_DST_ADDR,0.9777
+P0_base,dbs,F1 PartOfAHorizontalPortScan L4_DST_PORT,0.9983
+P4_t10,idsaudit,status C1,PASS
+P4_t10,idsaudit,status C2,PASS
+P4_t10,idsaudit,status C3,PASS
+P4_t10,idsaudit,status C4,WARN
+P4_t10,idsaudit,C2 columns,
+P4_t10,idsaudit,C3: file-order balanced accuracy,0.7265
+P4_t10,idsaudit,C3: label runs (observed / expected if shuffled),1956 / 5917
+P4_t10,idsaudit,C3: rows with an exact duplicate (%),0.0
+P4_t10,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P4_t10,idsaudit,C4: host: host-grouped: MCC random split,0.8822
+P4_t10,idsaudit,"C4: host: host-grouped: MCC random split, size and class mix matched",0.8685
+P4_t10,idsaudit,C4: host: host-grouped: MCC host-grouped split,0.7496
+P4_t10,idsaudit,C4: host: host-grouped: raw gap,0.1326
+P4_t10,idsaudit,C4: host: host-grouped: controlled gap (mean),0.1188
+P4_t10,idsaudit,C4: host: host-grouped: controlled gap (95% half-width),0.1098
+P4_t10,idsaudit,C4: host: host-grouped: seeds used,3
+P4_t10,idsaudit,C4: host: groups,259
+P4_t10,idsaudit,C4: host: features used,8
+P4_t10,idsaudit,C4: host: columns excluded (identifiers/flagged),"FLOW_START_MILLISECONDS, IPV4_DST_ADDR, IPV4_SRC_ADDR, L4_DST_PORT, L4_SRC_PORT"
+P4_t10,idsaudit,C4: time: chronological: MCC random split,0.8898
+P4_t10,idsaudit,"C4: time: chronological: MCC random split, size and class mix matched",0.8584
+P4_t10,idsaudit,C4: time: chronological: MCC chronological split,0.6285
+P4_t10,idsaudit,C4: time: chronological: raw gap,0.2613
+P4_t10,idsaudit,C4: time: chronological: controlled gap (mean),0.2299
+P4_t10,idsaudit,C4: time: chronological: controlled gap (95% half-width),0.2394
+P4_t10,idsaudit,C4: time: chronological: seeds used,6
+P4_t10,leakdepth,overlap dup,0.12981
+P4_t10,leakdepth,overlap 5tuple,0.06778
+P4_t10,leakdepth,overlap hostpair,0.82488
+P4_t10,leakdepth,overlap session:300,0.76379
+P4_t10,leakdepth,overlap capture,1.0
+P4_t10,leakdepth,valid dup,True
+P4_t10,leakdepth,valid 5tuple,True
+P4_t10,leakdepth,valid hostpair,True
+P4_t10,leakdepth,valid session:300,True
+P4_t10,leakdepth,valid capture,True
+P4_t10,leakdepth,confined dup,
+P4_t10,leakdepth,confined 5tuple,
+P4_t10,leakdepth,confined hostpair,FileDownload
+P4_t10,leakdepth,confined session:300,FileDownload
+P4_t10,leakdepth,confined capture,Attack;FileDownload
+P4_t10,leakdepth,capture-encoding columns,
+P4_t10,leakdepth,findings,capture-confined-class:capture;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P4_t10,dbs,F1 Attack L4_SRC_PORT,0.6874
+P4_t10,dbs,F1 Attack PROTOCOL,0.7934
+P4_t10,dbs,F1 Attack FLOW_DURATION_MILLISECONDS,0.7769
+P4_t10,dbs,F1 Attack IPV4_SRC_ADDR,0.8532
+P4_t10,dbs,F1 Attack L4_DST_PORT,0.9067
+P4_t10,dbs,F1 Attack TCP_FLAGS,0.9125
+P4_t10,dbs,F1 Attack IN_PKTS,0.9554
+P4_t10,dbs,F1 Attack OUT_PKTS,0.9593
+P4_t10,dbs,F1 Attack IPV4_DST_ADDR,0.9736
+P4_t10,dbs,F1 Attack L7_PROTO,0.9749
+P4_t10,dbs,F1 Attack IN_BYTES,0.9822
+P4_t10,dbs,F1 Attack OUT_BYTES,0.9911
+P4_t10,dbs,F1 C&C PROTOCOL,0.4299
+P4_t10,dbs,F1 C&C L4_SRC_PORT,0.7262
+P4_t10,dbs,F1 C&C IN_PKTS,0.8565
+P4_t10,dbs,F1 C&C TCP_FLAGS,0.8664
+P4_t10,dbs,F1 C&C FLOW_DURATION_MILLISECONDS,0.8325
+P4_t10,dbs,F1 C&C IPV4_SRC_ADDR,0.9398
+P4_t10,dbs,F1 C&C OUT_PKTS,0.8569
+P4_t10,dbs,F1 C&C IN_BYTES,0.9316
+P4_t10,dbs,F1 C&C OUT_BYTES,0.9814
+P4_t10,dbs,F1 C&C IPV4_DST_ADDR,0.9986
+P4_t10,dbs,F1 C&C L4_DST_PORT,1.0
+P4_t10,dbs,F1 C&C L7_PROTO,1.0
+P4_t10,dbs,F1 DDoS L4_SRC_PORT,0.832
+P4_t10,dbs,F1 DDoS FLOW_DURATION_MILLISECONDS,0.698
+P4_t10,dbs,F1 DDoS OUT_BYTES,0.4983
+P4_t10,dbs,F1 DDoS OUT_PKTS,0.4983
+P4_t10,dbs,F1 DDoS L4_DST_PORT,0.4983
+P4_t10,dbs,F1 DDoS IN_BYTES,0.7487
+P4_t10,dbs,F1 DDoS IN_PKTS,0.6795
+P4_t10,dbs,F1 DDoS TCP_FLAGS,0.4983
+P4_t10,dbs,F1 DDoS PROTOCOL,0.4983
+P4_t10,dbs,F1 DDoS L7_PROTO,0.4983
+P4_t10,dbs,F1 DDoS IPV4_SRC_ADDR,0.4983
+P4_t10,dbs,F1 DDoS IPV4_DST_ADDR,1.0
+P4_t10,dbs,F1 PartOfAHorizontalPortScan L7_PROTO,0.6243
+P4_t10,dbs,F1 PartOfAHorizontalPortScan IN_PKTS,0.7624
+P4_t10,dbs,F1 PartOfAHorizontalPortScan PROTOCOL,0.7858
+P4_t10,dbs,F1 PartOfAHorizontalPortScan FLOW_DURATION_MILLISECONDS,0.7659
+P4_t10,dbs,F1 PartOfAHorizontalPortScan L4_SRC_PORT,0.6929
+P4_t10,dbs,F1 PartOfAHorizontalPortScan TCP_FLAGS,0.8182
+P4_t10,dbs,F1 PartOfAHorizontalPortScan OUT_PKTS,0.8257
+P4_t10,dbs,F1 PartOfAHorizontalPortScan IPV4_SRC_ADDR,0.8976
+P4_t10,dbs,F1 PartOfAHorizontalPortScan IN_BYTES,0.8762
+P4_t10,dbs,F1 PartOfAHorizontalPortScan OUT_BYTES,0.8979
+P4_t10,dbs,F1 PartOfAHorizontalPortScan IPV4_DST_ADDR,0.9854
+P4_t10,dbs,F1 PartOfAHorizontalPortScan L4_DST_PORT,0.999
+P4_t30,idsaudit,status C1,PASS
+P4_t30,idsaudit,status C2,PASS
+P4_t30,idsaudit,status C3,PASS
+P4_t30,idsaudit,status C4,FAIL
+P4_t30,idsaudit,C2 columns,
+P4_t30,idsaudit,C3: file-order balanced accuracy,0.7242
+P4_t30,idsaudit,C3: label runs (observed / expected if shuffled),2162 / 7015
+P4_t30,idsaudit,C3: rows with an exact duplicate (%),0.0
+P4_t30,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P4_t30,idsaudit,C4: host: host-grouped: MCC random split,0.9009
+P4_t30,idsaudit,"C4: host: host-grouped: MCC random split, size and class mix matched",0.8815
+P4_t30,idsaudit,C4: host: host-grouped: MCC host-grouped split,0.8617
+P4_t30,idsaudit,C4: host: host-grouped: raw gap,0.0392
+P4_t30,idsaudit,C4: host: host-grouped: controlled gap (mean),0.0198
+P4_t30,idsaudit,C4: host: host-grouped: controlled gap (95% half-width),0.2159
+P4_t30,idsaudit,C4: host: host-grouped: seeds used,3
+P4_t30,idsaudit,C4: host: groups,259
+P4_t30,idsaudit,C4: host: features used,8
+P4_t30,idsaudit,C4: host: columns excluded (identifiers/flagged),"FLOW_START_MILLISECONDS, IPV4_DST_ADDR, IPV4_SRC_ADDR, L4_DST_PORT, L4_SRC_PORT"
+P4_t30,idsaudit,C4: time: chronological: MCC random split,0.91
+P4_t30,idsaudit,"C4: time: chronological: MCC random split, size and class mix matched",0.8862
+P4_t30,idsaudit,C4: time: chronological: MCC chronological split,0.6337
+P4_t30,idsaudit,C4: time: chronological: raw gap,0.2763
+P4_t30,idsaudit,C4: time: chronological: controlled gap (mean),0.2525
+P4_t30,idsaudit,C4: time: chronological: controlled gap (95% half-width),0.2444
+P4_t30,idsaudit,C4: time: chronological: seeds used,6
+P4_t30,leakdepth,overlap dup,0.31835
+P4_t30,leakdepth,overlap 5tuple,0.05563
+P4_t30,leakdepth,overlap hostpair,0.80044
+P4_t30,leakdepth,overlap session:300,0.70805
+P4_t30,leakdepth,overlap capture,1.0
+P4_t30,leakdepth,valid dup,True
+P4_t30,leakdepth,valid 5tuple,True
+P4_t30,leakdepth,valid hostpair,True
+P4_t30,leakdepth,valid session:300,True
+P4_t30,leakdepth,valid capture,True
+P4_t30,leakdepth,confined dup,
+P4_t30,leakdepth,confined 5tuple,
+P4_t30,leakdepth,confined hostpair,FileDownload
+P4_t30,leakdepth,confined session:300,FileDownload
+P4_t30,leakdepth,confined capture,Attack;FileDownload
+P4_t30,leakdepth,capture-encoding columns,
+P4_t30,leakdepth,findings,capture-confined-class:capture;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P4_t30,dbs,F1 Attack L4_SRC_PORT,0.6477
+P4_t30,dbs,F1 Attack IPV4_SRC_ADDR,0.8033
+P4_t30,dbs,F1 Attack PROTOCOL,0.7869
+P4_t30,dbs,F1 Attack FLOW_DURATION_MILLISECONDS,0.8233
+P4_t30,dbs,F1 Attack L4_DST_PORT,0.9084
+P4_t30,dbs,F1 Attack TCP_FLAGS,0.9054
+P4_t30,dbs,F1 Attack IN_PKTS,0.9584
+P4_t30,dbs,F1 Attack OUT_PKTS,0.9612
+P4_t30,dbs,F1 Attack IPV4_DST_ADDR,0.9791
+P4_t30,dbs,F1 Attack L7_PROTO,0.9749
+P4_t30,dbs,F1 Attack IN_BYTES,0.9818
+P4_t30,dbs,F1 Attack OUT_BYTES,0.9889
+P4_t30,dbs,F1 C&C PROTOCOL,0.4429
+P4_t30,dbs,F1 C&C L4_SRC_PORT,0.6481
+P4_t30,dbs,F1 C&C IN_PKTS,0.8306
+P4_t30,dbs,F1 C&C IPV4_SRC_ADDR,0.8591
+P4_t30,dbs,F1 C&C TCP_FLAGS,0.8483
+P4_t30,dbs,F1 C&C FLOW_DURATION_MILLISECONDS,0.8662
+P4_t30,dbs,F1 C&C OUT_PKTS,0.891
+P4_t30,dbs,F1 C&C IN_BYTES,0.9418
+P4_t30,dbs,F1 C&C OUT_BYTES,0.9779
+P4_t30,dbs,F1 C&C IPV4_DST_ADDR,0.9893
+P4_t30,dbs,F1 C&C L4_DST_PORT,0.9973
+P4_t30,dbs,F1 C&C L7_PROTO,0.9959
+P4_t30,dbs,F1 DDoS L7_PROTO,0.4986
+P4_t30,dbs,F1 DDoS L4_SRC_PORT,1.0
+P4_t30,dbs,F1 DDoS FLOW_DURATION_MILLISECONDS,0.6655
+P4_t30,dbs,F1 DDoS OUT_PKTS,0.4986
+P4_t30,dbs,F1 DDoS OUT_BYTES,0.4986
+P4_t30,dbs,F1 DDoS L4_DST_PORT,0.4986
+P4_t30,dbs,F1 DDoS IN_PKTS,0.7489
+P4_t30,dbs,F1 DDoS IN_BYTES,0.7849
+P4_t30,dbs,F1 DDoS PROTOCOL,0.4986
+P4_t30,dbs,F1 DDoS IPV4_SRC_ADDR,0.4986
+P4_t30,dbs,F1 DDoS IPV4_DST_ADDR,1.0
+P4_t30,dbs,F1 DDoS TCP_FLAGS,0.4986
+P4_t30,dbs,F1 PartOfAHorizontalPortScan L7_PROTO,0.6133
+P4_t30,dbs,F1 PartOfAHorizontalPortScan L4_SRC_PORT,0.6485
+P4_t30,dbs,F1 PartOfAHorizontalPortScan IN_PKTS,0.7805
+P4_t30,dbs,F1 PartOfAHorizontalPortScan PROTOCOL,0.7908
+P4_t30,dbs,F1 PartOfAHorizontalPortScan FLOW_DURATION_MILLISECONDS,0.7977
+P4_t30,dbs,F1 PartOfAHorizontalPortScan IPV4_SRC_ADDR,0.8271
+P4_t30,dbs,F1 PartOfAHorizontalPortScan OUT_PKTS,0.8252
+P4_t30,dbs,F1 PartOfAHorizontalPortScan TCP_FLAGS,0.8247
+P4_t30,dbs,F1 PartOfAHorizontalPortScan IN_BYTES,0.8894
+P4_t30,dbs,F1 PartOfAHorizontalPortScan OUT_BYTES,0.8906
+P4_t30,dbs,F1 PartOfAHorizontalPortScan IPV4_DST_ADDR,0.9858
+P4_t30,dbs,F1 PartOfAHorizontalPortScan L4_DST_PORT,0.9978
+P4_t60,idsaudit,status C1,PASS
+P4_t60,idsaudit,status C2,PASS
+P4_t60,idsaudit,status C3,PASS
+P4_t60,idsaudit,status C4,WARN
+P4_t60,idsaudit,C2 columns,
+P4_t60,idsaudit,C3: file-order balanced accuracy,0.7245
+P4_t60,idsaudit,C3: label runs (observed / expected if shuffled),2560 / 8619
+P4_t60,idsaudit,C3: rows with an exact duplicate (%),0.0
+P4_t60,idsaudit,C3: duplicate groups with conflicting labels (%),0.0
+P4_t60,idsaudit,C4: host: host-grouped: MCC random split,0.9263
+P4_t60,idsaudit,"C4: host: host-grouped: MCC random split, size and class mix matched",0.9151
+P4_t60,idsaudit,C4: host: host-grouped: MCC host-grouped split,0.91
+P4_t60,idsaudit,C4: host: host-grouped: raw gap,0.0163
+P4_t60,idsaudit,C4: host: host-grouped: controlled gap (mean),0.0051
+P4_t60,idsaudit,C4: host: host-grouped: controlled gap (95% half-width),0.1071
+P4_t60,idsaudit,C4: host: host-grouped: seeds used,3
+P4_t60,idsaudit,C4: host: groups,259
+P4_t60,idsaudit,C4: host: features used,8
+P4_t60,idsaudit,C4: host: columns excluded (identifiers/flagged),"FLOW_START_MILLISECONDS, IPV4_DST_ADDR, IPV4_SRC_ADDR, L4_DST_PORT, L4_SRC_PORT"
+P4_t60,idsaudit,C4: time: chronological: MCC random split,0.9386
+P4_t60,idsaudit,"C4: time: chronological: MCC random split, size and class mix matched",0.8961
+P4_t60,idsaudit,C4: time: chronological: MCC chronological split,0.6715
+P4_t60,idsaudit,C4: time: chronological: raw gap,0.2671
+P4_t60,idsaudit,C4: time: chronological: controlled gap (mean),0.2246
+P4_t60,idsaudit,C4: time: chronological: controlled gap (95% half-width),0.1743
+P4_t60,idsaudit,C4: time: chronological: seeds used,6
+P4_t60,leakdepth,overlap dup,0.5256
+P4_t60,leakdepth,overlap 5tuple,0.0489
+P4_t60,leakdepth,overlap hostpair,0.81655
+P4_t60,leakdepth,overlap session:300,0.70382
+P4_t60,leakdepth,overlap capture,1.0
+P4_t60,leakdepth,valid dup,True
+P4_t60,leakdepth,valid 5tuple,True
+P4_t60,leakdepth,valid hostpair,True
+P4_t60,leakdepth,valid session:300,True
+P4_t60,leakdepth,valid capture,True
+P4_t60,leakdepth,confined dup,
+P4_t60,leakdepth,confined 5tuple,
+P4_t60,leakdepth,confined hostpair,
+P4_t60,leakdepth,confined session:300,
+P4_t60,leakdepth,confined capture,Attack;FileDownload
+P4_t60,leakdepth,capture-encoding columns,
+P4_t60,leakdepth,findings,capture-confined-class:capture;overlap-5tuple:5tuple;overlap-dup:dup;overlap-hostpair:hostpair;overlap-session:session:300
+P4_t60,dbs,F1 Attack L4_SRC_PORT,0.6135
+P4_t60,dbs,F1 Attack IPV4_SRC_ADDR,0.7437
+P4_t60,dbs,F1 Attack PROTOCOL,0.7677
+P4_t60,dbs,F1 Attack FLOW_DURATION_MILLISECONDS,0.8364
+P4_t60,dbs,F1 Attack L4_DST_PORT,0.8994
+P4_t60,dbs,F1 Attack TCP_FLAGS,0.8918
+P4_t60,dbs,F1 Attack IN_PKTS,0.9482
+P4_t60,dbs,F1 Attack OUT_PKTS,0.9515
+P4_t60,dbs,F1 Attack IPV4_DST_ADDR,0.9793
+P4_t60,dbs,F1 Attack L7_PROTO,0.9716
+P4_t60,dbs,F1 Attack IN_BYTES,0.9761
+P4_t60,dbs,F1 Attack OUT_BYTES,0.9872
+P4_t60,dbs,F1 C&C L4_SRC_PORT,0.6198
+P4_t60,dbs,F1 C&C PROTOCOL,0.4375
+P4_t60,dbs,F1 C&C IPV4_SRC_ADDR,0.8384
+P4_t60,dbs,F1 C&C IN_PKTS,0.8439
+P4_t60,dbs,F1 C&C TCP_FLAGS,0.8534
+P4_t60,dbs,F1 C&C FLOW_DURATION_MILLISECONDS,0.8726
+P4_t60,dbs,F1 C&C OUT_PKTS,0.8863
+P4_t60,dbs,F1 C&C IN_BYTES,0.9304
+P4_t60,dbs,F1 C&C OUT_BYTES,0.9873
+P4_t60,dbs,F1 C&C IPV4_DST_ADDR,0.9916
+P4_t60,dbs,F1 C&C L4_DST_PORT,0.9979
+P4_t60,dbs,F1 C&C L7_PROTO,0.9947
+P4_t60,dbs,F1 DDoS IPV4_SRC_ADDR,0.4998
+P4_t60,dbs,F1 DDoS L4_SRC_PORT,0.4986
+P4_t60,dbs,F1 DDoS IPV4_DST_ADDR,1.0
+P4_t60,dbs,F1 DDoS L4_DST_PORT,0.4998
+P4_t60,dbs,F1 DDoS IN_BYTES,0.8331
+P4_t60,dbs,F1 DDoS OUT_BYTES,0.4998
+P4_t60,dbs,F1 DDoS IN_PKTS,0.8331
+P4_t60,dbs,F1 DDoS OUT_PKTS,0.4998
+P4_t60,dbs,F1 DDoS TCP_FLAGS,0.4998
+P4_t60,dbs,F1 DDoS FLOW_DURATION_MILLISECONDS,1.0
+P4_t60,dbs,F1 DDoS PROTOCOL,0.4998
+P4_t60,dbs,F1 DDoS L7_PROTO,0.4998
+P4_t60,dbs,F1 PartOfAHorizontalPortScan L7_PROTO,0.6158
+P4_t60,dbs,F1 PartOfAHorizontalPortScan L4_SRC_PORT,0.6262
+P4_t60,dbs,F1 PartOfAHorizontalPortScan IPV4_SRC_ADDR,0.7595
+P4_t60,dbs,F1 PartOfAHorizontalPortScan PROTOCOL,0.7829
+P4_t60,dbs,F1 PartOfAHorizontalPortScan IN_PKTS,0.7965
+P4_t60,dbs,F1 PartOfAHorizontalPortScan FLOW_DURATION_MILLISECONDS,0.8183
+P4_t60,dbs,F1 PartOfAHorizontalPortScan TCP_FLAGS,0.8361
+P4_t60,dbs,F1 PartOfAHorizontalPortScan OUT_PKTS,0.8482
+P4_t60,dbs,F1 PartOfAHorizontalPortScan IN_BYTES,0.8986
+P4_t60,dbs,F1 PartOfAHorizontalPortScan OUT_BYTES,0.9069
+P4_t60,dbs,F1 PartOfAHorizontalPortScan IPV4_DST_ADDR,0.9911
+P4_t60,dbs,F1 PartOfAHorizontalPortScan L4_DST_PORT,0.9975

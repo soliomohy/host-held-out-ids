@@ -1,0 +1,94 @@
+{
+ "tool": "idsaudit",
+ "file": "../data/audit_new/unsw/UNSW-NB15_1.csv, ../data/audit_new/unsw/UNSW-NB15_2.csv, ../data/audit_new/unsw/UNSW-NB15_3.csv, ../data/audit_new/unsw/UNSW-NB15_4.csv",
+ "rows": 399664,
+ "columns": 47,
+ "label": "Label",
+ "attack_share": 0.1259,
+ "group_col": "srcip",
+ "time_col": "Stime",
+ "seed": 0,
+ "overall": "PASS",
+ "results": [
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "PASS",
+   "summary": "[host] Whole hosts ('srcip', 42 groups) held out. MCC 0.960 (random split) -> 0.936 (random split with the same training size and class mix as the host-grouped split) -> 0.762 (host-grouped split). Raw gap +0.198; controlled gap (matched random minus host-grouped) +0.174 \u00b1 0.270 over 6 paired seeds [interval includes 0]; 12% of the raw gap is explained by training size and class mix alone. 4 seed(s) skipped (invalid split). [time] Time column 'Stime', 6 of 6 expanding windows valid. MCC 0.963 (random split) -> 0.951 (random split with the same training size and class mix as the chronological split) -> 0.933 (chronological split). Raw gap +0.030; controlled gap (matched random minus chronological) +0.018 \u00b1 0.051 over 6 paired seeds [interval includes 0]; 40% of the raw gap is explained by training size and class mix alone.",
+   "evidence": [
+    {
+     "measure": "host: host-grouped: MCC random split",
+     "value": 0.9605
+    },
+    {
+     "measure": "host: host-grouped: MCC random split, size and class mix matched",
+     "value": 0.9364
+    },
+    {
+     "measure": "host: host-grouped: MCC host-grouped split",
+     "value": 0.7622
+    },
+    {
+     "measure": "host: host-grouped: raw gap",
+     "value": 0.1983
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (mean)",
+     "value": 0.1743
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (95% half-width)",
+     "value": 0.27
+    },
+    {
+     "measure": "host: host-grouped: seeds used",
+     "value": 6
+    },
+    {
+     "measure": "host: groups",
+     "value": 42
+    },
+    {
+     "measure": "host: features used",
+     "value": 32
+    },
+    {
+     "measure": "host: columns excluded (identifiers/flagged)",
+     "value": "Ltime, Stime, ct_state_ttl, dsport, dstip, sbytes, sport, srcip, sttl"
+    },
+    {
+     "measure": "time: chronological: MCC random split",
+     "value": 0.9632
+    },
+    {
+     "measure": "time: chronological: MCC random split, size and class mix matched",
+     "value": 0.9512
+    },
+    {
+     "measure": "time: chronological: MCC chronological split",
+     "value": 0.933
+    },
+    {
+     "measure": "time: chronological: raw gap",
+     "value": 0.0301
+    },
+    {
+     "measure": "time: chronological: controlled gap (mean)",
+     "value": 0.0182
+    },
+    {
+     "measure": "time: chronological: controlled gap (95% half-width)",
+     "value": 0.0506
+    },
+    {
+     "measure": "time: chronological: seeds used",
+     "value": 6
+    }
+   ],
+   "advice": ""
+  }
+ ],
+ "notes": [],
+ "seconds": 59.1,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

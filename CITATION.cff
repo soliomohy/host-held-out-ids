@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or the captures, please cite the paper."
+type: software
+title: "Host-Held-Out Evaluation of Network Intrusion Detectors: What Unseen Hosts Cost, and What Audits Report (code and data)"
+version: 1.0.0
+license: MIT
+authors:
+  - {family-names: Mohy-eddine, given-names: Mouaad}
+  - {family-names: Bella, given-names: Kamal}
+  - {family-names: Guezzaz, given-names: Azidine}
+  - {family-names: Azrour, given-names: Mourade}
+repository-code: "https://github.com/soliomohy/host-held-out-ids"
+identifiers:
+  - {type: doi, value: 10.5281/zenodo.25728636, description: "Testbed captures"}

@@ -1,0 +1,6 @@
+data/testbed_v3/planted_zeek_x1/P6_k1.csv rows 1889865 attack share train 0.0041 seed 0
+default    mcc 0.739 auc 0.582 | train logloss it1 0.0047 min 0.0007@31 last 0.0618 | max |leaf| first5 [18.6, 26.3, 6.1, 20.4, 36.8] overall 699330.2 | fit 5s
+maxdelta   mcc 0.990 auc 1.000 | train logloss it1 0.0261 min 0.0004@100 last 0.0004 | max |leaf| first5 [5.6, 0.1, 0.1, 0.1, 0.1] overall 5.6 | fit 4s
+data/testbed_v2/planted_x1/P6_k1.csv rows 1312675 attack share train 0.0074 seed 6
+default    mcc 0.941 auc 0.999 | train logloss it1 0.0118 min 0.0028@100 last 0.0028 | max |leaf| first5 [8.6, 39.1, 15.6, 59.7, 9.8] overall 441.4 | fit 3s
+maxdelta   mcc 0.939 auc 0.999 | train logloss it1 0.0423 min 0.0030@100 last 0.0030 | max |leaf| first5 [5.0, 0.1, 0.1, 0.1, 0.1] overall 5.0 | fit 3s

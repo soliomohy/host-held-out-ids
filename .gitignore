@@ -1,0 +1,8 @@
+data/
+work/
+.venv/
+.uvboot/
+third_party/
+__pycache__/
+*.pyc
+.DS_Store

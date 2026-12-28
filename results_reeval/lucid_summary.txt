@@ -1,0 +1,48 @@
+30 runs done, 10 recorded as not applicable (of 40)
+
+== own: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  CIC2017  n_test~    452 | f1 99.68±0.46 | accuracy 99.71±0.40 | f1_macro 99.70±0.41 | mcc 99.41±0.80 | pr_auc 99.99±0.02 | tpr 99.95±0.12 | fpr 0.50±0.62
+           F1 range [97.93, 100.00]; twin share 2.5%; twin-free F1 99.67 MCC 99.40
+  CSE2018  n_test~    451 | f1 99.73±0.52 | accuracy 99.80±0.36 | f1_macro 99.78±0.40 | mcc 99.56±0.78 | pr_auc 100.00±0.00 | tpr 100.00±0.00 | fpr 0.34±0.55
+           F1 range [97.67, 100.00]; twin share 8.6%; twin-free F1 99.73 MCC 99.54
+  combined n_test~    903 | f1 99.73±0.28 | accuracy 99.75±0.24 | f1_macro 99.75±0.24 | mcc 99.50±0.49 | pr_auc 99.99±0.01 | tpr 99.97±0.06 | fpr 0.44±0.39
+           F1 range [98.92, 100.00]; twin share 5.5%; twin-free F1 99.72 MCC 99.48
+  epochs run 54-571 (median 440); training 1 min median
+
+== host: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  CSE2018  n_test~    571 | f1 99.81±0.24 | accuracy 99.75±0.39 | f1_macro 99.59±0.73 | mcc 99.20±1.42 | pr_auc 100.00±0.00 | tpr 99.90±0.22 | fpr 1.13±2.37
+           F1 range [98.97, 100.00]; twin share 4.6%; twin-free F1 99.81 MCC 99.11
+  epochs run 216-600 (median 406); training 1 min median
+
+== ctrl: seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  CSE2018  n_test~    319 | f1 99.93±0.12 | accuracy 99.94±0.09 | f1_macro 99.93±0.11 | mcc 99.86±0.22 | pr_auc 100.00±0.00 | tpr 100.00±0.00 | fpr 0.14±0.25
+           F1 range [99.52, 100.00]; twin share 4.7%; twin-free F1 99.93 MCC 99.85
+  epochs run 169-903 (median 424); training 1 min median
+
+== reproduction (Table VI attack F1, margin 2 points on the own mean)
+  CIC2017: published 99.66; own 99.68±0.46 [97.93, 100.00]; own_s1 99.83 -> yes (+0.02)
+  CSE2018: published 99.87; own 99.73±0.52 [97.67, 100.00]; own_s1 99.81 -> yes (-0.14)
+
+== host - ctrl, paired, CSE2018 test
+  all       f1       -0.12±0.27 (host lower 3/10)
+  all       mcc      -0.65±1.47 (host lower 3/10)
+  all       pr_auc   -0.00±0.00 (host lower 2/10)
+  all       f1_macro -0.34±0.76 (host lower 3/10)
+  twin_free f1       -0.12±0.27 (host lower 3/10)
+  twin_free mcc      -0.74±1.66 (host lower 3/10)
+  twin_free pr_auc   -0.00±0.00 (host lower 3/10)
+  twin_free f1_macro -0.38±0.86 (host lower 3/10)
+
+== time - own, paired, per trace
+
+== not applicable
+  time_s0: time not applicable on CIC2017: DDoS share {'train': 0.6017850081907021, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5524355300859599, 'test': 0.0}
+  time_s1: time not applicable on CIC2017: DDoS share {'train': 0.6025103657089919, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5530758226037196, 'test': 0.0}
+  time_s2: time not applicable on CIC2017: DDoS share {'train': 0.6024945770065075, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5529479107040641, 'test': 0.0}
+  time_s3: time not applicable on CIC2017: DDoS share {'train': 0.602517172812726, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5525637353193927, 'test': 0.0}
+  time_s4: time not applicable on CIC2017: DDoS share {'train': 0.602490085978014, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5532036613272311, 'test': 0.0}
+  time_s5: time not applicable on CIC2017: DDoS share {'train': 0.6021330441070137, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5509444762449914, 'test': 0.0}
+  time_s6: time not applicable on CIC2017: DDoS share {'train': 0.6019431734734226, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5529479107040641, 'test': 0.0}
+  time_s7: time not applicable on CIC2017: DDoS share {'train': 0.6023070057505677, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5534591194968553, 'test': 0.0}
+  time_s8: time not applicable on CIC2017: DDoS share {'train': 0.6017082236507632, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5532036613272311, 'test': 0.0}
+  time_s9: time not applicable on CIC2017: DDoS share {'train': 0.6020177599023884, 'test': 0.0} / time not applicable on CSE2018: DDoS share {'train': 0.5526918671248569, 'test': 0.0}

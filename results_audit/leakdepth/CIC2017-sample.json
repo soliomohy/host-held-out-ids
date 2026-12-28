@@ -1,0 +1,502 @@
+{
+ "schema_version": "1.0",
+ "tool": "leakdepth",
+ "tool_version": "0.1.3",
+ "command": "audit",
+ "created_utc": "2026-11-23T21:57:47Z",
+ "inputs": [
+  {
+   "name": "CIC2017-sample",
+   "rows": 362518,
+   "columns": 87,
+   "sha256": "0247be617f15fe578ececdd79320f57e3d19810dbbf4eaad0f5727653ac0a74c"
+  }
+ ],
+ "config": {
+  "audit": {
+   "units": [
+    "row",
+    "dup",
+    "5tuple",
+    "hostpair",
+    "session:300",
+    "capture"
+   ],
+   "cross_capture": false,
+   "thresholds": {
+    "dup": [
+     0.0,
+     "ERROR"
+    ],
+    "5tuple": [
+     0.005,
+     "WARN"
+    ],
+    "hostpair": [
+     0.005,
+     "WARN"
+    ],
+    "session": [
+     0.005,
+     "WARN"
+    ],
+    "capture": [
+     0.0,
+     "INFO"
+    ]
+   },
+   "test_frac": 0.2,
+   "seed": 0
+  }
+ },
+ "summary": {
+  "INFO": 1,
+  "WARN": 19,
+  "ERROR": 1
+ },
+ "findings": [
+  {
+   "id": "overlap-dup",
+   "check": "split-overlap",
+   "severity": "ERROR",
+   "message": "16.47% of test rows share a dup group with train",
+   "unit": "dup",
+   "evidence": {
+    "unit": "dup",
+    "n_groups": 307821,
+    "test_rows_overlapping": 17912,
+    "overlap_share": 0.16469895913788665,
+    "test_groups_shared": 0.05231276376845067
+   }
+  },
+  {
+   "id": "overlap-5tuple",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "32.43% of test rows share a 5tuple group with train",
+   "unit": "5tuple",
+   "evidence": {
+    "unit": "5tuple",
+    "n_groups": 266659,
+    "test_rows_overlapping": 35266,
+    "overlap_share": 0.32426716686895435,
+    "test_groups_shared": 0.23310605402588377
+   }
+  },
+  {
+   "id": "overlap-hostpair",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "93.82% of test rows share a hostpair group with train",
+   "unit": "hostpair",
+   "evidence": {
+    "unit": "hostpair",
+    "n_groups": 36737,
+    "test_rows_overlapping": 102036,
+    "overlap_share": 0.9382103056383096,
+    "test_groups_shared": 0.6941425921017758
+   }
+  },
+  {
+   "id": "overlap-session",
+   "check": "split-overlap",
+   "severity": "WARN",
+   "message": "82.66% of test rows share a session:300 group with train",
+   "unit": "session:300",
+   "evidence": {
+    "unit": "session:300",
+    "n_groups": 80450,
+    "test_rows_overlapping": 89895,
+    "overlap_share": 0.8265750855125235,
+    "test_groups_shared": 0.49510443864229764
+   }
+  },
+  {
+   "id": "overlap-capture",
+   "check": "split-overlap",
+   "severity": "INFO",
+   "message": "100.00% of test rows share a capture group with train",
+   "unit": "capture",
+   "evidence": {
+    "unit": "capture",
+    "n_groups": 5,
+    "test_rows_overlapping": 108756,
+    "overlap_share": 1.0,
+    "test_groups_shared": 1.0
+   }
+  },
+  {
+   "id": "invalid-hostpair",
+   "check": "unit-validity",
+   "severity": "WARN",
+   "message": "no valid split at unit hostpair: test attack share 0.0006 < 0.01",
+   "unit": "hostpair",
+   "evidence": {
+    "unit": "hostpair",
+    "n_groups": 36737,
+    "confined_classes": [
+     "DDoS",
+     "DoS GoldenEye",
+     "DoS Hulk",
+     "DoS Slowhttptest",
+     "DoS slowloris",
+     "FTP-Patator",
+     "Heartbleed",
+     "Infiltration",
+     "PortScan",
+     "SSH-Patator",
+     "Web Attack \u0096 Brute Force",
+     "Web Attack \u0096 Sql Injection",
+     "Web Attack \u0096 XSS"
+    ],
+    "scheme": "group-split",
+    "valid": false,
+    "tries": 50,
+    "reasons": [
+     "test attack share 0.0006 < 0.01"
+    ],
+    "warnings": [],
+    "test_fraction": 0.1576335519891426,
+    "test_attack_share": 0.0006299763758859043
+   }
+  },
+  {
+   "id": "invalid-capture",
+   "check": "unit-validity",
+   "severity": "WARN",
+   "message": "no valid split at unit capture: test attack share 0.0000 < 0.01; test attack share 0.0044 < 0.01; test classes absent from train: ['Bot', 'DDoS', 'PortScan']; test classes absent from train: ['DoS GoldenEye', 'DoS Hulk', 'DoS Slowhttptest', 'DoS slowloris', 'Heartbleed']; test classes absent from train: ['FTP-Patator', 'SSH-Patator']; test classes absent from train: ['Infiltration', 'Web Attack \\x96 Brute Force', 'Web Attack \\x96 Sql Injection', 'Web Attack \\x96 XSS']",
+   "unit": "capture",
+   "evidence": {
+    "unit": "capture",
+    "n_groups": 5,
+    "confined_classes": [
+     "Bot",
+     "DDoS",
+     "DoS GoldenEye",
+     "DoS Hulk",
+     "DoS Slowhttptest",
+     "DoS slowloris",
+     "FTP-Patator",
+     "Heartbleed",
+     "Infiltration",
+     "PortScan",
+     "SSH-Patator",
+     "Web Attack \u0096 Brute Force",
+     "Web Attack \u0096 Sql Injection",
+     "Web Attack \u0096 XSS"
+    ],
+    "scheme": "leave-one-group-out",
+    "valid": false,
+    "folds": 5,
+    "folds_valid": 0,
+    "reasons": [
+     "test attack share 0.0000 < 0.01",
+     "test attack share 0.0044 < 0.01",
+     "test classes absent from train: ['Bot', 'DDoS', 'PortScan']",
+     "test classes absent from train: ['DoS GoldenEye', 'DoS Hulk', 'DoS Slowhttptest', 'DoS slowloris', 'Heartbleed']",
+     "test classes absent from train: ['FTP-Patator', 'SSH-Patator']",
+     "test classes absent from train: ['Infiltration', 'Web Attack \\x96 Brute Force', 'Web Attack \\x96 Sql Injection', 'Web Attack \\x96 XSS']"
+    ]
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'Bot' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "Bot"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'DDoS' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "DDoS"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'DoS GoldenEye' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "DoS GoldenEye"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'DoS Hulk' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "DoS Hulk"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'DoS Slowhttptest' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "DoS Slowhttptest"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'DoS slowloris' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "DoS slowloris"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'FTP-Patator' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "FTP-Patator"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'Heartbleed' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "Heartbleed"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'Infiltration' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "Infiltration"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'PortScan' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "PortScan"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'SSH-Patator' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "SSH-Patator"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'Web Attack \u0096 Brute Force' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "Web Attack \u0096 Brute Force"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'Web Attack \u0096 Sql Injection' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "Web Attack \u0096 Sql Injection"
+   }
+  },
+  {
+   "id": "capture-confined-class",
+   "check": "capture",
+   "severity": "WARN",
+   "message": "class 'Web Attack \u0096 XSS' occurs in one capture unit only",
+   "unit": "capture",
+   "evidence": {
+    "class": "Web Attack \u0096 XSS"
+   }
+  }
+ ],
+ "results": {
+  "split_overlap": [
+   {
+    "unit": "dup",
+    "n_groups": 307821,
+    "test_rows_overlapping": 17912,
+    "overlap_share": 0.16469895913788665,
+    "test_groups_shared": 0.05231276376845067
+   },
+   {
+    "unit": "5tuple",
+    "n_groups": 266659,
+    "test_rows_overlapping": 35266,
+    "overlap_share": 0.32426716686895435,
+    "test_groups_shared": 0.23310605402588377
+   },
+   {
+    "unit": "hostpair",
+    "n_groups": 36737,
+    "test_rows_overlapping": 102036,
+    "overlap_share": 0.9382103056383096,
+    "test_groups_shared": 0.6941425921017758
+   },
+   {
+    "unit": "session:300",
+    "n_groups": 80450,
+    "test_rows_overlapping": 89895,
+    "overlap_share": 0.8265750855125235,
+    "test_groups_shared": 0.49510443864229764
+   },
+   {
+    "unit": "capture",
+    "n_groups": 5,
+    "test_rows_overlapping": 108756,
+    "overlap_share": 1.0,
+    "test_groups_shared": 1.0
+   }
+  ],
+  "unit_validity": [
+   {
+    "unit": "dup",
+    "n_groups": 307821,
+    "confined_classes": [],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.19983007740305309,
+    "test_attack_share": 0.19650202920957455
+   },
+   {
+    "unit": "5tuple",
+    "n_groups": 266659,
+    "confined_classes": [
+     "Heartbleed"
+    ],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.19998179400747,
+    "test_attack_share": 0.19647709560395601
+   },
+   {
+    "unit": "hostpair",
+    "n_groups": 36737,
+    "confined_classes": [
+     "DDoS",
+     "DoS GoldenEye",
+     "DoS Hulk",
+     "DoS Slowhttptest",
+     "DoS slowloris",
+     "FTP-Patator",
+     "Heartbleed",
+     "Infiltration",
+     "PortScan",
+     "SSH-Patator",
+     "Web Attack \u0096 Brute Force",
+     "Web Attack \u0096 Sql Injection",
+     "Web Attack \u0096 XSS"
+    ],
+    "scheme": "group-split",
+    "valid": false,
+    "tries": 50,
+    "reasons": [
+     "test attack share 0.0006 < 0.01"
+    ],
+    "warnings": [],
+    "test_fraction": 0.1576335519891426,
+    "test_attack_share": 0.0006299763758859043
+   },
+   {
+    "unit": "session:300",
+    "n_groups": 80450,
+    "confined_classes": [
+     "DDoS",
+     "DoS GoldenEye",
+     "DoS Hulk",
+     "DoS Slowhttptest",
+     "DoS slowloris",
+     "FTP-Patator",
+     "SSH-Patator",
+     "Web Attack \u0096 Brute Force",
+     "Web Attack \u0096 Sql Injection",
+     "Web Attack \u0096 XSS"
+    ],
+    "scheme": "group-split",
+    "valid": true,
+    "tries": 1,
+    "reasons": [],
+    "warnings": [],
+    "test_fraction": 0.16128854291373118,
+    "test_attack_share": 0.022353343595005987
+   },
+   {
+    "unit": "capture",
+    "n_groups": 5,
+    "confined_classes": [
+     "Bot",
+     "DDoS",
+     "DoS GoldenEye",
+     "DoS Hulk",
+     "DoS Slowhttptest",
+     "DoS slowloris",
+     "FTP-Patator",
+     "Heartbleed",
+     "Infiltration",
+     "PortScan",
+     "SSH-Patator",
+     "Web Attack \u0096 Brute Force",
+     "Web Attack \u0096 Sql Injection",
+     "Web Attack \u0096 XSS"
+    ],
+    "scheme": "leave-one-group-out",
+    "valid": false,
+    "folds": 5,
+    "folds_valid": 0,
+    "reasons": [
+     "test attack share 0.0000 < 0.01",
+     "test attack share 0.0044 < 0.01",
+     "test classes absent from train: ['Bot', 'DDoS', 'PortScan']",
+     "test classes absent from train: ['DoS GoldenEye', 'DoS Hulk', 'DoS Slowhttptest', 'DoS slowloris', 'Heartbleed']",
+     "test classes absent from train: ['FTP-Patator', 'SSH-Patator']",
+     "test classes absent from train: ['Infiltration', 'Web Attack \\x96 Brute Force', 'Web Attack \\x96 Sql Injection', 'Web Attack \\x96 XSS']"
+    ]
+   }
+  ],
+  "capture_encoding": []
+ },
+ "environment": {
+  "python": "3.11.4",
+  "numpy": "2.4.6",
+  "pandas": "3.1.1",
+  "scikit-learn": "1.9.1",
+  "scipy": "1.17.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit"
+ }
+}

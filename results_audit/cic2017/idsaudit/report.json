@@ -1,0 +1,164 @@
+{
+ "tool": "idsaudit",
+ "file": "data/audit_new/cic2017/cic2017_sample400k.csv",
+ "rows": 362518,
+ "columns": 85,
+ "label": "Label",
+ "attack_share": 0.1972,
+ "group_col": "Source IP",
+ "time_col": "ts_fixed",
+ "seed": 0,
+ "overall": "FAIL",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "WARN",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 4 more reach >= 0.95; 3 of the strong ones look like identifiers by name.",
+   "evidence": [
+    {
+     "column": "Source IP",
+     "identifier_like": true,
+     "bacc_canon": 0.9979,
+     "bacc_tree": null,
+     "best": 0.9979
+    },
+    {
+     "column": "Destination IP",
+     "identifier_like": true,
+     "bacc_canon": 0.9928,
+     "bacc_tree": null,
+     "best": 0.9928
+    },
+    {
+     "column": "Timestamp",
+     "identifier_like": true,
+     "bacc_canon": 0.9517,
+     "bacc_tree": null,
+     "best": 0.9517
+    },
+    {
+     "column": "ts_fixed",
+     "identifier_like": false,
+     "bacc_canon": 0.9517,
+     "bacc_tree": 0.9271,
+     "best": 0.9517
+    }
+   ],
+   "advice": "Remove or justify each flagged column, rerun without them, and report both results. Identifier columns (addresses, ports, timestamps) describe the capture setup rather than the traffic."
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "PASS",
+   "summary": "No column predicts the label from spelling alone.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "FAIL",
+   "summary": "File position alone gives balanced accuracy 0.860 (sorted by label; label runs 9437 vs ~114779 expected if shuffled). 0.0% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.8597
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "9437 / 114779"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 0.0
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": "Never use contiguous or head/tail splits on this file; shuffle (or use grouped/time splits) before any split."
+  },
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "FAIL",
+   "summary": "[host] Whole hosts ('Source IP', 9127 groups) held out. MCC 0.991 (random split) -> 0.614 (random split with the same training size and class mix as the host-grouped split) -> 0.009 (host-grouped split). Raw gap +0.982; controlled gap (matched random minus host-grouped) +0.605 \u00b1 0.402 over 3 paired seeds; 38% of the raw gap is explained by training size and class mix alone. 7 seed(s) skipped (invalid split). [time] Time column 'ts_fixed', 3 of 6 expanding windows valid. MCC 0.992 (random split) -> 0.967 (random split with the same training size and class mix as the chronological split) -> 0.499 (chronological split). Raw gap +0.493; controlled gap (matched random minus chronological) +0.468 \u00b1 1.168 over 3 paired seeds [interval includes 0]; 5% of the raw gap is explained by training size and class mix alone.",
+   "evidence": [
+    {
+     "measure": "host: host-grouped: MCC random split",
+     "value": 0.9909
+    },
+    {
+     "measure": "host: host-grouped: MCC random split, size and class mix matched",
+     "value": 0.6145
+    },
+    {
+     "measure": "host: host-grouped: MCC host-grouped split",
+     "value": 0.0094
+    },
+    {
+     "measure": "host: host-grouped: raw gap",
+     "value": 0.9816
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (mean)",
+     "value": 0.6051
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (95% half-width)",
+     "value": 0.4016
+    },
+    {
+     "measure": "host: host-grouped: seeds used",
+     "value": 3
+    },
+    {
+     "measure": "host: groups",
+     "value": 9127
+    },
+    {
+     "measure": "host: features used",
+     "value": 70
+    },
+    {
+     "measure": "host: columns excluded (identifiers/flagged)",
+     "value": "Destination IP, Destination Port, Flow ID, Source IP, Source Port, Timestamp, ts_fixed"
+    },
+    {
+     "measure": "time: chronological: MCC random split",
+     "value": 0.9921
+    },
+    {
+     "measure": "time: chronological: MCC random split, size and class mix matched",
+     "value": 0.9674
+    },
+    {
+     "measure": "time: chronological: MCC chronological split",
+     "value": 0.4995
+    },
+    {
+     "measure": "time: chronological: raw gap",
+     "value": 0.4926
+    },
+    {
+     "measure": "time: chronological: controlled gap (mean)",
+     "value": 0.468
+    },
+    {
+     "measure": "time: chronological: controlled gap (95% half-width)",
+     "value": 1.1679
+    },
+    {
+     "measure": "time: chronological: seeds used",
+     "value": 3
+    }
+   ],
+   "advice": "Report a host-grouped (or time-aware) result next to the random one, over many splits; random-split scores overstate performance on new hosts."
+  }
+ ],
+ "notes": [],
+ "seconds": 77.4,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

@@ -1,0 +1,66 @@
+{
+ "tool": "idsaudit",
+ "file": "../third_party/cmp_data/NF-ToN-IoT.csv",
+ "rows": 299971,
+ "columns": 12,
+ "label": "Label",
+ "attack_share": 0.8032,
+ "group_col": "IPV4_SRC_ADDR",
+ "time_col": null,
+ "seed": 0,
+ "overall": "FAIL",
+ "results": [
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "FAIL",
+   "summary": "[host] Whole hosts ('IPV4_SRC_ADDR', 76 groups) held out. MCC 0.971 (random split) -> 0.967 (random split with the same training size and class mix as the host-grouped split) -> 0.674 (host-grouped split). Raw gap +0.298; controlled gap (matched random minus host-grouped) +0.293 \u00b1 0.148 over 9 paired seeds; 2% of the raw gap is explained by training size and class mix alone. 1 seed(s) skipped (invalid split). [time] No time column given (use --time-col).",
+   "evidence": [
+    {
+     "measure": "host: host-grouped: MCC random split",
+     "value": 0.9713
+    },
+    {
+     "measure": "host: host-grouped: MCC random split, size and class mix matched",
+     "value": 0.9667
+    },
+    {
+     "measure": "host: host-grouped: MCC host-grouped split",
+     "value": 0.6737
+    },
+    {
+     "measure": "host: host-grouped: raw gap",
+     "value": 0.2976
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (mean)",
+     "value": 0.293
+    },
+    {
+     "measure": "host: host-grouped: controlled gap (95% half-width)",
+     "value": 0.1481
+    },
+    {
+     "measure": "host: host-grouped: seeds used",
+     "value": 9
+    },
+    {
+     "measure": "host: groups",
+     "value": 76
+    },
+    {
+     "measure": "host: features used",
+     "value": 7
+    },
+    {
+     "measure": "host: columns excluded (identifiers/flagged)",
+     "value": "IPV4_DST_ADDR, IPV4_SRC_ADDR, L4_DST_PORT, L4_SRC_PORT, OUT_BYTES"
+    }
+   ],
+   "advice": "Report a host-grouped (or time-aware) result next to the random one, over many splits; random-split scores overstate performance on new hosts."
+  }
+ ],
+ "notes": [],
+ "seconds": 18.7,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

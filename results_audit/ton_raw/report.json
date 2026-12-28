@@ -1,0 +1,99 @@
+{
+ "tool": "idsaudit",
+ "file": "data/audit_new/ton/Train_Test_Network_dataset/train_test_network.csv",
+ "rows": 211043,
+ "columns": 42,
+ "label": "label",
+ "attack_share": 0.7631,
+ "group_col": "src_ip",
+ "time_col": null,
+ "seed": 0,
+ "overall": "FAIL",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "WARN",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 1 more reach >= 0.95; 1 of the strong ones look like identifiers by name.",
+   "evidence": [
+    {
+     "column": "src_ip",
+     "identifier_like": true,
+     "bacc_canon": 0.9801,
+     "bacc_tree": null,
+     "best": 0.9801
+    }
+   ],
+   "advice": "Remove or justify each flagged column, rerun without them, and report both results. Identifier columns (addresses, ports, timestamps) describe the capture setup rather than the traffic."
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "PASS",
+   "summary": "No column predicts the label from spelling alone.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "FAIL",
+   "summary": "File position alone gives balanced accuracy 0.921 (sorted by label; label runs 3 vs ~76309 expected if shuffled). 13.1% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.9215
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "3 / 76309"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 13.14
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": "Never use contiguous or head/tail splits on this file; shuffle (or use grouped/time splits) before any split."
+  },
+  {
+   "id": "C4",
+   "title": "Generalisation to unseen hosts and periods",
+   "status": "PASS",
+   "summary": "[host] MCC 0.970 under a random flow-level split vs 0.873 when whole hosts ('src_ip', 51 groups) are held out: gap +0.097 (mean of 3 valid seed(s)). [time] No time column given (use --time-col).",
+   "evidence": [
+    {
+     "measure": "host: MCC, random split",
+     "value": 0.9705
+    },
+    {
+     "measure": "host: MCC, host-grouped split",
+     "value": 0.873
+    },
+    {
+     "measure": "host: gap",
+     "value": 0.0975
+    },
+    {
+     "measure": "host: groups",
+     "value": 51
+    },
+    {
+     "measure": "host: features used",
+     "value": 12
+    },
+    {
+     "measure": "host: columns excluded (identifiers/flagged)",
+     "value": "dst_ip, dst_ip_bytes, dst_port, src_ip, src_ip_bytes, src_port"
+    }
+   ],
+   "advice": ""
+  }
+ ],
+ "notes": [],
+ "seconds": 16.5,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

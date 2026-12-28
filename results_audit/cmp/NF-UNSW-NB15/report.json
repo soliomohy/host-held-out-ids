@@ -1,0 +1,73 @@
+{
+ "tool": "idsaudit",
+ "file": "third_party/cmp_data/NF-UNSW-NB15.csv",
+ "rows": 299578,
+ "columns": 12,
+ "label": "Label",
+ "attack_share": 0.0443,
+ "group_col": null,
+ "time_col": null,
+ "seed": 0,
+ "overall": "WARN",
+ "results": [
+  {
+   "id": "C1",
+   "title": "Identifiers and single-column leakage",
+   "status": "WARN",
+   "summary": "0 column(s) alone reach >= 0.999 held-out balanced accuracy, 2 more reach >= 0.95; 2 of the strong ones look like identifiers by name.",
+   "evidence": [
+    {
+     "column": "IPV4_SRC_ADDR",
+     "identifier_like": true,
+     "bacc_canon": 0.9875,
+     "bacc_tree": null,
+     "best": 0.9875
+    },
+    {
+     "column": "IPV4_DST_ADDR",
+     "identifier_like": true,
+     "bacc_canon": 0.9875,
+     "bacc_tree": null,
+     "best": 0.9875
+    }
+   ],
+   "advice": "Remove or justify each flagged column, rerun without them, and report both results. Identifier columns (addresses, ports, timestamps) describe the capture setup rather than the traffic."
+  },
+  {
+   "id": "C2",
+   "title": "Formatting and spelling artifacts",
+   "status": "PASS",
+   "summary": "No column predicts the label from spelling alone.",
+   "evidence": [],
+   "advice": ""
+  },
+  {
+   "id": "C3",
+   "title": "Row order and duplication",
+   "status": "PASS",
+   "summary": "File position alone gives balanced accuracy 0.500 (not sorted by label; label runs 23089 vs ~25367 expected if shuffled). 1.0% of rows have an exact duplicate (feature-wise); 0.00% of duplicate groups carry conflicting labels.",
+   "evidence": [
+    {
+     "measure": "file-order balanced accuracy",
+     "value": 0.5
+    },
+    {
+     "measure": "label runs (observed / expected if shuffled)",
+     "value": "23089 / 25367"
+    },
+    {
+     "measure": "rows with an exact duplicate (%)",
+     "value": 1.0
+    },
+    {
+     "measure": "duplicate groups with conflicting labels (%)",
+     "value": 0.0
+    }
+   ],
+   "advice": ""
+  }
+ ],
+ "notes": [],
+ "seconds": 4.8,
+ "note": "Screening, not proof: a flag is a reason to look; a pass does not establish that an evaluation is valid."
+}

@@ -1,0 +1,99 @@
+diff --git a/main.py b/main.py
+index 2d9c649..258dcca 100644
+--- a/main.py
++++ b/main.py
+@@ -170,6 +170,16 @@ def main(run):
+             recall=recall,
+         )
+     test_pred = (errors > threshold).int()
++    if os.environ.get("REEVAL_DUMP"):  # re-evaluation (A10b): test scores and labels, in the loader's order
++        np.savez_compressed(
++            os.environ["REEVAL_DUMP"],
++            errors=errors.cpu().numpy(),
++            labels=test_labels.cpu().numpy(),
++            threshold=np.float64(float(threshold)),
++            test_f1=np.float64(test_f1),
++            test_pr_auc=np.float64(test_pr_auc),
++            seed=np.int64(config.seed),
++        )
+     print(f"Test macro F1-score: {test_f1:.4f}")
+     print(f"Test PR-AUC: {test_pr_auc:.4f}")
+     print(f"Test prediction time: {prediction_time:.4f} seconds")
+diff --git a/utils/dataloaders.py b/utils/dataloaders.py
+index 49d993e..f8c97c1 100644
+--- a/utils/dataloaders.py
++++ b/utils/dataloaders.py
+@@ -50,6 +50,7 @@ class NetFlowDataset:
+         fraction=None,
+         data_type="benign",
+         seed=42,
++        split_file=None,
+     ):
+         graph_dir = os.path.join(data_dir, "graph_data")
+         if fraction is not None:
+@@ -73,6 +74,7 @@ class NetFlowDataset:
+                 data_type,
+                 seed,
+                 force_reload,
++                split_file,
+             )
+         if data_type == "benign":
+             self.train_data = gb.OnDiskDataset(
+@@ -148,9 +150,16 @@ feature_data:
+         data_type,
+         seed,
+         force_reload=False,
++        split_file=None,
+     ):
+         df = pd.read_csv(os.path.join(data_dir, name, f"{name}.csv"))
+-        if fraction is not None:
++        if split_file is not None:
++            # re-evaluation (A10b): rows and split from a split file of CSV row indices (it already holds the
++            # sampled rows), instead of the sample and the two train_test_split calls below
++            parts = np.load(split_file)
++            parts = {k: parts[k] for k in ("train", "val", "test")}
++            df = df.loc[np.concatenate([parts["train"], parts["val"], parts["test"]])]
++        elif fraction is not None:
+             df = df.groupby(by="Attack").sample(frac=fraction, random_state=seed)
+         X = df.drop(columns=["Attack", "Label"])
+         y = df[["Attack", "Label"]]
+@@ -175,9 +184,13 @@ feature_data:
+                 if col not in ["IPV4_SRC_ADDR", "IPV4_DST_ADDR"]
+             ]
+         df = pd.concat([X, y], axis=1)
+-        df_train, df_val_test = train_test_split(
+-            df, test_size=0.2, random_state=seed, stratify=y["Attack"]
+-        )
++        if split_file is not None:  # re-evaluation (A10b)
++            df_train = df.loc[parts["train"]].copy()
++            df_val_test = df.loc[np.concatenate([parts["val"], parts["test"]])].copy()
++        else:
++            df_train, df_val_test = train_test_split(
++                df, test_size=0.2, random_state=seed, stratify=y["Attack"]
++            )
+         if data_type == "benign":
+             df_train = df_train[df_train["Label"] == 0]
+         scaler_path = os.path.join("scalers", f"scaler_{name}.pkl")
+@@ -205,12 +218,16 @@ feature_data:
+         df_val_test["h"] = df_val_test[edge_features].apply(
+             lambda row: row.tolist(), axis=1
+         )
+-        df_val, df_test = train_test_split(
+-            df_val_test,
+-            test_size=0.5,
+-            random_state=seed,
+-            stratify=df_val_test["Attack"],
+-        )
++        if split_file is not None:  # re-evaluation (A10b)
++            df_val = df_val_test.loc[parts["val"]]
++            df_test = df_val_test.loc[parts["test"]]
++        else:
++            df_val, df_test = train_test_split(
++                df_val_test,
++                test_size=0.5,
++                random_state=seed,
++                stratify=df_val_test["Attack"],
++            )
+         if "v3" in name:
+             df_train = df_train.sort_values(by="FLOW_START_MILLISECONDS")
+             df_val = df_val.sort_values(by="FLOW_START_MILLISECONDS")
